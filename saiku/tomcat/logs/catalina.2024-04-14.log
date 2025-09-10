@@ -1,0 +1,8 @@
+Apr 14, 2024 8:44:45 PM org.apache.coyote.AbstractProtocol pause
+INFO: Pausing ProtocolHandler ["http-bio-80"]
+Apr 14, 2024 8:44:46 PM org.apache.coyote.AbstractProtocol pause
+INFO: Pausing ProtocolHandler ["http-bio-443"]
+Apr 14, 2024 8:44:46 PM org.apache.coyote.AbstractProtocol pause
+INFO: Pausing ProtocolHandler ["ajp-bio-8009"]
+Apr 14, 2024 8:44:46 PM org.apache.catalina.core.StandardService stopInternal
+INFO: Stopping service Catalina

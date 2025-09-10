@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<dataSource>
+    <advanced>false</advanced>
+    <driver>mondrian.olap4j.MondrianOlap4jDriver</driver>
+    <id>eb0588ca-674d-424d-9df0-f4d5ad623e9e</id>
+    <location>jdbc:mondrian:Jdbc=jdbc:mysql://209.126.220.11:5029/AmazonART;Catalog=mondrian:///datasources/Amazon ART Internal.xml;JdbcDrivers=com.mysql.jdbc.Driver</location>
+    <name>AmazonARTInternal</name>
+    <password>SaikuUser123!@#</password>
+    <schema>/datasources/Amazon ART Internal.xml</schema>
+    <securityenabled>false</securityenabled>
+    <type>OLAP</type>
+    <username>saikuapp</username>
+</dataSource>

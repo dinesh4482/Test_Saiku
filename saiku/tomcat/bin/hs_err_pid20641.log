@@ -1,0 +1,791 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (mmap) failed to map 10737418240 bytes for committing reserved memory.
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   In 32 bit mode, the process size limit was hit
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Use 64 bit Java on a 64 bit OS
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (os_linux.cpp:2651), pid=20641, tid=0x00007f32a3ac3700
+#
+# JRE version:  (8.0_151-b12) (build )
+# Java VM: OpenJDK 64-Bit Server VM (25.151-b12 mixed mode linux-amd64 compressed oops)
+# Failed to write core dump. Core dumps have been disabled. To enable core dumping, try "ulimit -c unlimited" before starting Java again
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x00007f329c00a1f0):  JavaThread "Unknown thread" [_thread_in_vm, id=20642, stack(0x00007f32a39c3000,0x00007f32a3ac4000)]
+
+Stack: [0x00007f32a39c3000,0x00007f32a3ac4000],  sp=0x00007f32a3ac23c0,  free space=1020k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [libjvm.so+0xaafa9d]
+V  [libjvm.so+0x4eb1aa]
+V  [libjvm.so+0x8ad497]
+V  [libjvm.so+0x8a7bbc]
+V  [libjvm.so+0x5a9574]
+V  [libjvm.so+0x5a9674]
+V  [libjvm.so+0x5abd68]
+V  [libjvm.so+0x6068f5]
+V  [libjvm.so+0x6069cd]
+V  [libjvm.so+0x607087]
+V  [libjvm.so+0x58417a]
+V  [libjvm.so+0x58e0f7]
+V  [libjvm.so+0xa78fc9]
+V  [libjvm.so+0xa79262]
+V  [libjvm.so+0x61ac15]
+V  [libjvm.so+0xa5bede]
+V  [libjvm.so+0x6954f5]  JNI_CreateJavaVM+0x65
+C  [libjli.so+0x3057]
+C  [libpthread.so.0+0x7e25]  start_thread+0xc5
+
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+
+Other Threads:
+
+=>0x00007f329c00a1f0 (exited) JavaThread "Unknown thread" [_thread_in_vm, id=20642, stack(0x00007f32a39c3000,0x00007f32a3ac4000)]
+
+VM state:not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x00007f329c0081a0] Heap_lock - owner thread: 0x00007f329c00a1f0
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+00400000-00401000 r-xp 00000000 08:01 19536113                           /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/bin/java
+00600000-00601000 r--p 00000000 08:01 19536113                           /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/bin/java
+00601000-00602000 rw-p 00001000 08:01 19536113                           /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/bin/java
+021b2000-021d3000 rw-p 00000000 00:00 0                                  [heap]
+7f316acbd000-7f3173cfd000 rw-p 00000000 00:00 0 
+7f3173cfd000-7f3173cfe000 ---p 00000000 00:00 0 
+7f3173cfe000-7f3173dfe000 rw-p 00000000 00:00 0                          [stack:20743]
+7f3173dfe000-7f3173dff000 ---p 00000000 00:00 0 
+7f3173dff000-7f3173eff000 rw-p 00000000 00:00 0                          [stack:20742]
+7f3173eff000-7f3173f00000 ---p 00000000 00:00 0 
+7f3173f00000-7f3174000000 rw-p 00000000 00:00 0                          [stack:20741]
+7f3174000000-7f3188000000 ---p 00000000 00:00 0 
+7f3188000000-7f3188021000 rw-p 00000000 00:00 0 
+7f3188021000-7f318c000000 ---p 00000000 00:00 0 
+7f318c0e9000-7f318c0ea000 ---p 00000000 00:00 0 
+7f318c0ea000-7f318c1ea000 rw-p 00000000 00:00 0                          [stack:20740]
+7f318c1ea000-7f318c1eb000 ---p 00000000 00:00 0 
+7f318c1eb000-7f318c2eb000 rw-p 00000000 00:00 0                          [stack:20739]
+7f318c2eb000-7f318c2ec000 ---p 00000000 00:00 0 
+7f318c2ec000-7f318c3ec000 rw-p 00000000 00:00 0                          [stack:20738]
+7f318c3ec000-7f318c3ed000 ---p 00000000 00:00 0 
+7f318c3ed000-7f318c4ed000 rw-p 00000000 00:00 0                          [stack:20737]
+7f318c4ed000-7f318c4ee000 ---p 00000000 00:00 0 
+7f318c4ee000-7f318c5ee000 rw-p 00000000 00:00 0                          [stack:20736]
+7f318c5ee000-7f318c5ef000 ---p 00000000 00:00 0 
+7f318c5ef000-7f318c6ef000 rw-p 00000000 00:00 0                          [stack:20735]
+7f318c6ef000-7f318c6f0000 ---p 00000000 00:00 0 
+7f318c6f0000-7f318c7f0000 rw-p 00000000 00:00 0                          [stack:20734]
+7f318c7f0000-7f318c7f1000 ---p 00000000 00:00 0 
+7f318c7f1000-7f318c8f1000 rw-p 00000000 00:00 0                          [stack:20733]
+7f318c8f1000-7f318c8f2000 ---p 00000000 00:00 0 
+7f318c8f2000-7f318c9f2000 rw-p 00000000 00:00 0                          [stack:20732]
+7f318c9f2000-7f318c9f3000 ---p 00000000 00:00 0 
+7f318c9f3000-7f318caf3000 rw-p 00000000 00:00 0                          [stack:20731]
+7f318caf3000-7f318caf4000 ---p 00000000 00:00 0 
+7f318caf4000-7f318cbf4000 rw-p 00000000 00:00 0                          [stack:20730]
+7f318cbf4000-7f318cbf5000 ---p 00000000 00:00 0 
+7f318cbf5000-7f318ccf5000 rw-p 00000000 00:00 0                          [stack:20729]
+7f318ccf5000-7f318ccf6000 ---p 00000000 00:00 0 
+7f318ccf6000-7f318cdf6000 rw-p 00000000 00:00 0                          [stack:20728]
+7f318cdf6000-7f318cdf7000 ---p 00000000 00:00 0 
+7f318cdf7000-7f318cef7000 rw-p 00000000 00:00 0                          [stack:20727]
+7f318cef7000-7f318cef8000 ---p 00000000 00:00 0 
+7f318cef8000-7f318cff8000 rw-p 00000000 00:00 0                          [stack:20726]
+7f318cff8000-7f318cff9000 ---p 00000000 00:00 0 
+7f318cff9000-7f318d0f9000 rw-p 00000000 00:00 0                          [stack:20725]
+7f318d0f9000-7f318d0fa000 ---p 00000000 00:00 0 
+7f318d0fa000-7f318d1fa000 rw-p 00000000 00:00 0                          [stack:20724]
+7f318d1fa000-7f318d1fb000 ---p 00000000 00:00 0 
+7f318d1fb000-7f318d2fb000 rw-p 00000000 00:00 0                          [stack:20723]
+7f318d2fb000-7f318d2fc000 ---p 00000000 00:00 0 
+7f318d2fc000-7f318d3fc000 rw-p 00000000 00:00 0                          [stack:20722]
+7f318d3fc000-7f318d3fd000 ---p 00000000 00:00 0 
+7f318d3fd000-7f318d4fd000 rw-p 00000000 00:00 0                          [stack:20721]
+7f318d4fd000-7f318d4fe000 ---p 00000000 00:00 0 
+7f318d4fe000-7f318d5fe000 rw-p 00000000 00:00 0                          [stack:20720]
+7f318d5fe000-7f318d5ff000 ---p 00000000 00:00 0 
+7f318d5ff000-7f318d6ff000 rw-p 00000000 00:00 0                          [stack:20719]
+7f318d6ff000-7f318d700000 ---p 00000000 00:00 0 
+7f318d700000-7f318d800000 rw-p 00000000 00:00 0                          [stack:20718]
+7f318d800000-7f3190000000 ---p 00000000 00:00 0 
+7f3190000000-7f3190021000 rw-p 00000000 00:00 0 
+7f3190021000-7f3194000000 ---p 00000000 00:00 0 
+7f3194000000-7f3194021000 rw-p 00000000 00:00 0 
+7f3194021000-7f3198000000 ---p 00000000 00:00 0 
+7f3198000000-7f3198021000 rw-p 00000000 00:00 0 
+7f3198021000-7f319c000000 ---p 00000000 00:00 0 
+7f319c000000-7f319c021000 rw-p 00000000 00:00 0 
+7f319c021000-7f31a0000000 ---p 00000000 00:00 0 
+7f31a0000000-7f31a0021000 rw-p 00000000 00:00 0 
+7f31a0021000-7f31a4000000 ---p 00000000 00:00 0 
+7f31a4000000-7f31a4021000 rw-p 00000000 00:00 0 
+7f31a4021000-7f31a8000000 ---p 00000000 00:00 0 
+7f31a8000000-7f31a8021000 rw-p 00000000 00:00 0 
+7f31a8021000-7f31ac000000 ---p 00000000 00:00 0 
+7f31ac000000-7f31ac021000 rw-p 00000000 00:00 0 
+7f31ac021000-7f31b0000000 ---p 00000000 00:00 0 
+7f31b0000000-7f31b0021000 rw-p 00000000 00:00 0 
+7f31b0021000-7f31b4000000 ---p 00000000 00:00 0 
+7f31b4078000-7f31b4079000 ---p 00000000 00:00 0 
+7f31b4079000-7f31b4179000 rw-p 00000000 00:00 0                          [stack:20717]
+7f31b4179000-7f31b417a000 ---p 00000000 00:00 0 
+7f31b417a000-7f31b427a000 rw-p 00000000 00:00 0                          [stack:20716]
+7f31b427a000-7f31b427b000 ---p 00000000 00:00 0 
+7f31b427b000-7f31b437b000 rw-p 00000000 00:00 0                          [stack:20715]
+7f31b437b000-7f31b437c000 ---p 00000000 00:00 0 
+7f31b437c000-7f31b447c000 rw-p 00000000 00:00 0                          [stack:20713]
+7f31b447c000-7f31b447d000 ---p 00000000 00:00 0 
+7f31b447d000-7f31b457d000 rw-p 00000000 00:00 0                          [stack:20712]
+7f31b457d000-7f31b457e000 ---p 00000000 00:00 0 
+7f31b457e000-7f31b467e000 rw-p 00000000 00:00 0                          [stack:20711]
+7f31b467e000-7f31b467f000 ---p 00000000 00:00 0 
+7f31b467f000-7f31b4a00000 rw-p 00000000 00:00 0                          [stack:20710]
+7f31b4a00000-7f31b7200000 ---p 00000000 00:00 0 
+7f31b72f3000-7f31b72f4000 ---p 00000000 00:00 0 
+7f31b72f4000-7f31b73f4000 rw-p 00000000 00:00 0                          [stack:20709]
+7f31b73f4000-7f31b73f5000 ---p 00000000 00:00 0 
+7f31b73f5000-7f31b74f5000 rw-p 00000000 00:00 0                          [stack:20708]
+7f31b74f5000-7f31b74f6000 ---p 00000000 00:00 0 
+7f31b74f6000-7f31b75f6000 rw-p 00000000 00:00 0                          [stack:20707]
+7f31b75f6000-7f31b75f7000 ---p 00000000 00:00 0 
+7f31b75f7000-7f31b76f7000 rw-p 00000000 00:00 0                          [stack:20706]
+7f31b76f7000-7f31b76f8000 ---p 00000000 00:00 0 
+7f31b76f8000-7f31b77f8000 rw-p 00000000 00:00 0                          [stack:20705]
+7f31b77f8000-7f31b77f9000 ---p 00000000 00:00 0 
+7f31b77f9000-7f31b78f9000 rw-p 00000000 00:00 0                          [stack:20704]
+7f31b78f9000-7f31b78fa000 ---p 00000000 00:00 0 
+7f31b78fa000-7f31b79fa000 rw-p 00000000 00:00 0                          [stack:20703]
+7f31b79fa000-7f31b79fb000 ---p 00000000 00:00 0 
+7f31b79fb000-7f31b7afb000 rw-p 00000000 00:00 0                          [stack:20702]
+7f31b7afb000-7f31b7afc000 ---p 00000000 00:00 0 
+7f31b7afc000-7f31b7bfc000 rw-p 00000000 00:00 0                          [stack:20701]
+7f31b7bfc000-7f31b7bfd000 ---p 00000000 00:00 0 
+7f31b7bfd000-7f31b7cfd000 rw-p 00000000 00:00 0                          [stack:20700]
+7f31b7cfd000-7f31b7cfe000 ---p 00000000 00:00 0 
+7f31b7cfe000-7f31b7dfe000 rw-p 00000000 00:00 0                          [stack:20699]
+7f31b7dfe000-7f31b7dff000 ---p 00000000 00:00 0 
+7f31b7dff000-7f31b7eff000 rw-p 00000000 00:00 0                          [stack:20698]
+7f31b7eff000-7f31b7f00000 ---p 00000000 00:00 0 
+7f31b7f00000-7f31b8000000 rw-p 00000000 00:00 0                          [stack:20697]
+7f31b8000000-7f31b8021000 rw-p 00000000 00:00 0 
+7f31b8021000-7f31bc000000 ---p 00000000 00:00 0 
+7f31bc000000-7f31bc021000 rw-p 00000000 00:00 0 
+7f31bc021000-7f31c0000000 ---p 00000000 00:00 0 
+7f31c0000000-7f31c0021000 rw-p 00000000 00:00 0 
+7f31c0021000-7f31c4000000 ---p 00000000 00:00 0 
+7f31c4000000-7f31c4021000 rw-p 00000000 00:00 0 
+7f31c4021000-7f31c8000000 ---p 00000000 00:00 0 
+7f31c8000000-7f31c8021000 rw-p 00000000 00:00 0 
+7f31c8021000-7f31cc000000 ---p 00000000 00:00 0 
+7f31cc000000-7f31cc021000 rw-p 00000000 00:00 0 
+7f31cc021000-7f31d0000000 ---p 00000000 00:00 0 
+7f31d0000000-7f31d0021000 rw-p 00000000 00:00 0 
+7f31d0021000-7f31d4000000 ---p 00000000 00:00 0 
+7f31d4000000-7f31d4021000 rw-p 00000000 00:00 0 
+7f31d4021000-7f31d8000000 ---p 00000000 00:00 0 
+7f31d8000000-7f31d8021000 rw-p 00000000 00:00 0 
+7f31d8021000-7f31dc000000 ---p 00000000 00:00 0 
+7f31dc000000-7f31dc021000 rw-p 00000000 00:00 0 
+7f31dc021000-7f31e0000000 ---p 00000000 00:00 0 
+7f31e0000000-7f31e0021000 rw-p 00000000 00:00 0 
+7f31e0021000-7f31e4000000 ---p 00000000 00:00 0 
+7f31e4000000-7f31e4021000 rw-p 00000000 00:00 0 
+7f31e4021000-7f31e8000000 ---p 00000000 00:00 0 
+7f31e8000000-7f31e8021000 rw-p 00000000 00:00 0 
+7f31e8021000-7f31ec000000 ---p 00000000 00:00 0 
+7f31ec000000-7f31ec021000 rw-p 00000000 00:00 0 
+7f31ec021000-7f31f0000000 ---p 00000000 00:00 0 
+7f31f0000000-7f31f0021000 rw-p 00000000 00:00 0 
+7f31f0021000-7f31f4000000 ---p 00000000 00:00 0 
+7f31f4000000-7f31f4021000 rw-p 00000000 00:00 0 
+7f31f4021000-7f31f8000000 ---p 00000000 00:00 0 
+7f31f8000000-7f31f8021000 rw-p 00000000 00:00 0 
+7f31f8021000-7f31fc000000 ---p 00000000 00:00 0 
+7f31fc000000-7f31fc021000 rw-p 00000000 00:00 0 
+7f31fc021000-7f3200000000 ---p 00000000 00:00 0 
+7f3200000000-7f3200021000 rw-p 00000000 00:00 0 
+7f3200021000-7f3204000000 ---p 00000000 00:00 0 
+7f3204000000-7f3204021000 rw-p 00000000 00:00 0 
+7f3204021000-7f3208000000 ---p 00000000 00:00 0 
+7f3208000000-7f3208021000 rw-p 00000000 00:00 0 
+7f3208021000-7f320c000000 ---p 00000000 00:00 0 
+7f320c000000-7f320c021000 rw-p 00000000 00:00 0 
+7f320c021000-7f3210000000 ---p 00000000 00:00 0 
+7f3210000000-7f3210021000 rw-p 00000000 00:00 0 
+7f3210021000-7f3214000000 ---p 00000000 00:00 0 
+7f3214000000-7f3214021000 rw-p 00000000 00:00 0 
+7f3214021000-7f3218000000 ---p 00000000 00:00 0 
+7f3218000000-7f3218021000 rw-p 00000000 00:00 0 
+7f3218021000-7f321c000000 ---p 00000000 00:00 0 
+7f321c000000-7f321c021000 rw-p 00000000 00:00 0 
+7f321c021000-7f3220000000 ---p 00000000 00:00 0 
+7f3220000000-7f3220021000 rw-p 00000000 00:00 0 
+7f3220021000-7f3224000000 ---p 00000000 00:00 0 
+7f3224000000-7f3224021000 rw-p 00000000 00:00 0 
+7f3224021000-7f3228000000 ---p 00000000 00:00 0 
+7f3228000000-7f3228021000 rw-p 00000000 00:00 0 
+7f3228021000-7f322c000000 ---p 00000000 00:00 0 
+7f322c000000-7f322c021000 rw-p 00000000 00:00 0 
+7f322c021000-7f3230000000 ---p 00000000 00:00 0 
+7f3230000000-7f3230021000 rw-p 00000000 00:00 0 
+7f3230021000-7f3234000000 ---p 00000000 00:00 0 
+7f3234000000-7f3234021000 rw-p 00000000 00:00 0 
+7f3234021000-7f3238000000 ---p 00000000 00:00 0 
+7f32380c1000-7f32380c2000 ---p 00000000 00:00 0 
+7f32380c2000-7f32381c2000 rw-p 00000000 00:00 0                          [stack:20696]
+7f32381c2000-7f32381c3000 ---p 00000000 00:00 0 
+7f32381c3000-7f32382c3000 rw-p 00000000 00:00 0                          [stack:20695]
+7f32382c3000-7f32382c4000 ---p 00000000 00:00 0 
+7f32382c4000-7f32383c4000 rw-p 00000000 00:00 0                          [stack:20694]
+7f32383c4000-7f32383c5000 ---p 00000000 00:00 0 
+7f32383c5000-7f32384c5000 rw-p 00000000 00:00 0                          [stack:20693]
+7f32384c5000-7f32384c6000 ---p 00000000 00:00 0 
+7f32384c6000-7f32385c6000 rw-p 00000000 00:00 0                          [stack:20692]
+7f32385c6000-7f32385c7000 ---p 00000000 00:00 0 
+7f32385c7000-7f32386c7000 rw-p 00000000 00:00 0                          [stack:20691]
+7f32386c7000-7f32386c8000 ---p 00000000 00:00 0 
+7f32386c8000-7f32387c8000 rw-p 00000000 00:00 0                          [stack:20690]
+7f32387c8000-7f32387c9000 ---p 00000000 00:00 0 
+7f32387c9000-7f32388c9000 rw-p 00000000 00:00 0                          [stack:20689]
+7f32388c9000-7f32388ca000 ---p 00000000 00:00 0 
+7f32388ca000-7f32389ca000 rw-p 00000000 00:00 0                          [stack:20688]
+7f32389ca000-7f32389cb000 ---p 00000000 00:00 0 
+7f32389cb000-7f3238acb000 rw-p 00000000 00:00 0                          [stack:20687]
+7f3238acb000-7f3238acc000 ---p 00000000 00:00 0 
+7f3238acc000-7f3238bcc000 rw-p 00000000 00:00 0                          [stack:20686]
+7f3238bcc000-7f3238bcd000 ---p 00000000 00:00 0 
+7f3238bcd000-7f3238ccd000 rw-p 00000000 00:00 0                          [stack:20685]
+7f3238ccd000-7f3238cce000 ---p 00000000 00:00 0 
+7f3238cce000-7f3238dce000 rw-p 00000000 00:00 0                          [stack:20684]
+7f3238dce000-7f3238dcf000 ---p 00000000 00:00 0 
+7f3238dcf000-7f3238ecf000 rw-p 00000000 00:00 0                          [stack:20683]
+7f3238ecf000-7f3238ed0000 ---p 00000000 00:00 0 
+7f3238ed0000-7f3238fd0000 rw-p 00000000 00:00 0                          [stack:20682]
+7f3238fd0000-7f3238fd1000 ---p 00000000 00:00 0 
+7f3238fd1000-7f32390d1000 rw-p 00000000 00:00 0                          [stack:20681]
+7f32390d1000-7f32390d2000 ---p 00000000 00:00 0 
+7f32390d2000-7f32391d2000 rw-p 00000000 00:00 0                          [stack:20680]
+7f32391d2000-7f32391d3000 ---p 00000000 00:00 0 
+7f32391d3000-7f32392d3000 rw-p 00000000 00:00 0                          [stack:20679]
+7f32392d3000-7f32392d4000 ---p 00000000 00:00 0 
+7f32392d4000-7f32393d4000 rw-p 00000000 00:00 0                          [stack:20678]
+7f32393d4000-7f32393d5000 ---p 00000000 00:00 0 
+7f32393d5000-7f323b4f5000 rw-p 00000000 00:00 0                          [stack:20677]
+7f323b4f5000-7f323b4f6000 ---p 00000000 00:00 0 
+7f323b4f6000-7f323b5f6000 rw-p 00000000 00:00 0                          [stack:20676]
+7f323b5f6000-7f323b5f7000 ---p 00000000 00:00 0 
+7f323b5f7000-7f323b6f7000 rw-p 00000000 00:00 0                          [stack:20675]
+7f323b6f7000-7f323b6f8000 ---p 00000000 00:00 0 
+7f323b6f8000-7f323b7f8000 rw-p 00000000 00:00 0                          [stack:20674]
+7f323b7f8000-7f323b7f9000 ---p 00000000 00:00 0 
+7f323b7f9000-7f323b8f9000 rw-p 00000000 00:00 0                          [stack:20673]
+7f323b8f9000-7f323b8fa000 ---p 00000000 00:00 0 
+7f323b8fa000-7f323b9fa000 rw-p 00000000 00:00 0                          [stack:20672]
+7f323b9fa000-7f323b9fb000 ---p 00000000 00:00 0 
+7f323b9fb000-7f323bafb000 rw-p 00000000 00:00 0                          [stack:20671]
+7f323bafb000-7f323bafc000 ---p 00000000 00:00 0 
+7f323bafc000-7f323bbfc000 rw-p 00000000 00:00 0                          [stack:20670]
+7f323bbfc000-7f323bbfd000 ---p 00000000 00:00 0 
+7f323bbfd000-7f323bcfd000 rw-p 00000000 00:00 0                          [stack:20669]
+7f323bcfd000-7f323bcfe000 ---p 00000000 00:00 0 
+7f323bcfe000-7f323bdfe000 rw-p 00000000 00:00 0                          [stack:20668]
+7f323bdfe000-7f323bdff000 ---p 00000000 00:00 0 
+7f323bdff000-7f323beff000 rw-p 00000000 00:00 0                          [stack:20667]
+7f323beff000-7f323bf00000 ---p 00000000 00:00 0 
+7f323bf00000-7f323c000000 rw-p 00000000 00:00 0                          [stack:20666]
+7f323c000000-7f323c021000 rw-p 00000000 00:00 0 
+7f323c021000-7f3240000000 ---p 00000000 00:00 0 
+7f3240000000-7f3240021000 rw-p 00000000 00:00 0 
+7f3240021000-7f3244000000 ---p 00000000 00:00 0 
+7f3244000000-7f3244021000 rw-p 00000000 00:00 0 
+7f3244021000-7f3248000000 ---p 00000000 00:00 0 
+7f3248000000-7f3248021000 rw-p 00000000 00:00 0 
+7f3248021000-7f324c000000 ---p 00000000 00:00 0 
+7f324c000000-7f324c021000 rw-p 00000000 00:00 0 
+7f324c021000-7f3250000000 ---p 00000000 00:00 0 
+7f3250000000-7f3250021000 rw-p 00000000 00:00 0 
+7f3250021000-7f3254000000 ---p 00000000 00:00 0 
+7f3254000000-7f3254021000 rw-p 00000000 00:00 0 
+7f3254021000-7f3258000000 ---p 00000000 00:00 0 
+7f3258000000-7f3258021000 rw-p 00000000 00:00 0 
+7f3258021000-7f325c000000 ---p 00000000 00:00 0 
+7f325c000000-7f325c021000 rw-p 00000000 00:00 0 
+7f325c021000-7f3260000000 ---p 00000000 00:00 0 
+7f3260000000-7f3260021000 rw-p 00000000 00:00 0 
+7f3260021000-7f3264000000 ---p 00000000 00:00 0 
+7f3264000000-7f3264021000 rw-p 00000000 00:00 0 
+7f3264021000-7f3268000000 ---p 00000000 00:00 0 
+7f3268000000-7f3268021000 rw-p 00000000 00:00 0 
+7f3268021000-7f326c000000 ---p 00000000 00:00 0 
+7f326c000000-7f326c021000 rw-p 00000000 00:00 0 
+7f326c021000-7f3270000000 ---p 00000000 00:00 0 
+7f3270000000-7f3270021000 rw-p 00000000 00:00 0 
+7f3270021000-7f3274000000 ---p 00000000 00:00 0 
+7f3274000000-7f3274021000 rw-p 00000000 00:00 0 
+7f3274021000-7f3278000000 ---p 00000000 00:00 0 
+7f3278000000-7f3278021000 rw-p 00000000 00:00 0 
+7f3278021000-7f327c000000 ---p 00000000 00:00 0 
+7f327c000000-7f327c021000 rw-p 00000000 00:00 0 
+7f327c021000-7f3280000000 ---p 00000000 00:00 0 
+7f3280000000-7f3280021000 rw-p 00000000 00:00 0 
+7f3280021000-7f3284000000 ---p 00000000 00:00 0 
+7f3284000000-7f3284021000 rw-p 00000000 00:00 0 
+7f3284021000-7f3288000000 ---p 00000000 00:00 0 
+7f3288000000-7f3288021000 rw-p 00000000 00:00 0 
+7f3288021000-7f328c000000 ---p 00000000 00:00 0 
+7f328c0f1000-7f328c0f2000 ---p 00000000 00:00 0 
+7f328c0f2000-7f328c1f2000 rw-p 00000000 00:00 0                          [stack:20665]
+7f328c1f2000-7f328c1f3000 ---p 00000000 00:00 0 
+7f328c1f3000-7f328c2f3000 rw-p 00000000 00:00 0                          [stack:20664]
+7f328c2f3000-7f328c2f4000 ---p 00000000 00:00 0 
+7f328c2f4000-7f328c3f4000 rw-p 00000000 00:00 0                          [stack:20663]
+7f328c3f4000-7f328c3f5000 ---p 00000000 00:00 0 
+7f328c3f5000-7f328c4f5000 rw-p 00000000 00:00 0                          [stack:20661]
+7f328c4f5000-7f328c4f6000 ---p 00000000 00:00 0 
+7f328c4f6000-7f328c5f6000 rw-p 00000000 00:00 0                          [stack:20660]
+7f328c5f6000-7f328c5f7000 ---p 00000000 00:00 0 
+7f328c5f7000-7f328c6f7000 rw-p 00000000 00:00 0                          [stack:20659]
+7f328c6f7000-7f328c6f8000 ---p 00000000 00:00 0 
+7f328c6f8000-7f328c7f8000 rw-p 00000000 00:00 0                          [stack:20658]
+7f328c7f8000-7f328c7f9000 ---p 00000000 00:00 0 
+7f328c7f9000-7f328c8f9000 rw-p 00000000 00:00 0                          [stack:20657]
+7f328c8f9000-7f328c8fa000 ---p 00000000 00:00 0 
+7f328c8fa000-7f328c9fa000 rw-p 00000000 00:00 0                          [stack:20656]
+7f328c9fa000-7f328c9fb000 ---p 00000000 00:00 0 
+7f328c9fb000-7f328cafb000 rw-p 00000000 00:00 0                          [stack:20655]
+7f328cafb000-7f328cafc000 ---p 00000000 00:00 0 
+7f328cafc000-7f328cbfc000 rw-p 00000000 00:00 0                          [stack:20654]
+7f328cbfc000-7f328cbfd000 ---p 00000000 00:00 0 
+7f328cbfd000-7f328ccfd000 rw-p 00000000 00:00 0                          [stack:20653]
+7f328ccfd000-7f328ccfe000 ---p 00000000 00:00 0 
+7f328ccfe000-7f328cdfe000 rw-p 00000000 00:00 0                          [stack:20652]
+7f328cdfe000-7f328cdff000 ---p 00000000 00:00 0 
+7f328cdff000-7f328ceff000 rw-p 00000000 00:00 0                          [stack:20651]
+7f328ceff000-7f328cf00000 ---p 00000000 00:00 0 
+7f328cf00000-7f328d000000 rw-p 00000000 00:00 0                          [stack:20650]
+7f328d000000-7f328d400000 rwxp 00000000 00:00 0 
+7f328d400000-7f329c000000 ---p 00000000 00:00 0 
+7f329c000000-7f329c16b000 rw-p 00000000 00:00 0 
+7f329c16b000-7f32a0000000 ---p 00000000 00:00 0 
+7f32a009e000-7f32a009f000 ---p 00000000 00:00 0 
+7f32a009f000-7f32a019f000 rw-p 00000000 00:00 0                          [stack:20649]
+7f32a019f000-7f32a01a0000 ---p 00000000 00:00 0 
+7f32a01a0000-7f32a02a0000 rw-p 00000000 00:00 0                          [stack:20647]
+7f32a02a0000-7f32a02a1000 ---p 00000000 00:00 0 
+7f32a02a1000-7f32a03a1000 rw-p 00000000 00:00 0                          [stack:20646]
+7f32a03a1000-7f32a03a2000 ---p 00000000 00:00 0 
+7f32a03a2000-7f32a04a2000 rw-p 00000000 00:00 0                          [stack:20645]
+7f32a04a2000-7f32a04a3000 ---p 00000000 00:00 0 
+7f32a04a3000-7f32a05a3000 rw-p 00000000 00:00 0                          [stack:20644]
+7f32a05a3000-7f32a05a4000 ---p 00000000 00:00 0 
+7f32a05a4000-7f32a06ae000 rw-p 00000000 00:00 0                          [stack:20643]
+7f32a06ae000-7f32a0a64000 ---p 00000000 00:00 0 
+7f32a0a64000-7f32a0a6c000 r-xp 00000000 08:01 19536154                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/libzip.so
+7f32a0a6c000-7f32a0c6b000 ---p 00008000 08:01 19536154                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/libzip.so
+7f32a0c6b000-7f32a0c6c000 r--p 00007000 08:01 19536154                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/libzip.so
+7f32a0c6c000-7f32a0c6d000 rw-p 00008000 08:01 19536154                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/libzip.so
+7f32a0c6d000-7f32a0c79000 r-xp 00000000 08:01 18355966                   /usr/lib64/libnss_files-2.17.so
+7f32a0c79000-7f32a0e78000 ---p 0000c000 08:01 18355966                   /usr/lib64/libnss_files-2.17.so
+7f32a0e78000-7f32a0e79000 r--p 0000b000 08:01 18355966                   /usr/lib64/libnss_files-2.17.so
+7f32a0e79000-7f32a0e7a000 rw-p 0000c000 08:01 18355966                   /usr/lib64/libnss_files-2.17.so
+7f32a0e7a000-7f32a0e80000 rw-p 00000000 00:00 0 
+7f32a0e80000-7f32a0ead000 r-xp 00000000 08:01 19536136                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/libjava.so
+7f32a0ead000-7f32a10ad000 ---p 0002d000 08:01 19536136                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/libjava.so
+7f32a10ad000-7f32a10ae000 r--p 0002d000 08:01 19536136                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/libjava.so
+7f32a10ae000-7f32a10b0000 rw-p 0002e000 08:01 19536136                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/libjava.so
+7f32a10b0000-7f32a10bd000 r-xp 00000000 08:01 19536153                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/libverify.so
+7f32a10bd000-7f32a12bc000 ---p 0000d000 08:01 19536153                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/libverify.so
+7f32a12bc000-7f32a12be000 r--p 0000c000 08:01 19536153                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/libverify.so
+7f32a12be000-7f32a12bf000 rw-p 0000e000 08:01 19536153                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/libverify.so
+7f32a12bf000-7f32a12c6000 r-xp 00000000 08:01 18355969                   /usr/lib64/librt-2.17.so
+7f32a12c6000-7f32a14c5000 ---p 00007000 08:01 18355969                   /usr/lib64/librt-2.17.so
+7f32a14c5000-7f32a14c6000 r--p 00006000 08:01 18355969                   /usr/lib64/librt-2.17.so
+7f32a14c6000-7f32a14c7000 rw-p 00007000 08:01 18355969                   /usr/lib64/librt-2.17.so
+7f32a14c7000-7f32a14dc000 r-xp 00000000 08:01 18357461                   /usr/lib64/libgcc_s-4.8.5-20150702.so.1
+7f32a14dc000-7f32a16db000 ---p 00015000 08:01 18357461                   /usr/lib64/libgcc_s-4.8.5-20150702.so.1
+7f32a16db000-7f32a16dc000 r--p 00014000 08:01 18357461                   /usr/lib64/libgcc_s-4.8.5-20150702.so.1
+7f32a16dc000-7f32a16dd000 rw-p 00015000 08:01 18357461                   /usr/lib64/libgcc_s-4.8.5-20150702.so.1
+7f32a16dd000-7f32a17de000 r-xp 00000000 08:01 18355582                   /usr/lib64/libm-2.17.so
+7f32a17de000-7f32a19dd000 ---p 00101000 08:01 18355582                   /usr/lib64/libm-2.17.so
+7f32a19dd000-7f32a19de000 r--p 00100000 08:01 18355582                   /usr/lib64/libm-2.17.so
+7f32a19de000-7f32a19df000 rw-p 00101000 08:01 18355582                   /usr/lib64/libm-2.17.so
+7f32a19df000-7f32a1ac8000 r-xp 00000000 08:01 18350696                   /usr/lib64/libstdc++.so.6.0.19
+7f32a1ac8000-7f32a1cc8000 ---p 000e9000 08:01 18350696                   /usr/lib64/libstdc++.so.6.0.19
+7f32a1cc8000-7f32a1cd0000 r--p 000e9000 08:01 18350696                   /usr/lib64/libstdc++.so.6.0.19
+7f32a1cd0000-7f32a1cd2000 rw-p 000f1000 08:01 18350696                   /usr/lib64/libstdc++.so.6.0.19
+7f32a1cd2000-7f32a1ce7000 rw-p 00000000 00:00 0 
+7f32a1ce7000-7f32a29a7000 r-xp 00000000 08:01 19536157                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/server/libjvm.so
+7f32a29a7000-7f32a2ba7000 ---p 00cc0000 08:01 19536157                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/server/libjvm.so
+7f32a2ba7000-7f32a2c52000 r--p 00cc0000 08:01 19536157                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/server/libjvm.so
+7f32a2c52000-7f32a2c7b000 rw-p 00d6b000 08:01 19536157                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/server/libjvm.so
+7f32a2c7b000-7f32a2cae000 rw-p 00000000 00:00 0 
+7f32a2cae000-7f32a2e66000 r-xp 00000000 08:01 18352869                   /usr/lib64/libc-2.17.so
+7f32a2e66000-7f32a3066000 ---p 001b8000 08:01 18352869                   /usr/lib64/libc-2.17.so
+7f32a3066000-7f32a306a000 r--p 001b8000 08:01 18352869                   /usr/lib64/libc-2.17.so
+7f32a306a000-7f32a306c000 rw-p 001bc000 08:01 18352869                   /usr/lib64/libc-2.17.so
+7f32a306c000-7f32a3071000 rw-p 00000000 00:00 0 
+7f32a3071000-7f32a3073000 r-xp 00000000 08:01 18355580                   /usr/lib64/libdl-2.17.so
+7f32a3073000-7f32a3273000 ---p 00002000 08:01 18355580                   /usr/lib64/libdl-2.17.so
+7f32a3273000-7f32a3274000 r--p 00002000 08:01 18355580                   /usr/lib64/libdl-2.17.so
+7f32a3274000-7f32a3275000 rw-p 00003000 08:01 18355580                   /usr/lib64/libdl-2.17.so
+7f32a3275000-7f32a3283000 r-xp 00000000 08:01 19536123                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/jli/libjli.so
+7f32a3283000-7f32a3482000 ---p 0000e000 08:01 19536123                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/jli/libjli.so
+7f32a3482000-7f32a3483000 r--p 0000d000 08:01 19536123                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/jli/libjli.so
+7f32a3483000-7f32a3484000 rw-p 0000e000 08:01 19536123                   /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.151-1.b12.el7_4.x86_64/jre/lib/amd64/jli/libjli.so
+7f32a3484000-7f32a3499000 r-xp 00000000 08:01 18350701                   /usr/lib64/libz.so.1.2.7
+7f32a3499000-7f32a3698000 ---p 00015000 08:01 18350701                   /usr/lib64/libz.so.1.2.7
+7f32a3698000-7f32a3699000 r--p 00014000 08:01 18350701                   /usr/lib64/libz.so.1.2.7
+7f32a3699000-7f32a369a000 rw-p 00015000 08:01 18350701                   /usr/lib64/libz.so.1.2.7
+7f32a369a000-7f32a36b1000 r-xp 00000000 08:01 18350676                   /usr/lib64/libpthread-2.17.so
+7f32a36b1000-7f32a38b0000 ---p 00017000 08:01 18350676                   /usr/lib64/libpthread-2.17.so
+7f32a38b0000-7f32a38b1000 r--p 00016000 08:01 18350676                   /usr/lib64/libpthread-2.17.so
+7f32a38b1000-7f32a38b2000 rw-p 00017000 08:01 18350676                   /usr/lib64/libpthread-2.17.so
+7f32a38b2000-7f32a38b6000 rw-p 00000000 00:00 0 
+7f32a38b6000-7f32a38d7000 r-xp 00000000 08:01 18350643                   /usr/lib64/ld-2.17.so
+7f32a395e000-7f32a39c3000 rw-p 00000000 00:00 0 
+7f32a39c3000-7f32a39c6000 ---p 00000000 00:00 0 
+7f32a39c6000-7f32a3aca000 rw-p 00000000 00:00 0                          [stack:20642]
+7f32a3aca000-7f32a3acc000 rw-p 00000000 00:00 0 
+7f32a3acc000-7f32a3ad4000 rw-s 00000000 08:01 61344043                   /tmp/hsperfdata_root/20641
+7f32a3ad4000-7f32a3ad5000 rw-p 00000000 00:00 0 
+7f32a3ad5000-7f32a3ad6000 r--p 00000000 00:00 0 
+7f32a3ad6000-7f32a3ad7000 rw-p 00000000 00:00 0 
+7f32a3ad7000-7f32a3ad8000 r--p 00021000 08:01 18350643                   /usr/lib64/ld-2.17.so
+7f32a3ad8000-7f32a3ad9000 rw-p 00022000 08:01 18350643                   /usr/lib64/ld-2.17.so
+7f32a3ad9000-7f32a3ada000 rw-p 00000000 00:00 0 
+7fff9a4fb000-7fff9a51d000 rw-p 00000000 00:00 0                          [stack]
+7fff9a57d000-7fff9a57f000 r-xp 00000000 00:00 0                          [vdso]
+ffffffffff600000-ffffffffff601000 r-xp 00000000 00:00 0                  [vsyscall]
+
+VM Arguments:
+jvm_args: -Djava.util.logging.config.file=/usr/local/saiku/saiku/saiku-server/target/dist/saiku-server/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Xms10G -Xmx10G -XX:+UseG1GC -XX:GCPauseIntervalMillis=300 -XX:MaxGCPauseMillis=200 -XX:ParallelGCThreads=20 -XX:ConcGCThreads=5 -XX:InitiatingHeapOccupancyPercent=0 -XX:G1ReservePercent=10 -XX:ParallelGCThreads=32 -XX:ConcGCThreads=32 -XX:+UseStringDeduplication -XX:+UseLargePages -XX:+AggressiveOpts -Dfile.encoding=UTF-8 -Dorg.apache.tomcat.util.buf.UDecoder.ALLOW_ENCODED_SLASH=true -Djava.awt.headless=true -Djava.endorsed.dirs=/usr/local/saiku/saiku/saiku-server/target/dist/saiku-server/tomcat/endorsed -Dcatalina.base=/usr/local/saiku/saiku/saiku-server/target/dist/saiku-server/tomcat -Dcatalina.home=/usr/local/saiku/saiku/saiku-server/target/dist/saiku-server/tomcat -Djava.io.tmpdir=/usr/local/saiku/saiku/saiku-server/target/dist/saiku-server/tomcat/temp 
+java_command: org.apache.catalina.startup.Bootstrap start
+java_class_path (initial): /usr/local/saiku/saiku/saiku-server/target/dist/saiku-server/tomcat/bin/bootstrap.jar:/usr/local/saiku/saiku/saiku-server/target/dist/saiku-server/tomcat/bin/tomcat-juli.jar
+Launcher Type: SUN_STANDARD
+
+Environment Variables:
+JAVA_HOME=/usr
+CLASSPATH=/usr/local/saiku/saiku/saiku-server/target/dist/saiku-server/tomcat/bin/bootstrap.jar:/usr/local/saiku/saiku/saiku-server/target/dist/saiku-server/tomcat/bin/tomcat-juli.jar
+PATH=/root/.local/bin:/Spark/spark/bin:/usr/local/anaconda2/bin:/usr/lib64/qt-3.3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/usr/local/go/bin:/usr/local/scripts:/usr/bin:/opt/hadoop/sbin:/opt/hadoop/bin:/Sqoop/sqoop/bin:/HBase/hbase//bin:/Hive/hive/bin:/Hive/derby/bin:/opt/phantomjs/phantomjs-1.9.8-linux-x86_64/bin:/A_Drill/apache_drill/bin:/Zookeeper/zookeeper/bin:/Scala/scala/bin:/usr/local/packer:/usr/local/go/bin:/root/bin
+SHELL=/bin/bash
+
+Signal Handlers:
+SIGSEGV: [libjvm.so+0xab05b0], sa_mask[0]=11111111011111111101111111111110, sa_flags=SA_RESTART|SA_SIGINFO
+SIGBUS: [libjvm.so+0xab05b0], sa_mask[0]=11111111011111111101111111111110, sa_flags=SA_RESTART|SA_SIGINFO
+SIGFPE: [libjvm.so+0x8a8b20], sa_mask[0]=11111111011111111101111111111110, sa_flags=SA_RESTART|SA_SIGINFO
+SIGPIPE: [libjvm.so+0x8a8b20], sa_mask[0]=11111111011111111101111111111110, sa_flags=SA_RESTART|SA_SIGINFO
+SIGXFSZ: [libjvm.so+0x8a8b20], sa_mask[0]=11111111011111111101111111111110, sa_flags=SA_RESTART|SA_SIGINFO
+SIGILL: [libjvm.so+0x8a8b20], sa_mask[0]=11111111011111111101111111111110, sa_flags=SA_RESTART|SA_SIGINFO
+SIGUSR1: SIG_DFL, sa_mask[0]=00000000000000000000000000000000, sa_flags=none
+SIGUSR2: [libjvm.so+0x8a89d0], sa_mask[0]=00000000000000000000000000000000, sa_flags=SA_RESTART|SA_SIGINFO
+SIGHUP: SIG_DFL, sa_mask[0]=00000000000000000000000000000000, sa_flags=none
+SIGINT: SIG_IGN, sa_mask[0]=00000000000000000000000000000000, sa_flags=none
+SIGTERM: SIG_DFL, sa_mask[0]=00000000000000000000000000000000, sa_flags=none
+SIGQUIT: SIG_IGN, sa_mask[0]=00000000000000000000000000000000, sa_flags=none
+
+
+---------------  S Y S T E M  ---------------
+
+OS:CentOS Linux release 7.4.1708 (Core) 
+
+uname:Linux 3.10.0-514.26.2.el7.x86_64 #1 SMP Tue Jul 4 15:04:05 UTC 2017 x86_64
+libc:glibc 2.17 NPTL 2.17 
+rlimit: STACK 8192k, CORE 0k, NPROC 256130, NOFILE 500000, AS infinity
+load average:89.61 93.31 93.82
+
+/proc/meminfo:
+MemTotal:       65589060 kB
+MemFree:          352540 kB
+MemAvailable:    1344396 kB
+Buffers:           24288 kB
+Cached:          4655112 kB
+SwapCached:            0 kB
+Active:         59833640 kB
+Inactive:        4524576 kB
+Active(anon):   59580308 kB
+Inactive(anon):  3392084 kB
+Active(file):     253332 kB
+Inactive(file):  1132492 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Dirty:              1080 kB
+Writeback:             0 kB
+AnonPages:      59679128 kB
+Mapped:           122508 kB
+Shmem:           3292968 kB
+Slab:             232152 kB
+SReclaimable:     115868 kB
+SUnreclaim:       116284 kB
+KernelStack:       60032 kB
+PageTables:       157560 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:    32794528 kB
+Committed_AS:   133032820 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:      656260 kB
+VmallocChunk:   34358423548 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:  44722176 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+DirectMap4k:      239888 kB
+DirectMap2M:    23654400 kB
+DirectMap1G:    42991616 kB
+
+
+CPU:total 8 (initial active 8) (4 cores per cpu, 2 threads per core) family 6 model 94 stepping 3, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, rtm, 3dnowpref, lzcnt, ht, tsc, tscinvbit, bmi1, bmi2, adx
+
+/proc/cpuinfo:
+processor	: 0
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 94
+model name	: Intel(R) Xeon(R) CPU E3-1275 v5 @ 3.60GHz
+stepping	: 3
+microcode	: 0xba
+cpu MHz		: 3784.781
+cache size	: 8192 KB
+physical id	: 0
+siblings	: 8
+core id		: 0
+cpu cores	: 4
+apicid		: 0
+initial apicid	: 0
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 22
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf eagerfpu pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch ida arat epb pln pts dtherm hwp hwp_noitfy hwp_act_window hwp_epp intel_pt tpr_shadow vnmi flexpriority ept vpid fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm mpx rdseed adx smap clflushopt xsaveopt xsavec xgetbv1
+bogomips	: 7200.00
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 1
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 94
+model name	: Intel(R) Xeon(R) CPU E3-1275 v5 @ 3.60GHz
+stepping	: 3
+microcode	: 0xba
+cpu MHz		: 3764.953
+cache size	: 8192 KB
+physical id	: 0
+siblings	: 8
+core id		: 1
+cpu cores	: 4
+apicid		: 2
+initial apicid	: 2
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 22
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf eagerfpu pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch ida arat epb pln pts dtherm hwp hwp_noitfy hwp_act_window hwp_epp intel_pt tpr_shadow vnmi flexpriority ept vpid fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm mpx rdseed adx smap clflushopt xsaveopt xsavec xgetbv1
+bogomips	: 7200.00
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 2
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 94
+model name	: Intel(R) Xeon(R) CPU E3-1275 v5 @ 3.60GHz
+stepping	: 3
+microcode	: 0xba
+cpu MHz		: 3725.718
+cache size	: 8192 KB
+physical id	: 0
+siblings	: 8
+core id		: 2
+cpu cores	: 4
+apicid		: 4
+initial apicid	: 4
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 22
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf eagerfpu pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch ida arat epb pln pts dtherm hwp hwp_noitfy hwp_act_window hwp_epp intel_pt tpr_shadow vnmi flexpriority ept vpid fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm mpx rdseed adx smap clflushopt xsaveopt xsavec xgetbv1
+bogomips	: 7200.00
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 3
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 94
+model name	: Intel(R) Xeon(R) CPU E3-1275 v5 @ 3.60GHz
+stepping	: 3
+microcode	: 0xba
+cpu MHz		: 3830.484
+cache size	: 8192 KB
+physical id	: 0
+siblings	: 8
+core id		: 3
+cpu cores	: 4
+apicid		: 6
+initial apicid	: 6
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 22
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf eagerfpu pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch ida arat epb pln pts dtherm hwp hwp_noitfy hwp_act_window hwp_epp intel_pt tpr_shadow vnmi flexpriority ept vpid fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm mpx rdseed adx smap clflushopt xsaveopt xsavec xgetbv1
+bogomips	: 7200.00
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 4
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 94
+model name	: Intel(R) Xeon(R) CPU E3-1275 v5 @ 3.60GHz
+stepping	: 3
+microcode	: 0xba
+cpu MHz		: 3734.015
+cache size	: 8192 KB
+physical id	: 0
+siblings	: 8
+core id		: 0
+cpu cores	: 4
+apicid		: 1
+initial apicid	: 1
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 22
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf eagerfpu pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch ida arat epb pln pts dtherm hwp hwp_noitfy hwp_act_window hwp_epp intel_pt tpr_shadow vnmi flexpriority ept vpid fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm mpx rdseed adx smap clflushopt xsaveopt xsavec xgetbv1
+bogomips	: 7200.00
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 5
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 94
+model name	: Intel(R) Xeon(R) CPU E3-1275 v5 @ 3.60GHz
+stepping	: 3
+microcode	: 0xba
+cpu MHz		: 3685.781
+cache size	: 8192 KB
+physical id	: 0
+siblings	: 8
+core id		: 1
+cpu cores	: 4
+apicid		: 3
+initial apicid	: 3
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 22
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf eagerfpu pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch ida arat epb pln pts dtherm hwp hwp_noitfy hwp_act_window hwp_epp intel_pt tpr_shadow vnmi flexpriority ept vpid fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm mpx rdseed adx smap clflushopt xsaveopt xsavec xgetbv1
+bogomips	: 7200.00
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 6
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 94
+model name	: Intel(R) Xeon(R) CPU E3-1275 v5 @ 3.60GHz
+stepping	: 3
+microcode	: 0xba
+cpu MHz		: 3769.171
+cache size	: 8192 KB
+physical id	: 0
+siblings	: 8
+core id		: 2
+cpu cores	: 4
+apicid		: 5
+initial apicid	: 5
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 22
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf eagerfpu pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch ida arat epb pln pts dtherm hwp hwp_noitfy hwp_act_window hwp_epp intel_pt tpr_shadow vnmi flexpriority ept vpid fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm mpx rdseed adx smap clflushopt xsaveopt xsavec xgetbv1
+bogomips	: 7200.00
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 7
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 94
+model name	: Intel(R) Xeon(R) CPU E3-1275 v5 @ 3.60GHz
+stepping	: 3
+microcode	: 0xba
+cpu MHz		: 3727.546
+cache size	: 8192 KB
+physical id	: 0
+siblings	: 8
+core id		: 3
+cpu cores	: 4
+apicid		: 7
+initial apicid	: 7
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 22
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf eagerfpu pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch ida arat epb pln pts dtherm hwp hwp_noitfy hwp_act_window hwp_epp intel_pt tpr_shadow vnmi flexpriority ept vpid fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm mpx rdseed adx smap clflushopt xsaveopt xsavec xgetbv1
+bogomips	: 7200.00
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+
+
+Memory: 4k page, physical 65589060k(352540k free), swap 0k(0k free)
+
+vm_info: OpenJDK 64-Bit Server VM (25.151-b12) for linux-amd64 JRE (1.8.0_151-b12), built on Oct 20 2017 13:44:55 by "mockbuild" with gcc 4.8.5 20150623 (Red Hat 4.8.5-16)
+
+time: Wed May 30 08:44:11 2018
+elapsed time: 0 seconds (0d 0h 0m 0s)
+

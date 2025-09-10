@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<dataSource>
+    <advanced>false</advanced>
+    <driver>mondrian.olap4j.MondrianOlap4jDriver</driver>
+    <id>9c070706-fcc0-43e8-b4bc-aa10f57a8e39</id>
+    <location>jdbc:mondrian:Jdbc=jdbc:mysql://209.126.220.11:5029/Ain;Catalog=mondrian:///datasources/AmazonCoreBrandTrack.xml;JdbcDrivers=com.mysql.jdbc.Driver</location>
+    <name>Amazon Brand Track</name>
+    <password>phpapp</password>
+    <schema>/datasources/AmazonCoreBrandTrack.xml</schema>
+    <securityenabled>true</securityenabled>
+    <securitytype>one2one</securitytype>
+    <type>OLAP</type>
+    <username>phpapp</username>
+</dataSource>

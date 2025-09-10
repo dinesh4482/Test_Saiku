@@ -1,0 +1,7 @@
+---
+apiVersion: v2
+name: imi-saiku-prod-ue1
+description: Saiku MDL Dashboard
+type: application
+version: 0.1.0
+appVersion: 0.1.0

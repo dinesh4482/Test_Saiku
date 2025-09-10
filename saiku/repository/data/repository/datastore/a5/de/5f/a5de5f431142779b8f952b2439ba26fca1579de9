@@ -1,0 +1,7 @@
+rant>
+</Role>
+<Role name="ROLE_INFORMATE_NEW">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+</schema>

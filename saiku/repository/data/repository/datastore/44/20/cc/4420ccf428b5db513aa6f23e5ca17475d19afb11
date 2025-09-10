@@ -1,0 +1,1092 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<schema metamodelVersion="4.0" name="Amazon Core Brand Track">
+<PhysicalSchema>
+<!-- Link With Rolling Week Piece -->
+<Link source="awareness_fact_v3" target="rollingweek_info">
+<ForeignKey>
+<column name="user_id"/>
+</ForeignKey>
+</Link>
+
+<Link source="awareness_fact_v3" target="tag_d">
+<ForeignKey>
+<column name="tag_id"/>
+</ForeignKey>
+</Link>
+
+<Link source="awareness_fact_v3" target="filter_d_v3">
+<ForeignKey>
+<column name="filter_id"/>
+</ForeignKey>
+</Link>
+
+<Link source="apv_fact" target="rollingweek_info">
+<ForeignKey>
+<column name="user_id"/>
+</ForeignKey>
+</Link>
+<Link source="BrandCategory_KPI_fact_v2" target="rollingweek_info">
+<ForeignKey>
+<column name="user_id"/>
+</ForeignKey>
+</Link>
+<Link source="ad_kpi_d" target="rollingweek_info">
+<ForeignKey>
+<column name="user_id"/>
+</ForeignKey>
+</Link>
+<!-- Link with APV_d -->
+<Link source="apv_fact" target="APV_d">
+<ForeignKey>
+<column name="apv_id"/>
+</ForeignKey>
+</Link>
+<!-- Link With brands_d -->
+<Link source="awareness_fact_v3" target="brands_d">
+<ForeignKey>
+<column name="brand_id"/>
+</ForeignKey>
+</Link>
+<Link source="BrandCategory_KPI_fact_v2" target="brands_d">
+<ForeignKey>
+<column name="brand_id"/>
+</ForeignKey>
+</Link>
+<Link source="ad_kpi_d" target="AdLanguage">
+<ForeignKey>
+<column name="ad_id"/>
+</ForeignKey>
+</Link>
+<!-- Link With user_d -->
+<Link source="apv_fact" target="user_d">
+<ForeignKey>
+<column name="user_id"/>
+</ForeignKey>
+</Link>
+<Link source="awareness_fact_v3" target="user_d">
+<ForeignKey>
+<column name="user_id"/>
+</ForeignKey>
+</Link>
+<Link source="BrandCategory_KPI_fact_v2" target="user_d">
+<ForeignKey>
+<column name="user_id"/>
+</ForeignKey>
+</Link>
+<Link source="ad_kpi_d" target="user_d">
+<ForeignKey>
+<column name="user_id"/>
+</ForeignKey>
+</Link>
+<!-- Link With awareness/BrandKPI userbrand_d -->
+<!--Link source="awareness_fact_v3" target="userbrand_d_v2">
+<ForeignKey>
+<column name="filter_id"/>
+</ForeignKey>
+</Link-->
+<!--Link source="awareness_fact_v3" target="filter_d">
+<ForeignKey>
+<column name="filter_id"/>
+</ForeignKey>
+</Link-->
+<Link source="BrandCategory_KPI_fact_v2" target="filter_d_category">
+<ForeignKey>
+<column name="filter_id"/>
+</ForeignKey>
+</Link>
+<Link source="BrandCategory_KPI_fact_v2" target="userbrand_category_d_v2">
+<ForeignKey>
+<column name="filter_id"/>
+</ForeignKey>
+</Link>
+<Link source="ad_kpi_d" target="AdUser_d">
+<ForeignKey>
+<column name="AdUserId"/>
+</ForeignKey>
+</Link>
+<Link source="awareness_fact_users" target="user_d">
+<ForeignKey>
+<column name="user_id"/>
+</ForeignKey>
+</Link>
+<Link source="BrandCategory_KPI_fact_users" target="user_d">
+<ForeignKey>
+<column name="user_id"/>
+</ForeignKey>
+</Link>
+<Link source="awareness_fact_users" target="rollingweek_info">
+<ForeignKey>
+<column name="user_id"/>
+</ForeignKey>
+</Link>
+<Link source="BrandCategory_KPI_fact_users" target="rollingweek_info">
+<ForeignKey>
+<column name="user_id"/>
+</ForeignKey>
+</Link>
+<Table name="user_d">
+<Key>
+<Column name="user_id" />
+</Key>
+</Table>
+<!--Table name="userbrand_d_v2">
+<Key>
+<Column name="filter_id" />
+</Key>
+</Table-->
+<Table name="AdUser_d">
+<Key>
+<Column name="AdUserId" />
+</Key>
+</Table>
+<Table name="userbrand_category_d_v2">
+<Key>
+<Column name="filter_id" />
+</Key>
+</Table>
+<Table name="APV_d">
+<Key>
+<Column name="apv_id" />
+</Key>
+</Table>
+<Table name="filter_d_v3">
+<Key>
+<Column name="filter_id" />
+</Key>
+</Table>
+<Table name="tag_d">
+<Key>
+<Column name="tag_id" />
+</Key>
+</Table>
+<Table name="filter_d_category">
+<Key>
+<Column name="filter_id" />
+</Key>
+</Table>
+<Table name="apv_fact">
+<Key>
+<Column name="user_id" />
+</Key>
+<ColumnDefs>
+<CalculatedColumnDef name='distinct-weight' type='Numeric'>
+<ExpressionView>
+					<SQL dialect='generic'>
+						DISTINCT(user_id)  					</SQL>
+</ExpressionView>
+</CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="awareness_fact_v3">
+<Key>
+<Column name="user_id" />
+</Key>
+<ColumnDefs>
+<CalculatedColumnDef name='distinct-weight' type='Numeric'>
+<ExpressionView>
+					<SQL dialect='generic'>
+						DISTINCT(user_id)  					</SQL>
+</ExpressionView>
+</CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="awareness_fact_users">
+<Key>
+<Column name="user_id" />
+</Key>
+<ColumnDefs>
+<CalculatedColumnDef name='distinct-weight' type='Numeric'>
+<ExpressionView>
+					<SQL dialect='generic'>
+						DISTINCT(user_id)  					</SQL>
+</ExpressionView>
+</CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="BrandCategory_KPI_fact_v2">
+<Key>
+<Column name="user_id" />
+</Key>
+<ColumnDefs>
+<CalculatedColumnDef name='distinct-weight' type='Numeric'>
+<ExpressionView>
+					<SQL dialect='generic'>
+						DISTINCT(user_id)  					</SQL>
+</ExpressionView>
+</CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="BrandCategory_KPI_fact_users">
+<Key>
+<Column name="user_id" />
+</Key>
+<ColumnDefs>
+<CalculatedColumnDef name='distinct-weight' type='Numeric'>
+<ExpressionView>
+					<SQL dialect='generic'>
+						DISTINCT(user_id)  					</SQL>
+</ExpressionView>
+</CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="ad_kpi_d">
+<Key>
+<Column name="user_id" />
+</Key>
+<ColumnDefs>
+<CalculatedColumnDef name='distinct-weight' type='Numeric'>
+<ExpressionView>
+					<SQL dialect='generic'>
+						DISTINCT(user_id)  					</SQL>
+</ExpressionView>
+</CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="rollingweek_info">
+<Key>
+<Column name="user_id" />
+</Key>
+</Table>
+<Table name="brands_d">
+<Key>
+<Column name="brand_id" />
+</Key>
+</Table>
+<Table name="AdLanguage">
+<Key>
+<Column name="ad_id" />
+</Key>
+</Table>
+</PhysicalSchema>
+<Dimension key="userID" name="Gender" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="userID">
+<Key>
+<Column name="user_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Gender">
+<Key>
+<Column name="Gender" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Genders" name="Gender">
+<Level attribute="Gender" name="Gender" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="userID" name="Week" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="userID">
+<Key>
+<Column name="user_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Week">
+<Key>
+<Column name="Week" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Weeks" name="Week">
+<Level attribute="Week" name="Week" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="userID" name="Month" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="userID">
+<Key>
+<Column name="user_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Month">
+<Key>
+<Column name="Month" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Months" name="Month">
+<Level attribute="Month" name="Month" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="userID" name="Quarter" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="userID">
+<Key>
+<Column name="user_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Quarter">
+<Key>
+<Column name="Quarter" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Quarters" name="Quarter">
+<Level attribute="Quarter" name="Quarter" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="userID" name="City" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="userID">
+<Key>
+<Column name="user_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="City">
+<Key>
+<Column name="City" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Cities" name="City">
+<Level attribute="City" name="City" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="userID" name="TownClass" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="userID">
+<Key>
+<Column name="user_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="TownClass">
+<Key>
+<Column name="TownClass" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All TownClasses" name="TownClass">
+<Level attribute="TownClass" name="TownClass" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="userID" name="Zone" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="userID">
+<Key>
+<Column name="user_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Zone">
+<Key>
+<Column name="Zone" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Zones" name="Zone">
+<Level attribute="Zone" name="Zone" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="userID" name="Age Group" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="userID">
+<Key>
+<Column name="user_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="AgeGroup">
+<Key>
+<Column name="AgeGroup" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All AgeGroups" name="AgeGroup">
+<Level attribute="AgeGroup" name="Age Group" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="userID" name="NCCS" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="userID">
+<Key>
+<Column name="user_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="NCCS">
+<Key>
+<Column name="NCCS" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="NCCS_C">
+<Key>
+<Column name="NCCS_C" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All NCCS" name="NCCS Values">
+<Level attribute="NCCS_C" name="NCCS_COMBINED" />
+<Level attribute="NCCS" name="NCCS" hideMemberIf="Never"/>
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="userID" name="Segments" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="userID">
+<Key>
+<Column name="user_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Segments">
+<Key>
+<Column name="Segments" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Segments" name="Segments">
+<Level attribute="Segments" name="Segments" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="userID" name="Category" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="userID">
+<Key>
+<Column name="user_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="RespCategory">
+<Key>
+<Column name="RespCategory" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Categories" name="RespCategory">
+<Level attribute="RespCategory" name="Category" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="userID" name="Town Class" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="userID">
+<Key>
+<Column name="user_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="TownClass">
+<Key>
+<Column name="TownClass" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Town Classes" name="TownClass">
+<Level attribute="TownClass" name="Town Class" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<!--Dimension key="UserBrandID" name="Brand KPI" table="userbrand_d_v2" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="UserBrandID">
+<Key>
+<Column name="filter_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="BrandKPI">
+<Key>
+<Column name="TAG" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All BrandKPIs" name="BrandKPI">
+<Level attribute="BrandKPI" name="Brand KPI" />
+</Hierarchy>
+</Hierarchies>
+</Dimension-->
+<Dimension key="UserBrandID" name="Filter Tag" table="filter_d_v3" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="UserBrandID">
+<Key>
+<Column name="filter_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Filter Tag">
+<Key>
+<Column name="FilterTag" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All FilterTags" name="Filter Tag">
+<Level attribute="Filter Tag" name="Filter Tag" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+
+
+<Dimension key="TagID" name="Brand KPI" table="tag_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="TagID">
+<Key>
+<Column name="tag_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Brand KPI">
+<Key>
+<Column name="TAG" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All BrandKPIs" name="Brand KPI">
+<Level attribute="Brand KPI" name="Brand KPI" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+
+
+
+<Dimension key="userID" name="Prime Video KPI" table="APV_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="userID">
+<Key>
+<Column name="apv_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="PrimeVideoKPI">
+<Key>
+<Column name="apv_kpi" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All PrimeVideoKPIs" name="PrimeVideoKPI">
+<Level attribute="PrimeVideoKPI" name="Prime Video KPI" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="UserBrandID" name="Brand Category KPI" table="userbrand_category_d_v2" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="UserBrandID">
+<Key>
+<Column name="filter_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="BrandCategoryKPI">
+<Key>
+<Column name="TAG" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All BrandCategoryKPIs" name="BrandCategoryKPI">
+<Level attribute="BrandCategoryKPI" name="Brand Category KPI" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="UserBrandID" name="Filter Tag Category" table="filter_d_category" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="UserBrandID">
+<Key>
+<Column name="filter_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="BrandCategoryKPI">
+<Key>
+<Column name="TOTALTAG" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All BrandCategoryKPIs" name="BrandCategoryKPI">
+<Level attribute="BrandCategoryKPI" name="Brand Category KPI" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="BrandID" name="Brand" table="brands_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="BrandID">
+<Key>
+<Column name="brand_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="BrandName">
+<Key>
+<Column name="brand_name" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Brands" name="BrandName">
+<Level attribute="BrandName" name="Brand" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="UserID" name="Rolling Week" table="rollingweek_info" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+<Key>
+<Column name="user_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="RollingWeek">
+<Key>
+<Column name="rolling_week" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Rolling Weeks" name="RollingWeek">
+<Level attribute="RollingWeek" name="Rolling Week" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="AdID" name="Ad Name" table="AdLanguage" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="AdID">
+<Key>
+<Column name="ad_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="AdName">
+<Key>
+<Column name="Ad_File" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Ad Names" name="AdName">
+<Level attribute="AdName" name="Ad Name" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="AdID" name="Language" table="AdLanguage" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="AdID">
+<Key>
+<Column name="ad_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Language">
+<Key>
+<Column name="Language" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Languages" name="Language">
+<Level attribute="Language" name="Language" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="AdID" name="CampaignName" table="AdLanguage" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="AdID">
+<Key>
+<Column name="ad_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="CampaignName">
+<Key>
+<Column name="Ad_Campaign_Name" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All CampaignNames" name="CampaignName">
+<Level attribute="CampaignName" name="CampaignName" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="AdUserID" name="Ad KPI" table="AdUser_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="AdUserID">
+<Key>
+<Column name="AdUserId" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="AdKPI">
+<Key>
+<Column name="ADKPI" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All AdKPIs" name="AdKPI">
+<Level attribute="AdKPI" name="Ad KPI" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Cube name="Amazon Prime Video Section">
+<Dimensions>
+<Dimension source="Gender" />
+<Dimension source="Week" />
+<Dimension source="Month" />
+<Dimension source="Quarter" />
+<Dimension source="City" />
+<Dimension source="TownClass" />
+<Dimension source="Zone" />
+<Dimension source="Age Group" />
+<Dimension source="NCCS" />
+<Dimension source="Segments" />
+<Dimension source="Category" />
+<Dimension source="Rolling Week" />
+<Dimension source="Prime Video KPI" />
+</Dimensions>
+<MeasureGroups>
+<MeasureGroup name="Usage Metrics" table="apv_fact">
+<DimensionLinks>
+<ForeignKeyLink dimension="Gender" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Week" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Month" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Quarter" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="City" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="TownClass" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Zone" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Age Group" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="NCCS" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Segments" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Category" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Rolling Week" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Prime Video KPI" foreignKeyColumn="apv_id" />
+</DimensionLinks>
+<Measures>
+<Measure aggregator="distinct-count" column="user_id" name="distinctCountofUsersBrand" visible="false" />
+</Measures>
+</MeasureGroup>
+<MeasureGroup name="Base Metrics" table="awareness_fact_users">
+<DimensionLinks>
+<ForeignKeyLink dimension="Gender" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Week" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Month" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Quarter" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="City" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="TownClass" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Zone" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Age Group" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="NCCS" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Segments" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Category" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Rolling Week" foreignKeyColumn="user_id" />
+<NoLink dimension="Prime Video KPI" />
+</DimensionLinks>
+<Measures>
+<Measure aggregator="distinct-count" column="user_id" name="distinctCountofUsers" visible="false" />
+</Measures>
+</MeasureGroup>
+</MeasureGroups>
+<CalculatedMembers>
+<CalculatedMember name="Base" formatString="##0.00" dimension="Measures" visible="true">
+<Formula>
+<![CDATA[Aggregate({[Prime Video KPI].[PrimeVideoKPI].[All PrimeVideoKPIs]}, ValidMeasure([Measures].[distinctCountofUsers]))]]>
+</Formula>
+</CalculatedMember>
+<CalculatedMember name="data in %" dimension="Measures" visible="true" formatString="0%">
+<Formula>
+				[Measures].[distinctCountofUsersBrand]/[Measures].[Base]</Formula>
+</CalculatedMember>
+</CalculatedMembers>
+</Cube>
+<Cube name="Brand Awareness">
+<Dimensions>
+<Dimension source="Gender" />
+<Dimension source="Week" />
+<Dimension source="Month" />
+<Dimension source="Quarter" />
+<Dimension source="City" />
+<Dimension source="TownClass" />
+<Dimension source="Zone" />
+<Dimension source="Age Group" />
+<Dimension source="NCCS" />
+<Dimension source="Segments" />
+<Dimension source="Category" />
+<Dimension source="Brand" />
+<Dimension source="Rolling Week" />
+<Dimension source="Brand KPI" />
+<Dimension source="Filter Tag" />
+</Dimensions>
+<MeasureGroups>
+<MeasureGroup name="Usage Metrics" table="awareness_fact_v3">
+<DimensionLinks>
+<ForeignKeyLink dimension="Gender" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Week" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Month" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Quarter" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="City" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="TownClass" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Zone" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Age Group" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="NCCS" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Segments" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Category" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Brand" foreignKeyColumn="brand_id" />
+<ForeignKeyLink dimension="Rolling Week" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Brand KPI" foreignKeyColumn="tag_id" />
+<ForeignKeyLink dimension="Filter Tag" foreignKeyColumn="filter_id" />
+</DimensionLinks>
+<Measures>
+<Measure aggregator="distinct-count" column="user_id" name="distinctCountofUsersBrand" visible="false" />
+</Measures>
+</MeasureGroup>
+<MeasureGroup name="Base Metrics" table="awareness_fact_users">
+<DimensionLinks>
+<ForeignKeyLink dimension="Gender" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Week" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Month" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Quarter" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="City" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="TownClass" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Zone" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Age Group" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="NCCS" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Segments" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Category" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Rolling Week" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Filter Tag" foreignKeyColumn="filter_id" />
+<NoLink dimension="Brand KPI" />
+<NoLink dimension="Brand" />
+<!--NoLink dimension="Filter Tag" /-->
+</DimensionLinks>
+<Measures>
+<Measure aggregator="distinct-count" column="user_id" name="distinctCountofUsers" visible="false" />
+</Measures>
+</MeasureGroup>
+</MeasureGroups>
+<CalculatedMembers>
+<CalculatedMember name="Base" formatString="##0.00" dimension="Measures" visible="true">
+<Formula>
+<![CDATA[Aggregate({[Filter Tag].[Filter Tag].[All FilterTags]}, ValidMeasure([Measures].[distinctCountofUsers]))]]>
+</Formula>
+</CalculatedMember>
+<CalculatedMember name="Tag" formatString="##0.00" dimension="Measures" visible="true">
+<Formula>
+<![CDATA[Aggregate({[Filter Tag].[Filter Tag].CurrentMember}, [Measures].[distinctCountofUsers])]]>
+</Formula>
+</CalculatedMember>
+<CalculatedMember name="data in %" dimension="Measures" visible="true" formatString="0%">
+<Formula>
+				[Measures].[distinctCountofUsersBrand]/[Measures].[Base]</Formula>
+</CalculatedMember>
+</CalculatedMembers>
+</Cube>
+<Cube name="Brand Category Awareness">
+<Dimensions>
+<Dimension source="Gender" />
+<Dimension source="Week" />
+<Dimension source="Month" />
+<Dimension source="Quarter" />
+<Dimension source="City" />
+<Dimension source="TownClass" />
+<Dimension source="Zone" />
+<Dimension source="Age Group" />
+<Dimension source="NCCS" />
+<Dimension source="Segments" />
+<Dimension source="Category" />
+<Dimension source="Brand" />
+<Dimension source="Rolling Week" />
+<Dimension source="Brand Category KPI" />
+<Dimension source="Filter Tag Category" />
+</Dimensions>
+<MeasureGroups>
+<MeasureGroup name="Usage Metrics" table="BrandCategory_KPI_fact_v2">
+<DimensionLinks>
+<ForeignKeyLink dimension="Gender" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Week" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Month" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Quarter" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="City" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="TownClass" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Zone" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Age Group" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="NCCS" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Segments" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Category" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Brand" foreignKeyColumn="brand_id" />
+<ForeignKeyLink dimension="Rolling Week" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Brand Category KPI" foreignKeyColumn="filter_id" />
+<ForeignKeyLink dimension="Filter Tag Category" foreignKeyColumn="filter_id" />
+</DimensionLinks>
+<Measures>
+<Measure aggregator="distinct-count" column="user_id" name="distinctCountofUsersBrand" visible="false" />
+</Measures>
+</MeasureGroup>
+<MeasureGroup name="Base Metrics" table="BrandCategory_KPI_fact_users">
+<DimensionLinks>
+<ForeignKeyLink dimension="Gender" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Week" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Month" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Quarter" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="City" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="TownClass" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Zone" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Age Group" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="NCCS" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Segments" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Category" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Rolling Week" foreignKeyColumn="user_id" />
+<NoLink dimension="Brand Category KPI" />
+<NoLink dimension="Brand" />
+<NoLink dimension="Filter Tag Category" />
+</DimensionLinks>
+<Measures>
+<Measure aggregator="distinct-count" column="user_id" name="distinctCountofUsers" visible="false" />
+</Measures>
+</MeasureGroup>
+</MeasureGroups>
+<CalculatedMembers>
+<CalculatedMember name="Base" formatString="##0.00" dimension="Measures" visible="true">
+<Formula>
+<![CDATA[Aggregate({[Brand Category KPI].[BrandCategoryKPI].[All BrandCategoryKPIs]} * {[Brand].[BrandName].[All Brands]} * {[Filter Tag Category].[BrandCategoryKPI].[All BrandCategoryKPIs]}, ValidMeasure([Measures].[distinctCountofUsers]))]]>
+</Formula>
+</CalculatedMember>
+<CalculatedMember name="data in %" dimension="Measures" visible="true" formatString="0%">
+<Formula>
+				[Measures].[distinctCountofUsersBrand]/[Measures].[Base]</Formula>
+</CalculatedMember>
+</CalculatedMembers>
+</Cube>
+<Cube name="Ad Evaluation">
+<Dimensions>
+<Dimension source="Gender" />
+<Dimension source="Week" />
+<Dimension source="Month" />
+<Dimension source="Quarter" />
+<Dimension source="City" />
+<Dimension source="TownClass" />
+<Dimension source="Zone" />
+<Dimension source="Age Group" />
+<Dimension source="NCCS" />
+<Dimension source="Segments" />
+<Dimension source="Category" />
+<Dimension source="Rolling Week" />
+<Dimension source="Ad Name" />
+<!--Dimension source="Language" /-->
+<Dimension source="Ad KPI" />
+</Dimensions>
+<MeasureGroups>
+<MeasureGroup name="Usage Metrics" table="ad_kpi_d">
+<DimensionLinks>
+<ForeignKeyLink dimension="Gender" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Week" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Month" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Quarter" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="City" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="TownClass" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Zone" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Age Group" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="NCCS" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Segments" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Category" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Rolling Week" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Ad Name" foreignKeyColumn="ad_id" />
+<!--ForeignKeyLink dimension="Language" foreignKeyColumn="ad_id" /-->
+<ForeignKeyLink dimension="Ad KPI" foreignKeyColumn="AdUserId" />
+</DimensionLinks>
+<Measures>
+<Measure aggregator="distinct-count" column="user_id" name="distinctCountofUsersBrand" visible="false" />
+</Measures>
+</MeasureGroup>
+<MeasureGroup name="Base Metrics" table="awareness_fact_users">
+<DimensionLinks>
+<ForeignKeyLink dimension="Gender" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Week" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Month" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Quarter" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="City" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="TownClass" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Zone" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Age Group" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="NCCS" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Segments" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Category" foreignKeyColumn="user_id" />
+<ForeignKeyLink dimension="Rolling Week" foreignKeyColumn="user_id" />
+<NoLink dimension="Ad KPI" />
+<NoLink dimension="Ad Name" />
+<!--NoLink dimension="Language" /-->
+</DimensionLinks>
+<Measures>
+<Measure aggregator="distinct-count" column="user_id" name="distinctCountofUsers" visible="false" />
+</Measures>
+</MeasureGroup>
+</MeasureGroups>
+<CalculatedMembers>
+<CalculatedMember name="Base" formatString="##0.00" dimension="Measures" visible="true">
+<Formula>
+<![CDATA[Aggregate({[Ad KPI].[AdKPI].[All AdKPIs]}, ValidMeasure([Measures].[distinctCountofUsers]))]]>
+</Formula>
+</CalculatedMember>
+<CalculatedMember name="data in %" dimension="Measures" visible="true" formatString="0%">
+<Formula>
+				[Measures].[distinctCountofUsersBrand]/[Measures].[Base]</Formula>
+</CalculatedMember>
+</CalculatedMembers>
+</Cube>
+<Role name="Amazon Track Client User final">
+<SchemaGrant access="none">
+<CubeGrant cube="Brand Awareness" access="all" />
+<CubeGrant cube="Brand Category Awareness" access="all" />
+<CubeGrant cube="Ad Evaluation" access="all" />
+<CubeGrant cube="Amazon Prime Video Section" access="all" />
+</SchemaGrant>
+</Role>
+<Role name="Amazon Track Client User">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="Operator_Test">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="Amazon ART Internal">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="FacebookSchema">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="LANDJ">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="Telecom_Clients">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="ROLE_NIELSEN_IND_OLDER">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="Amazon Track Client">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="HK_test">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="UC_INAPP_TEST">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="Paisa">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="ROLE_FB">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="ConfluenceMonthly">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+</schema>

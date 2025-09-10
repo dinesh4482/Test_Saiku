@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<schema metamodelVersion="4.0" name="Nielsen INAPP Solutions">
+	<PhysicalSchema>
+		<Link source="UC_News_Category_d" target="UC_INAPP_FACT">
+			<ForeignKey>
+				<Column name="category_id" />
+			</ForeignKey>
+		</Link>
+    			<Table name="UC_News_Category_d">
+            	<Key>
+                	<Column name="category_id" />
+                </Key>
+            </Table>
+						<Table name="UC_INAPP_FACT">
+            	<Key>
+                	<Column name="id" />
+                </Key>
+                <ColumnDefs>
+                	<CalculatedColumnDef name='distinct-weight' type='Numeric'>
+                    	<ExpressionView>
+                        	<SQL dialect='mysql'>
+                            DISTINCT(username</SQL>
+                        </ExpressionView>
+                    </CalculatedColumnDef>
+                </ColumnDefs>
+            </Table>
+			    </PhysicalSchema>
+				<Dimension key="CategoryID" name="UC Usage Categories" table="UC_News_Category_d" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="CategoryID">
+				<Key>
+					<Column name="category_id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="accessedCategory">
+				<Key>
+					<Column name="AccessedCategory" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Access Categories" name="ACCESSEDCATEGORY">
+				<Level attribute="accessedCategory" name="UC Access Catgory" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+		<Dimension key="NewsCategoryID" name="UC News Categories" table="UC_News_Category_d" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="NewsCategoryID">
+				<Key>
+					<Column name="category_id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="UCNewsCategory">
+				<Key>
+					<Column name="UC_News_Category" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All UC News Categories" name="UCNEWSCATEGORY">
+				<Level attribute="UCNewsCategory" name="UC News Catgory" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+		<Dimension key="NewsLangCategoryID" name="Language" table="UC_News_Category_d" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="NewsLangCategoryID">
+				<Key>
+					<Column name="category_id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="language">
+				<Key>
+					<Column name="Language" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Languages" name="LANGUAGE">
+				<Level attribute="language" name="UC News Language" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+		<Dimension key="WebID" name="Website Names" table="UC_News_Category_d" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="WebID">
+				<Key>
+					<Column name="category_id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="webname">
+				<Key>
+					<Column name="WebName" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Websites" name="WEBNAME">
+				<Level attribute="webname" name="Website Name" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+				<Cube name="UC InApp Test Report">
+    	<Dimensions>
+        	<Dimension source="UC Usage Categories" />
+            <Dimension source="UC News Categories" />
+            <Dimension source="Language" />
+			<Dimension source="Website Names" />
+        </Dimensions>
+        <MeasureGroups>
+        	<MeasureGroup name="Usage Metrics" table="UC_INAPP_FACT">
+            	<DimensionLinks>
+                	<ForeignKeyLink dimension="UC Usage Categories" foreignKeyColumn="category_id" />
+                    <ForeignKeyLink dimension="UC News Categories" foreignKeyColumn="category_id" />
+                    <ForeignKeyLink dimension="Language" foreignKeyColumn="category_id" />
+					<ForeignKeyLink dimension="Website Names" foreignKeyColumn="category_id" />
+                </DimensionLinks>
+                <Measures>
+                	<Measure aggregator="sum" column="DPD" name="usageDurationMins" visible="false" />
+					<Measure aggregator="sum" column="TDPD" name="usageTotalMB" visible="false" />
+					<Measure aggregator="sum" column="PVPD" name="usagePageViews" visible="false" />
+					<Measure aggregator="sum" column="SPD" name="usageSessions" visible="false" />
+                    <Measure aggregator="distinct-count" column="username" name="distinctCountofUsers" visible="false" />
+                </Measures>
+            </MeasureGroup>
+        </MeasureGroups>
+        <CalculatedMembers>
+        	<CalculatedMember name="Base" formatString="##0" dimension="Measures" visible="true">
+            	<Formula>
+<![CDATA[Aggregate({[UC Usage Categories].[ACCESSEDCATEGORY].[All Access Categories]*[Website Names].[WEBNAME].[All Websites]}, [Measures].[distinctCountofUsers])]]>
+</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Reach(%)" dimension="Measures" visible="true" formatString="0%">
+            	<Formula>
+[Measures].[distinctCountofUsers]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Duration Per Day" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+[Measures].[usageDurationMins]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+			<CalculatedMember name="Sessions Per Day" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+[Measures].[usageSessions]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+			<CalculatedMember name="Page View Per Day" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+[Measures].[usagePageViews]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+			<CalculatedMember name="Data Usage Per Day" formatString="##0.00" dimension="Measures" visible="true">
+              	<Formula>
+[Measures].[usagePageViews]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+						<CalculatedMember name="Duration Per Day AU" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+[Measures].[Duration Per Day]/[Measures].[Reach(%)]</Formula>
+            </CalculatedMember>
+			<CalculatedMember name="Sessions Per Day AU" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+[Measures].[Sessions Per Day]/[Measures].[Reach(%)]</Formula>
+            </CalculatedMember>
+			<CalculatedMember name="Page View Per Day AU" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+[Measures].[Page View Per Day]/[Measures].[Reach(%)]</Formula>
+            </CalculatedMember>
+			<CalculatedMember name="Data Usage Per Day AU" formatString="##0.00" dimension="Measures" visible="true">
+              	<Formula>
+[Measures].[Data Usage Per Day]/[Measures].[Reach(%)]</Formula>
+            </CalculatedMember>
+        </CalculatedMembers>
+    </Cube>
+				<Role name="UC_INAPP_TEST">
+    	<SchemaGrant access="none">
+        	<CubeGrant cube="UC InApp Test Report" access="all" />
+			        </SchemaGrant>
+    </Role>
+		<Role name="FacebookSchema">
+	<SchemaGrant access="none">
+	</SchemaGrant>
+	</Role>
+		<Role name="LANDJ">
+	<SchemaGrant access="none">
+	</SchemaGrant>
+	</Role>
+	<Role name="Telecom_Clients">
+	<SchemaGrant access="none">
+	</SchemaGrant>
+	</Role>
+	<Role name="Operator_Test">
+	<SchemaGrant access="none">
+	</SchemaGrant>
+	</Role>
+	<Role name="ROLE_NIELSEN_IND_OLDER">
+	<SchemaGrant access="none">
+	</SchemaGrant>
+	</Role>
+</schema>

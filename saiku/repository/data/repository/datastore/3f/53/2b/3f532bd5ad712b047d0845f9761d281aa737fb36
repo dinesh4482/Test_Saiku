@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<dataSource>
+    <advanced>false</advanced>
+    <driver>mondrian.olap4j.MondrianOlap4jDriver</driver>
+    <id>11af6344-a169-41bf-ada0-ba1d97ead31e</id>
+    <location>jdbc:mondrian:Jdbc=jdbc:mysql://209.126.220.11:5029/Ain_client;Catalog=mondrian:///datasources/AmazonCoreBrandTrackClientAP.xml;JdbcDrivers=com.mysql.jdbc.Driver</location>
+    <name>Amazon Clients </name>
+    <password>phpapp</password>
+    <schema>/datasources/AmazonCoreBrandTrackClientAP.xml</schema>
+    <securityenabled>true</securityenabled>
+    <securitytype>one2one</securitytype>
+    <type>OLAP</type>
+    <username>phpapp</username>
+</dataSource>

@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<schema metamodelVersion="4.0" name="DRM Solution">
+	<PhysicalSchema>
+<!-- LIST OF FACTS -->
+		<Table name="ApplicationUsageFact">
+				<Key>
+						<Column name="id" />
+				</Key>
+			<ColumnDefs>
+                			<CalculatedColumnDef name='distinct-weight' type='Numeric'>
+                    				<ExpressionView>
+                        					<SQL dialect='mysql'>
+										DISTINCT(Weight) </SQL>
+                        			</ExpressionView>
+                    		</CalculatedColumnDef>
+                	</ColumnDefs>
+		</Table>
+		<!-- Declare that Dimensions -->
+		<Table name="DemosDimension">
+				<Key>
+						<Column name="DemosID" />
+				</Key>
+		</Table>
+		<Table name="LookupDimension_NEW">
+			<Key>
+				<Column name="LookupID" />
+			</Key>
+		</Table>
+		<!-- Declare those Links -->
+		<Link source="DemosDimension" target="ApplicationUsageFact">
+				<ForeignKey>
+						<Column name="DemosID" />
+				</ForeignKey>
+		</Link>
+		<Link source="LookupDimension_NEW" target="ApplicationUsageFact">
+				<ForeignKey>
+						<Column name="LookupID" />
+				</ForeignKey>
+		</Link>
+	</PhysicalSchema>
+		<Dimension key="CategoryID" name="Master" table="LookupDimension_NEW" visible="true">
+				<Attributes>
+						<Attribute hasHierarchy="false" levelType="Regular" name="CategoryID">
+								<Key>
+										<Column name="LookupID" />
+								</Key>
+						</Attribute>
+						<Attribute hasHierarchy="false" levelType="Regular" name="AppName">
+								<Key>
+										<Column name="Tree_Name" />
+								</Key>
+						</Attribute>
+									<Attribute hasHierarchy="false" levelType="Regular" name="ParentName">
+								<Key>
+										<Column name="PARENT_NAME" />
+								</Key>
+						</Attribute>
+									<Attribute hasHierarchy="false" levelType="Regular" name="BrandName">
+								<Key>
+										<Column name="BRAND_NAME" />
+								</Key>
+						</Attribute>
+				</Attributes>
+				<Hierarchies>
+						<Hierarchy hasAll="true" allMemberName="All Masters" name="MasterInformation">
+						<Level attribute="ParentName" uniqueMembers="true" name="Parent" />
+						<Level attribute="BrandName" uniqueMembers="true" name="Brand" />
+						<Level attribute="AppName" uniqueMembers="true" name="Channel" hideMemberIf="Never"/>
+			</Hierarchy>
+				</Hierarchies>
+		</Dimension>
+					<Dimension key="GenderID" name="Gender" table="DemosDimension" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="GenderID">
+				<Key>
+					<Column name="DemosID" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="GenderName">
+				<Key>
+					<Column name="Gender_Label" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Genders" name="GenderInformation">
+				<Level attribute="GenderName" uniqueMembers="true" name="Gender" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+	<Dimension key="CountryID" name="Country" table="DemosDimension" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="CountryID">
+				<Key>
+					<Column name="DemosID" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="CountryName">
+				<Key>
+					<Column name="Country_Label" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Countries" name="CountryInformation">
+				<Level attribute="CountryName" uniqueMembers="true" name="Country" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+	<Dimension key="EducationID" name="Education" table="DemosDimension" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="EducationID">
+				<Key>
+					<Column name="DemosID" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="EducationName">
+				<Key>
+					<Column name="Education_Label" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Education Types" name="EducationInformation">
+				<Level attribute="EducationName" uniqueMembers="true" name="Education" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+	<Dimension key="HouseholdID" name="Household" table="DemosDimension" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="HouseholdID">
+				<Key>
+					<Column name="DemosID" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="HouseholdName">
+				<Key>
+					<Column name="HouseHold_Label" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Household Types" name="HouseholdInformation">
+				<Level attribute="HouseholdName" uniqueMembers="true" name="Household" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+	<Dimension key="IncomeGroupID" name="IncomeGroup" table="DemosDimension" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="IncomeGroupID">
+				<Key>
+					<Column name="DemosID" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="IncomeGroupName">
+				<Key>
+					<Column name="IncomeGroup_Label" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All IncomeGroups" name="IncomeGroupInformation">
+				<Level attribute="IncomeGroupName" uniqueMembers="true" name="Income Group" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+	<Cube name="CombinedReport">
+    			<Dimensions>
+			<Dimension source="Master" />
+			<Dimension source="Gender" />
+			<Dimension source="Country" />
+			<Dimension source="Education" />
+			<Dimension source="Household" />
+			<Dimension source="IncomeGroup" />
+		</Dimensions>
+        		<MeasureGroups>
+        				<MeasureGroup name="Usage Metrics" table="ApplicationUsageFact">
+            					<DimensionLinks>
+								<ForeignKeyLink dimension="Master" >
+												<ForeignKey>
+														<Column name="LookupID" />
+												</ForeignKey>
+										</ForeignKeyLink>
+					<ForeignKeyLink dimension="Gender" >
+												<ForeignKey>
+														<Column name="DemosID" />
+												</ForeignKey>
+										</ForeignKeyLink>
+					<ForeignKeyLink dimension="Country" >
+												<ForeignKey>
+														<Column name="DemosID" />
+												</ForeignKey>
+										</ForeignKeyLink>
+					<ForeignKeyLink dimension="Education" >
+												<ForeignKey>
+														<Column name="DemosID" />
+												</ForeignKey>
+										</ForeignKeyLink>
+					<ForeignKeyLink dimension="Household" >
+												<ForeignKey>
+														<Column name="DemosID" />
+												</ForeignKey>
+										</ForeignKeyLink>
+					<ForeignKeyLink dimension="IncomeGroup" >
+												<ForeignKey>
+														<Column name="DemosID" />
+												</ForeignKey>
+										</ForeignKeyLink>
+				</DimensionLinks>
+                				<Measures>
+					<Measure aggregator="sum" column="distinct-weight" name="sumDistinctWeights" visible="false" />
+					<Measure aggregator="distinct-count" column="DemosID" name="distinctCountofUsers" visible="false" />
+					<Measure aggregator="sum" column="DURATION_A" name="sumDurationA" visible="false" />
+										<Measure aggregator="sum" column="SESSIONS_A" name="sumSessionsA" visible="false" />
+                				</Measures>
+            			</MeasureGroup>
+        		</MeasureGroups>
+        		<CalculatedMembers>
+        				<CalculatedMember name="Universe(000)_Temp" formatString="##0.0" dimension="Measures" visible="false">
+            						<Formula>
+<![CDATA[Aggregate({[Master].[MasterInformation].[All Masters]}, [Measures].[sumDistinctWeights])]]>
+</Formula>
+ 			</CalculatedMember>
+			<CalculatedMember name="Reach(%)" dimension="Measures" visible="true" formatString="0%">
+            					<Formula>
+[Measures].[sumDistinctWeights]/[Measures].[Universe(000)_Temp]</Formula>
+            			</CalculatedMember>
+						<CalculatedMember name="Universe(000)" dimension="Measures" visible="true" formatString="##0.000">
+            					<Formula>
+([Measures].[Universe(000)_Temp]*[Measures].[Reach(%)])/1000</Formula>
+            			</CalculatedMember>
+  			<CalculatedMember name="TimeSpent(000)" dimension="Measures" visible="true" formatString="##0.000">
+            					<Formula>
+([Measures].[sumDurationA]/60000)</Formula>
+            			</CalculatedMember>
+			<CalculatedMember name="Sessions(000)" dimension="Measures" visible="true" formatString="##0.0000">
+            					<Formula>
+[Measures].[sumSessionsA]/1000</Formula>
+            			</CalculatedMember>
+		</CalculatedMembers>
+    		</Cube>
+		<Role name="LANDJ">
+    				<SchemaGrant access="none">
+				<CubeGrant cube="CombinedReport" access="all" />
+			</SchemaGrant>
+    	</Role>
+				<Role name="Operator_Test">
+			<SchemaGrant access="none">
+	</SchemaGrant>
+		</Role>
+			<Role name="FacebookSchema">
+			<SchemaGrant access="none">
+	</SchemaGrant>
+		</Role>
+			<Role name="Telecom_Clients">
+			<SchemaGrant access="none">
+	</SchemaGrant>
+		</Role>
+		<Role name="ROLE_NIELSEN_IND_OLDER">
+	<SchemaGrant access="none">
+	</SchemaGrant>
+	</Role>
+	</schema>

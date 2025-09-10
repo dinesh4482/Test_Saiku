@@ -1,0 +1,1 @@
+/bin/sh -c cd /Users/jni/release/drill-release/exec/jdbc && /Library/Java/JavaVirtualMachines/jdk1.7.0_45.jdk/Contents/Home/bin/javac @/Users/jni/release/drill-release/exec/jdbc/target/classes/org.codehaus.plexus.compiler.javac.JavacCompiler8121785136373086415arguments -J-Xmx2048m

@@ -1,0 +1,32 @@
+Aug 14, 2023 12:05:41 AM org.apache.catalina.core.StandardServer await
+INFO: A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+Aug 14, 2023 12:05:41 AM org.apache.coyote.AbstractProtocol pause
+INFO: Pausing ProtocolHandler ["http-bio-80"]
+Aug 14, 2023 12:05:42 AM org.apache.coyote.AbstractProtocol pause
+INFO: Pausing ProtocolHandler ["http-bio-443"]
+Aug 14, 2023 12:05:42 AM org.apache.coyote.AbstractProtocol pause
+INFO: Pausing ProtocolHandler ["ajp-bio-8009"]
+Aug 14, 2023 12:05:42 AM org.apache.catalina.core.StandardService stopInternal
+INFO: Stopping service Catalina
+Aug 14, 2023 12:05:42 AM org.apache.catalina.loader.WebappClassLoader clearReferencesJdbc
+SEVERE: The web application [/saiku] registered the JDBC driver [org.h2.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+Aug 14, 2023 12:05:42 AM org.apache.catalina.loader.WebappClassLoader clearReferencesJdbc
+SEVERE: The web application [/saiku] registered the JDBC driver [org.apache.derby.jdbc.AutoloadedDriver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+Aug 14, 2023 12:05:42 AM org.apache.catalina.loader.WebappClassLoader clearReferencesThreads
+SEVERE: The web application [/saiku] appears to have started a thread named [MVStore background writer nio:/Users/rataware2001/saiku_zip/saiku/data/saiku.mv.db] but has failed to stop it. This is very likely to create a memory leak.
+Aug 14, 2023 12:05:42 AM org.apache.catalina.loader.WebappClassLoader clearReferencesThreads
+SEVERE: The web application [/saiku] appears to have started a thread named [MVStore background writer nio:/Users/rataware2001/saiku_zip/saiku/data/foodmart.mv.db] but has failed to stop it. This is very likely to create a memory leak.
+Aug 14, 2023 12:05:42 AM org.apache.catalina.loader.WebappClassLoader clearReferencesThreads
+SEVERE: The web application [/saiku] appears to have started a thread named [MVStore background writer nio:/Users/rataware2001/saiku_zip/saiku/data/earthquakes.mv.db] but has failed to stop it. This is very likely to create a memory leak.
+Aug 14, 2023 12:05:42 AM org.apache.coyote.AbstractProtocol stop
+INFO: Stopping ProtocolHandler ["http-bio-80"]
+Aug 14, 2023 12:05:42 AM org.apache.coyote.AbstractProtocol stop
+INFO: Stopping ProtocolHandler ["ajp-bio-8009"]
+Aug 14, 2023 12:05:42 AM org.apache.coyote.AbstractProtocol destroy
+INFO: Destroying ProtocolHandler ["http-bio-80"]
+Aug 14, 2023 12:05:42 AM org.apache.coyote.AbstractProtocol stop
+INFO: Stopping ProtocolHandler ["http-bio-443"]
+Aug 14, 2023 12:05:42 AM org.apache.coyote.AbstractProtocol destroy
+INFO: Destroying ProtocolHandler ["http-bio-443"]
+Aug 14, 2023 12:05:42 AM org.apache.coyote.AbstractProtocol destroy
+INFO: Destroying ProtocolHandler ["ajp-bio-8009"]

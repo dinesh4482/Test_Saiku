@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<dataSource>
+    <advanced>false</advanced>
+    <driver>mondrian.olap4j.MondrianOlap4jDriver</driver>
+    <id>53665db1-95ff-4a57-9e79-d803e35d45ce</id>
+    <location>jdbc:mondrian:Jdbc=jdbc:mysql://13.233.28.250:5029/confluence_odm_weekly_dashboard;Catalog=mondrian:///datasources/Demo_Dashboard.xml;JdbcDrivers=com.mysql.jdbc.Driver</location>
+    <name>Demo_Dashboard</name>
+    <password>82BwUdFR</password>
+    <schema>/datasources/Demo_Dashboard.xml</schema>
+    <securityenabled>true</securityenabled>
+    <securitytype>one2one</securitytype>
+    <type>OLAP</type>
+    <username>root</username>
+</dataSource>

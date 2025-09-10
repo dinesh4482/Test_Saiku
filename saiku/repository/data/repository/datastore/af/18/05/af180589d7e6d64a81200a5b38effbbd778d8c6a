@@ -1,0 +1,1118 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<schema metamodelVersion="4.0" name="Teleco Analytics">
+	<PhysicalSchema>
+		<Link source="Operator_users_d" target="user_d_operator">
+			<ForeignKey>
+				<Column name="user_id" />
+			</ForeignKey>
+		</Link>
+    	<Link source="DataUsageFact" target="user_d_operator">
+        	<ForeignKey>
+            	<column name="user_id"/>
+            </ForeignKey>
+            </Link>
+			<Link source="DataUsageFact" target="HML_d">
+        	<ForeignKey>
+            	<column name="user_id"/>
+            </ForeignKey>
+            </Link>
+			<Link source="DataUsageFact" target="network_d">
+        	<ForeignKey>
+            	<column name="user_id"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="DataUsageFact" target="panel_d">
+        	<ForeignKey>
+            	<column name="panel_id"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="DataUsageFact" target="Operator_d">
+        	<ForeignKey>
+            	<column name="operator_id"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="DataUsageFact" target="user_d">
+        	<ForeignKey>
+                    <column name="user_id"/>
+            </ForeignKey>
+            </Link>
+			<Link source="DataUsageFactHour" target="user_d_operator">
+        	<ForeignKey>
+            	<column name="user_id"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="DataUsageFactHour" target="panel_d">
+        	<ForeignKey>
+            	<column name="panel_id"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="DataUsageFactHour" target="Operator_d">
+        	<ForeignKey>
+            	<column name="operator_id"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="DataUsageFactHour" target="user_d">
+        	<ForeignKey>
+                    <column name="user_id"/>
+            </ForeignKey>
+            </Link>
+				<Link source="DataUsageFactHour" target="time_d">
+        	<ForeignKey>
+                    <column name="time_id"/>
+            </ForeignKey>
+            </Link>
+			<Link source="CallUsageFact" target="user_d_operator">
+        	<ForeignKey>
+            	<column name="user_id"/>
+            </ForeignKey>
+            </Link>
+			<Link source="CallUsageFact" target="HML_d">
+        	<ForeignKey>
+            	<column name="user_id"/>
+            </ForeignKey>
+            </Link>
+			<Link source="CallUsageFact" target="network_d">
+        	<ForeignKey>
+            	<column name="user_id"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="CallUsageFact" target="panel_d">
+        	<ForeignKey>
+            	<column name="panel_id"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="CallUsageFact" target="Operator_d">
+        	<ForeignKey>
+            	<column name="operator_id"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="CallUsageFact" target="user_d">
+        	<ForeignKey>
+                    <column name="user_id"/>
+            </ForeignKey>
+            </Link>
+				<Link source="CallUsageFact" target="call_d">
+        	<ForeignKey>
+                    <column name="call_id"/>
+            </ForeignKey>
+            </Link>
+			<Link source="AppUsageFact" target="user_d_operator">
+        	<ForeignKey>
+            	<column name="user_id"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="AppUsageFact" target="panel_d">
+        	<ForeignKey>
+            	<column name="panel_id"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="AppUsageFact" target="user_d">
+        	<ForeignKey>
+                    <column name="user_id"/>
+            </ForeignKey>
+            </Link>
+				<Link source="AppUsageFact" target="category_d">
+        	<ForeignKey>
+                    <column name="category_id"/>
+            </ForeignKey>
+            </Link>
+						<Link source="DUBAFacct" target="user_d_operator">
+        	<ForeignKey>
+            	<column name="user_id"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="DUBAFacct" target="panel_d">
+        	<ForeignKey>
+            	<column name="panel_id"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="DUBAFacct" target="user_d">
+        	<ForeignKey>
+                    <column name="user_id"/>
+            </ForeignKey>
+            </Link>
+				<Link source="DUBAFacct" target="category_d">
+        	<ForeignKey>
+                    <column name="category_id"/>
+            </ForeignKey>
+            </Link>
+			<Link source="CallUsageFactHour" target="user_d_operator">
+        	<ForeignKey>
+            	<column name="user_id"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="CallUsageFactHour" target="panel_d">
+        	<ForeignKey>
+            	<column name="panel_id"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="CallUsageFactHour" target="Operator_d">
+        	<ForeignKey>
+            	<column name="operator_id"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="CallUsageFactHour" target="user_d">
+        	<ForeignKey>
+                    <column name="user_id"/>
+            </ForeignKey>
+            </Link>
+				<Link source="CallUsageFactHour" target="time_d">
+        	<ForeignKey>
+                    <column name="time_id"/>
+            </ForeignKey>
+            </Link>
+			<Link source="CallUsageFactHour" target="call_d">
+        	<ForeignKey>
+                    <column name="call_id"/>
+            </ForeignKey>
+            </Link>
+			<Table  name="user_d">
+				<Key>
+					<Column name="user_id" />
+				</Key>
+			</Table>
+			<Table  name="call_d">
+				<Key>
+					<Column name="call_id" />
+				</Key>
+			</Table>
+            <Table  name="user_d_operator">
+            	<Key>
+                	<Column name="user_id" />
+                </Key>
+            </Table>
+            <Table  name="panel_d">
+            	<Key>
+                	<Column name="panel_id" />
+                </Key>
+            </Table>
+			<Table  name="HML_d">
+            	<Key>
+                	<Column name="user_id" />
+                </Key>
+            </Table>
+			<Table  name="network_d">
+            	<Key>
+                	<Column name="user_id" />
+                </Key>
+            </Table>
+            <Table  name="Operator_d">
+            	<Key>
+                	<Column name="operator_id" />
+                </Key>
+            </Table>
+            <Table  name="Operator_users_d">
+            	<Key>
+                	<Column name="user_id" />
+                </Key>
+            </Table>
+			<Table  name="time_d">
+				<Key>
+					<Column name="time_id" />
+				</Key>
+			</Table>
+			<Table  name="category_d">
+				<Key>
+					<Column name="category_id" />
+				</Key>
+			</Table>
+			<Table  name="DataUsageFact">
+            	<Key>
+                	<Column name="id" />
+                </Key>
+                <ColumnDefs>
+                	<CalculatedColumnDef name='distinct-weight' type='Numeric'>
+                    	<ExpressionView>
+                        	<SQL dialect='generic'>
+                            DISTINCT(user_id)                            </SQL>
+                        </ExpressionView>
+                    </CalculatedColumnDef>
+                </ColumnDefs>
+            </Table>
+						 <Table  name="DataUsageFactHour">
+            	<Key>
+                	<Column name="id" />
+                </Key>
+                <ColumnDefs>
+                	<CalculatedColumnDef name='distinct-weight' type='Numeric'>
+                    	<ExpressionView>
+                        	<SQL dialect='generic'>
+                            DISTINCT(user_id) </SQL>
+                        </ExpressionView>
+                    </CalculatedColumnDef>
+                </ColumnDefs>
+            </Table>
+				<Table  name="AppUsageFact">
+            	<Key>
+                	<Column name="id" />
+                </Key>
+                <ColumnDefs>
+                	<CalculatedColumnDef name='distinct-weight' type='Numeric'>
+                    	<ExpressionView>
+                        	<SQL dialect='generic'>
+                            DISTINCT(user_id) </SQL>
+                        </ExpressionView>
+                    </CalculatedColumnDef>
+                </ColumnDefs>
+            </Table>
+									<Table  name="DUBAFacct">
+            	<Key>
+                	<Column name="id" />
+                </Key>
+                <ColumnDefs>
+                	<CalculatedColumnDef name='distinct-weight' type='Numeric'>
+                    	<ExpressionView>
+                        	<SQL dialect='generic'>
+                            DISTINCT(user_id) </SQL>
+                        </ExpressionView>
+                    </CalculatedColumnDef>
+                </ColumnDefs>
+            </Table>
+															<Table  name="CallUsageFact">
+            	<Key>
+                	<Column name="id" />
+                </Key>
+                <ColumnDefs>
+                	<CalculatedColumnDef name='distinct-weight' type='Numeric'>
+                    	<ExpressionView>
+                        	<SQL dialect='generic'>
+                            DISTINCT(user_id)                            </SQL>
+                        </ExpressionView>
+                    </CalculatedColumnDef>
+                </ColumnDefs>
+            </Table>
+						 <Table  name="CallUsageFactHour">
+            	<Key>
+                	<Column name="id" />
+                </Key>
+                <ColumnDefs>
+                	<CalculatedColumnDef name='distinct-weight' type='Numeric'>
+                    	<ExpressionView>
+                        	<SQL dialect='generic'>
+                            DISTINCT(user_id) </SQL>
+                        </ExpressionView>
+                    </CalculatedColumnDef>
+                </ColumnDefs>
+            </Table>
+    </PhysicalSchema>
+					<Dimension key="CallID" name="Call Type" table="call_d" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="CallID">
+				<Key>
+					<Column name="call_id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="CallType">
+				<Key>
+					<Column name="call_type" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Call Types" name="CallType">
+				<Level attribute="CallType" name="Call Type" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+			<Dimension key="HMLID" name="Data HML" table="HML_d" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="HMLID">
+				<Key>
+					<Column name="user_id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="DataHML">
+				<Key>
+					<Column name="Data_HML" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Data HML" name="HMLDATA">
+				<Level attribute="DataHML" name="Data HML" uniqueMembers="true" levelType="Regular" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+		<Dimension key="HMLID" name="Call HML" table="HML_d" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="HMLID">
+				<Key>
+					<Column name="user_id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="CallHML">
+				<Key>
+					<Column name="Call_HML" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Call HML" name="HMLCALL">
+				<Level attribute="CallHML" name="Call HML" uniqueMembers="true" levelType="Regular" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+	<Dimension key="NetworkID" name="Network Topology" table="network_d" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="NetworkID">
+				<Key>
+					<Column name="user_id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="NetworkType">
+				<Key>
+					<Column name="Network_Type" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Network Types" name="Network Type">
+				<Level attribute="NetworkType" name="Network Type" uniqueMembers="true" levelType="Regular" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+					<Dimension key="TimeID" name="Hour" table="time_d" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="TimeID">
+				<Key>
+					<Column name="time_id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="Hour">
+				<Key>
+					<Column name="hour" />
+				</Key>
+			</Attribute>
+			</Attributes>
+			<Hierarchies>
+					<Hierarchy allMemberName="All Hours" hasAll="true" name="Hours">
+					<Level attribute="Hour" name="Hour" type="String" />
+				</Hierarchy>
+				</Hierarchies>
+	</Dimension>
+    <Dimension key="UserID" name="Age" table="user_d" visible="true">
+    	<Attributes>
+        	<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+            	<Key>
+                	<Column name="user_id" />
+                </Key>
+            </Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="ageGroup">
+				<Key>
+					<Column name="agegroup" />
+				</Key>
+			</Attribute>
+        </Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Ages" name="Age">
+				<Level attribute="ageGroup" name="Age" />
+			</Hierarchy>
+		</Hierarchies>
+    </Dimension>
+		<Dimension key="UserID" name="Gender" table="user_d" visible="true">
+    	<Attributes>
+        	<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+            	<Key>
+                	<Column name="user_id" />
+                </Key>
+            </Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="gender">
+				<Key>
+					<Column name="gender" />
+				</Key>
+			</Attribute>
+        </Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Genders"  name="Gender">
+				<Level attribute="gender" name="Gender" />
+			</Hierarchy>
+		</Hierarchies>
+    </Dimension>
+		<Dimension key="UserID" name="Towns" table="user_d" visible="true">
+    	<Attributes>
+        	<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+            	<Key>
+                	<Column name="user_id" />
+                </Key>
+            </Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="townClass">
+				<Key>
+					<Column name="townclass" />
+				</Key>
+			</Attribute>
+        </Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Towns" name="Towns">
+				<Level attribute="townClass" name="Towns" />
+			</Hierarchy>
+		</Hierarchies>
+    </Dimension>
+		<Dimension key="UserID" name="Circles" table="user_d" visible="true">
+    	<Attributes>
+        	<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+            	<Key>
+                	<Column name="user_id" />
+                </Key>
+            </Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="DOTcircle">
+				<Key>
+					<Column name="dotcircle" />
+				</Key>
+			</Attribute>
+        </Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Circles" name="Circles">
+				<Level attribute="DOTcircle" name="Circles" />
+			</Hierarchy>
+		</Hierarchies>
+    </Dimension>
+		<Dimension key="UserID" name="Segments" table="user_d" visible="true">
+    	<Attributes>
+        	<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+            	<Key>
+                	<Column name="user_id" />
+                </Key>
+            </Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="VodafoneSegments">
+				<Key>
+					<Column name="VodafoneSegment" />
+				</Key>
+			</Attribute>
+        </Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Segments" name="Vodafone Segments">
+				<Level attribute="VodafoneSegments" name="Segments" />
+			</Hierarchy>
+		</Hierarchies>
+    </Dimension>
+		<Dimension key="UserID" name="Zones" table="user_d" visible="true">
+    	<Attributes>
+        	<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+            	<Key>
+                	<Column name="user_id" />
+                </Key>
+            </Attribute>
+				<Attribute hasHierarchy="false" levelType="Regular" name="Zone">
+				<Key>
+					<Column name="zone" />
+				</Key>
+			</Attribute>
+        </Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Zones" name="Zones">
+				<Level attribute="Zone" name="Zones" />
+			</Hierarchy>
+		</Hierarchies>
+    </Dimension>
+		<Dimension key="UserID" name="SIM Usage" table="user_d" visible="true">
+    	<Attributes>
+        	<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+            	<Key>
+                	<Column name="user_id" />
+                </Key>
+            </Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="SimOwner">
+				<Key>
+					<Column name="sim_ownership" />
+				</Key>
+			</Attribute>
+        </Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All SIMS" name="SimOwnership">
+				<Level attribute="SimOwner" name="SIM Usage" />
+			</Hierarchy>
+		</Hierarchies>
+    </Dimension>
+			    <Dimension key="PanelID" name="Panel" table="panel_d" visible="true">
+    	<Attributes>
+        	<Attribute hasHierarchy="false" levelType="Regular" name="PanelID">
+            	<Key>
+                	<Column name="panel_id" />
+                </Key>
+            </Attribute>
+            <Attribute hasAll="false" hasHierarchy="false" levelType="Regular" name="Panel_Name">
+            	<Key>
+                <Column name="panel_name" />
+                </Key>
+            </Attribute>
+        </Attributes>
+		<Hierarchies>
+        	<Hierarchy hasAll="true" allMemberName="All Panels" name="Panel">
+            	<Level attribute="Panel_Name" name="Panel" />
+            </Hierarchy>
+        </Hierarchies>
+    </Dimension>
+		 <Dimension key="PanelID" name="Period" table="panel_d" visible="true">
+    	<Attributes>
+        	<Attribute hasHierarchy="false" levelType="Regular" name="PanelID">
+            	<Key>
+                	<Column name="panel_id" />
+                </Key>
+            </Attribute>
+            <Attribute hasAll="false" hasHierarchy="false" levelType="Regular" name="Month_Name">
+	            	<Key>
+                	<Column name="period_name" />
+                </Key>
+            </Attribute>
+        </Attributes>
+		<Hierarchies>
+            <Hierarchy hasAll="true" allMemberName="All Periods" name="Period">
+            	<Level attribute="Month_Name" name="Period"/>
+            </Hierarchy>
+        </Hierarchies>
+    </Dimension>
+		<Dimension key="CategoryID" name="Category" table="category_d" visible="true">
+    	<Attributes>
+        	<Attribute hasHierarchy="false" levelType="Regular" name="CategoryID">
+            	<Key>
+                	<Column name="category_id" />
+                </Key>
+            </Attribute>
+            <Attribute  hasHierarchy="false" levelType="Regular" name="Primary_Category">
+            	<Key>
+                <Column name="primaryCategory" />
+                </Key>
+            </Attribute>
+			<Attribute  hasHierarchy="false" levelType="Regular" name="Secondary_Category">
+            	<Key>
+                <Column name="secondaryCategory" />
+                </Key>
+            </Attribute>
+			<Attribute  hasHierarchy="false" levelType="Regular" name="Vodafone_Tertiary">
+            	<Key>
+                <Column name="vodafoneTertiary" />
+                </Key>
+            </Attribute>
+			<Attribute  hasHierarchy="false" levelType="Regular" name="Super_Category">
+            	<Key>
+                <Column name="superCategory" />
+                </Key>
+            </Attribute>
+			              </Attributes>
+		<Hierarchies>
+        	<Hierarchy hasAll="true" allMemberName="All Categories" name="Category" >
+			<Level attribute="Super_Category" name="Super Category" type="String" uniqueMembers="true" levelType="Regular" />
+			<Level attribute="Vodafone_Tertiary" name="Vodafone Tertiary" type="String" uniqueMembers="true" levelType="Regular" />
+			<Level attribute="Secondary_Category" name="Secondary Category" type="String" uniqueMembers="true" levelType="Regular" />
+            <Level attribute="Primary_Category" name="Primary Category" type="String" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" />
+	        </Hierarchy>
+        </Hierarchies>
+    </Dimension>
+	<Dimension key="OperatorID" name="Usage" table="Operator_d" visible="true">
+    	<Attributes>
+        	<Attribute hasHierarchy="false" levelType="Regular" name="OperatorID">
+            	<Key>
+                	<Column name="operator_id" />
+                   </Key>
+            </Attribute>
+            <Attribute hasHierarchy="false" levelType="Regular" name="Operator_Name">
+            	<Key>
+                	<Column name="operator_name" />
+                   </Key>
+            </Attribute>
+        </Attributes>
+        <Hierarchies>
+        	<Hierarchy hasAll="true" allMemberName="All Brands" name="Operator">
+            	<Level attribute="Operator_Name" name="Brand Usage" />
+                            </Hierarchy>
+        </Hierarchies>
+    </Dimension>
+	    <Dimension key="OperatorIDU" name="User" table="Operator_users_d" visible="true">
+    	<Attributes>
+        	<Attribute hasHierarchy="false" levelType="Regular" name="OperatorIDU">
+            	<Key>
+                	<Column name="user_id" />
+                   </Key>
+            </Attribute>
+            <Attribute hasHierarchy="false" levelType="Regular" name="operator_name">
+            	<Key>
+                	<Column name="operator_name" />
+                   </Key>
+            </Attribute>
+        </Attributes>
+        <Hierarchies>
+        	<Hierarchy hasAll="true" allMemberName="All Brand Users" name="Operator">
+            	<Level attribute="operator_name" name="Brand User" />
+                            </Hierarchy>
+        </Hierarchies>
+    </Dimension>
+	<Cube name="Data Usage">
+    	<Dimensions>
+			<Dimension source="Age"/>
+			<Dimension source="Gender"/>
+			<Dimension source="Towns"/>
+			<Dimension source="Circles"/>
+			<Dimension source="SIM Usage"/>
+			<Dimension source="Panel"/>
+			<Dimension source="Period"/>
+			<Dimension source="User"/>
+			<Dimension source="Usage"/>
+        </Dimensions>
+        <MeasureGroups>
+        	<MeasureGroup name="Usage Metrics" table="DataUsageFact">
+            	<DimensionLinks>
+					<ForeignKeyLink dimension="Usage" foreignKeyColumn="operator_id" />
+					<ForeignKeyLink dimension="User" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Age" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Gender" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Towns" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Circles" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="SIM Usage" foreignKeyColumn="user_id" />
+                    <ForeignKeyLink dimension="Panel" foreignKeyColumn="panel_id" />
+					<ForeignKeyLink dimension="Period" foreignKeyColumn="panel_id" />
+					                </DimensionLinks>
+                <Measures>
+                	<Measure aggregator="sum" column="usageTotalMB" name="UsageTotalMB" visible="false" />
+                    <Measure aggregator="distinct-count" column="user_id" name="distinctCountofUsers" visible="false" />
+                </Measures>
+            </MeasureGroup>
+        </MeasureGroups>
+        <CalculatedMembers>
+        	<CalculatedMember name="Base" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+<![CDATA[Aggregate({[Usage].[Operator].[All Brands]}, [Measures].[distinctCountofUsers])]]>
+</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Reach(%)" dimension="Measures" visible="true" formatString="0%">
+            	<Formula>
+[Measures].[distinctCountofUsers]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+			  <CalculatedMember name="Usage Base" dimension="Measures" visible="true" formatString="##0.0">
+            	<Formula>
+[Measures].[Base] * [Measures].[Reach(%)]</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Total MB Per Month" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+([Measures].[UsageTotalMB]/[Measures].[Base])*30</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Total GB Per Month" formatString="##0.00" dimension="Measures" visible="true">
+            <Formula>
+([Measures].[Total MB Per Month])/1024</Formula>
+            </CalculatedMember>
+        </CalculatedMembers>
+    </Cube>
+		<!--Cube name="Data Usage Day Part">
+		<Dimensions>
+			<Dimension source="Data HML"/>
+			<Dimension source="Call HML"/>
+			<Dimension source="Network Topology"/>
+			<Dimension source="Age"/>
+			<Dimension source="Gender"/>
+			<Dimension source="Towns"/>
+			<Dimension source="Circles"/>
+			<Dimension source="Segments"/>
+			<Dimension source="Zones"/>
+			<Dimension source="SIM Usage"/>
+			<Dimension source="Panel"/>
+			<Dimension source="Period"/>
+			<Dimension source="User"/>
+			<Dimension source="Usage"/>
+			<Dimension source="Hour"/>
+		</Dimensions>
+		<MeasureGroups>
+			<MeasureGroup name="Usage Metrics" table="DataUsageFactHour">
+				<DimensionLinks>
+					<ForeignKeyLink dimension="Usage" foreignKeyColumn="operator_id" />
+					<ForeignKeyLink dimension="Network Topology" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="User" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Data HML" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Call HML" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Age" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Gender" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Towns" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Circles" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Segments" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Zones" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="SIM Usage" foreignKeyColumn="user_id" />
+                    <ForeignKeyLink dimension="Panel" foreignKeyColumn="panel_id" />
+					<ForeignKeyLink dimension="Period" foreignKeyColumn="panel_id" />
+					<ForeignKeyLink dimension="Hour" foreignKeyColumn="time_id" />
+				</DimensionLinks>
+				<Measures>
+					<Measure aggregator="sum" column="usageTotalMB" name="UsageTotalMB" visible="false" />
+                    <Measure aggregator="distinct-count" column="user_id" name="distinctCountofUsers" visible="false" />
+				</Measures>
+			</MeasureGroup>
+		</MeasureGroups>
+		<CalculatedMembers>
+        	<CalculatedMember name="Base" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+<![CDATA[Aggregate({[Usage].[Operator].[All Brands] * [Hour].[Hours].[All Hours]}, [Measures].[distinctCountofUsers])]]>
+</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Operator Reach(%)" dimension="Measures" visible="true" formatString="0%">
+            	<Formula>
+[Measures].[distinctCountofUsers]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Total MB Per Hour" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+[Measures].[UsageTotalMB]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+		</CalculatedMembers>
+				</Cube-->
+	<Cube name="Call Usage">
+    	<Dimensions>
+			<Dimension source="Call Type"/>
+			<Dimension source="Age"/>
+			<Dimension source="Gender"/>
+			<Dimension source="Towns"/>
+			<Dimension source="Circles"/>
+			<Dimension source="SIM Usage"/>
+			<Dimension source="Panel"/>
+			<Dimension source="Period"/>
+			<Dimension source="User"/>
+			<Dimension source="Usage"/>
+        </Dimensions>
+        <MeasureGroups>
+        	<MeasureGroup name="Usage Metrics" table="CallUsageFact">
+            	<DimensionLinks>
+					<ForeignKeyLink dimension="Call Type" foreignKeyColumn="call_id" />
+                	<ForeignKeyLink dimension="Usage" foreignKeyColumn="operator_id" />
+					<ForeignKeyLink dimension="User" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Age" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Gender" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Towns" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Circles" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="SIM Usage" foreignKeyColumn="user_id" />
+                    <ForeignKeyLink dimension="Panel" foreignKeyColumn="panel_id" />
+					<ForeignKeyLink dimension="Period" foreignKeyColumn="panel_id" />
+                </DimensionLinks>
+                <Measures>
+                	<Measure aggregator="sum" column="usageDurationMin" name="usageDurationMins" visible="false" />
+                    <Measure aggregator="distinct-count" column="user_id" name="distinctCountofUsers" visible="false" />
+                </Measures>
+            </MeasureGroup>
+        </MeasureGroups>
+        <CalculatedMembers>
+        	<CalculatedMember name="Base" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+<![CDATA[Aggregate({[Usage].[Operator].[All Brands] * [Call Type].[CallType].[All Call Types]}, [Measures].[distinctCountofUsers])]]>
+</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Reach(%)" dimension="Measures" visible="true" formatString="0%">
+            	<Formula>
+[Measures].[distinctCountofUsers]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+       <CalculatedMember name="Usage Base" dimension="Measures" visible="true" formatString="##0.0">
+            	<Formula>
+[Measures].[Base] * [Measures].[Reach(%)]</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Total Mins Per Day" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+[Measures].[usageDurationMins]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Total Mins Per Month" formatString="##0.00" dimension="Measures" visible="true">
+            <Formula>
+([Measures].[Total Mins Per Day]*30)</Formula>
+            </CalculatedMember>
+        </CalculatedMembers>
+    </Cube>
+			<!--Cube name="Call Usage Day Part">
+		<Dimensions>
+			<Dimension source="Call Type"/>
+        	<Dimension source="Data HML"/>
+			<Dimension source="Call HML"/>
+			<Dimension source="Network Topology"/>
+			<Dimension source="Age"/>
+			<Dimension source="Gender"/>
+			<Dimension source="Towns"/>
+			<Dimension source="Circles"/>
+			<Dimension source="Segments"/>
+			<Dimension source="Zones"/>
+			<Dimension source="SIM Usage"/>
+			<Dimension source="Panel"/>
+			<Dimension source="Period"/>
+			<Dimension source="User"/>
+			<Dimension source="Usage"/>
+			<Dimension source="Hour"/>
+		</Dimensions>
+		<MeasureGroups>
+			<MeasureGroup name="Usage Metrics" table="CallUsageFactHour">
+				<DimensionLinks>
+					<ForeignKeyLink dimension="Call Type" foreignKeyColumn="call_id" />
+					<ForeignKeyLink dimension="Usage" foreignKeyColumn="operator_id" />
+					<ForeignKeyLink dimension="Network Topology" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="User" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Data HML" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Call HML" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Age" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Gender" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Towns" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Circles" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Segments" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Zones" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="SIM Usage" foreignKeyColumn="user_id" />
+                    <ForeignKeyLink dimension="Panel" foreignKeyColumn="panel_id" />
+					<ForeignKeyLink dimension="Period" foreignKeyColumn="panel_id" />
+					<ForeignKeyLink dimension="Hour" foreignKeyColumn="time_id" />
+				</DimensionLinks>
+				<Measures>
+					<Measure aggregator="sum" column="usageDurationMin" name="usageDurationMins" visible="false" />
+                    <Measure aggregator="distinct-count" column="user_id" name="distinctCountofUsers" visible="false" />
+				</Measures>
+			</MeasureGroup>
+		</MeasureGroups>
+		<CalculatedMembers>
+        	<CalculatedMember name="Base" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+<![CDATA[Aggregate({[Usage].[Operator].[All Brands] * [Hour].[Hours].[All Hours] * [Call Type].[CallType].[All Call Types]}, [Measures].[distinctCountofUsers])]]>
+</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Operator Reach(%)" dimension="Measures" visible="true" formatString="0%">
+            	<Formula>
+[Measures].[distinctCountofUsers]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Total Mins Per Hour" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+[Measures].[usageDurationMins]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+		</CalculatedMembers>
+				</Cube-->
+		<!--Cube name="Application Usage">
+    	<Dimensions>
+			<Dimension source="Network Topology"/>
+			<Dimension source="Age"/>
+			<Dimension source="Gender"/>
+			<Dimension source="Towns"/>
+			<Dimension source="Circles"/>
+			<Dimension source="Segments"/>
+			<Dimension source="Zones"/>
+			<Dimension source="Panel"/>
+			<Dimension source="Period"/>
+			<Dimension source="User"/>
+			<Dimension source="Category"/>
+        </Dimensions>
+        <MeasureGroups>
+        	<MeasureGroup name="Usage Metrics" table="AppUsageFact">
+            	<DimensionLinks>
+					<ForeignKeyLink dimension="Network Topology" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="User" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Age" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Gender" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Towns" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Circles" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Segments" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Zones" foreignKeyColumn="user_id" />
+                    <ForeignKeyLink dimension="Panel" foreignKeyColumn="panel_id" />
+					<ForeignKeyLink dimension="Period" foreignKeyColumn="panel_id" />
+					<ForeignKeyLink dimension="Category" foreignKeyColumn="category_id" />
+                </DimensionLinks>
+                <Measures>
+                	<Measure aggregator="sum" column="usageDurationMin" name="usageDurationMin" visible="false" />
+					<Measure aggregator="sum" column="usageSession" name="usageSession" visible="false" />
+                    <Measure aggregator="distinct-count" column="user_id" name="distinctCountofUsers" visible="false" />
+                </Measures>
+            </MeasureGroup>
+        </MeasureGroups>
+        <CalculatedMembers>
+        	<CalculatedMember name="Base" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+<![CDATA[Aggregate({[Category].[Category].[All Categories]}, [Measures].[distinctCountofUsers])]]>
+</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Reach(%)" dimension="Measures" visible="true" formatString="0%">
+            	<Formula>
+[Measures].[distinctCountofUsers]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Duration Per Day" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+[Measures].[usageDurationMin]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+			 <CalculatedMember name="Sessions Per Day" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+[Measures].[usageSession]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Duration Per Day AU" formatString="##0.00" dimension="Measures" visible="true">
+            <Formula>
+[Measures].[Duration Per Day]/[Measures].[Reach(%)]</Formula>
+            </CalculatedMember>
+						<CalculatedMember name="Sessions Per Day AU" formatString="##0.00" dimension="Measures" visible="true">
+            <Formula>
+[Measures].[Sessions Per Day]/[Measures].[Reach(%)]</Formula>
+            </CalculatedMember>
+                 </CalculatedMembers>
+    </Cube-->
+			<!--Cube name="Data Usage by Apps">
+    	<Dimensions>
+        	<Dimension source="Network Topology"/>
+			<Dimension source="Age"/>
+			<Dimension source="Gender"/>
+			<Dimension source="Towns"/>
+			<Dimension source="Circles"/>
+			<Dimension source="Segments"/>
+			<Dimension source="Zones"/>
+			<Dimension source="Panel"/>
+			<Dimension source="Period"/>
+			<Dimension source="User"/>
+			<Dimension source="Category"/>
+        </Dimensions>
+        <MeasureGroups>
+        	<MeasureGroup name="Usage Metrics" table="DUBAFacct">
+            	<DimensionLinks>
+                	<ForeignKeyLink dimension="Network Topology" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="User" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Age" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Gender" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Towns" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Circles" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Segments" foreignKeyColumn="user_id" />
+					<ForeignKeyLink dimension="Zones" foreignKeyColumn="user_id" />
+                    <ForeignKeyLink dimension="Panel" foreignKeyColumn="panel_id" />
+					<ForeignKeyLink dimension="Period" foreignKeyColumn="panel_id" />
+					<ForeignKeyLink dimension="Category" foreignKeyColumn="category_id" />
+                </DimensionLinks>
+                <Measures>
+                	<Measure aggregator="sum" column="usageTotalMB" name="usageTotalMB" visible="false" />
+                    <Measure aggregator="distinct-count" column="user_id" name="distinctCountofUsers" visible="false" />
+                </Measures>
+            </MeasureGroup>
+        </MeasureGroups>
+        <CalculatedMembers>
+        	<CalculatedMember name="Base" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+<![CDATA[Aggregate({[Category].[Category].[All Categories]}, [Measures].[distinctCountofUsers])]]>
+</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Data Reach(%)" dimension="Measures" visible="true" formatString="0%">
+            	<Formula>
+[Measures].[distinctCountofUsers]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+            <CalculatedMember name="Total MB Per day" formatString="##0.00" dimension="Measures" visible="true">
+            	<Formula>
+[Measures].[usageTotalMB]/[Measures].[Base]</Formula>
+            </CalculatedMember>
+                 </CalculatedMembers>
+    </Cube-->
+		<Role name="ROLE_NIELSEN_IND_OLDER">
+    	<SchemaGrant access="none">
+		</SchemaGrant>
+		</Role>
+		<Role name="Telecom_Clients">
+    	<SchemaGrant access="none">
+        	<CubeGrant cube="Data Usage" access="all" >
+				<HierarchyGrant hierarchy="[Usage].[Operator]" rollupPolicy="partial" topLevel="[Usage].[Operator].[Brand Usage]" access="custom" >
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[AIRTEL]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[VODAFONE]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[IDEA]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[JIO]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[AIRCEL]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[BSNL]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[MTNL]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[TATA DOCOMO]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[UNINOR]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[RELIANCE]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[WIFI]" access="all" />
+				</HierarchyGrant>
+				<HierarchyGrant hierarchy="[User].[Operator]" access="custom">
+					<MemberGrant member="[User].[Operator].[AIRTEL]" access="all" />
+					<MemberGrant member="[User].[Operator].[VODAFONE]" access="all" />
+					<MemberGrant member="[User].[Operator].[IDEA]" access="all" />
+					<MemberGrant member="[User].[Operator].[JIO]" access="all" />
+					<MemberGrant member="[User].[Operator].[AIRCEL]" access="all" />
+					<MemberGrant member="[User].[Operator].[BSNL]" access="all" />
+					<MemberGrant member="[User].[Operator].[MTNL]" access="all" />
+					<MemberGrant member="[User].[Operator].[TATA DOCOMO]" access="all" />
+					<MemberGrant member="[User].[Operator].[UNINOR]" access="all" />
+					<MemberGrant member="[User].[Operator].[RELIANCE]" access="all" />
+				</HierarchyGrant>
+				<HierarchyGrant hierarchy="[SIM Usage].[SimOwnership]" access="custom">
+					<MemberGrant member="[SIM Usage].[SimOwnership].[Single]" access="all" />
+					<MemberGrant member="[SIM Usage].[SimOwnership].[Multi]" access="all" />
+					<MemberGrant member="[SIM Usage].[SimOwnership].[Only WiFi]" access="all" />
+				</HierarchyGrant>
+				<HierarchyGrant hierarchy="[Age].[Age]" access="custom">
+					<MemberGrant member="[Age].[Age].[15-24]" access="all" />
+					<MemberGrant member="[Age].[Age].[25-35]" access="all" />
+					<MemberGrant member="[Age].[Age].[35+]" access="all" />
+				</HierarchyGrant>
+				<HierarchyGrant hierarchy="[Gender].[Gender]" access="custom">
+					<MemberGrant member="[Gender].[Gender].[Male]" access="all" />
+					<MemberGrant member="[Gender].[Gender].[Female]" access="all" />
+				</HierarchyGrant>
+				<HierarchyGrant hierarchy="[Panel].[Panel]" access="custom">
+					<MemberGrant member="[Panel].[Panel].[Syndicate]" access="all" />
+				</HierarchyGrant>
+				<HierarchyGrant hierarchy="[Towns].[Towns]" access="custom">
+					<MemberGrant member="[Towns].[Towns].[Metros]" access="all" />
+					<MemberGrant member="[Towns].[Towns].[Mini Metros]" access="all" />
+					<MemberGrant member="[Towns].[Towns].[Tier I]" access="all" />
+					<MemberGrant member="[Towns].[Towns].[Tier II]" access="all" />
+				</HierarchyGrant>
+				<HierarchyGrant hierarchy="[Period].[Period]" access="custom">
+					<MemberGrant member="[Period].[Period].[Apr_17]" access="all" />
+					<MemberGrant member="[Period].[Period].[MAY_17]" access="all" />
+				</HierarchyGrant>
+			</CubeGrant>
+			<CubeGrant cube="Call Usage" access="all" >
+				<HierarchyGrant hierarchy="[Usage].[Operator]" rollupPolicy="partial" topLevel="[Usage].[Operator].[Brand Usage]"  access="custom">
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[AIRTEL]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[VODAFONE]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[IDEA]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[JIO]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[AIRCEL]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[BSNL]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[MTNL]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[TATA DOCOMO]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[UNINOR]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[RELIANCE]" access="all" />
+					<MemberGrant member="[Usage].[Operator].[Brand Usage].[WIFI]" access="all" />
+				</HierarchyGrant>
+				<HierarchyGrant hierarchy="[User].[Operator]" access="custom">
+					<MemberGrant member="[User].[Operator].[AIRTEL]" access="all" />
+					<MemberGrant member="[User].[Operator].[VODAFONE]" access="all" />
+					<MemberGrant member="[User].[Operator].[IDEA]" access="all" />
+					<MemberGrant member="[User].[Operator].[JIO]" access="all" />
+					<MemberGrant member="[User].[Operator].[AIRCEL]" access="all" />
+					<MemberGrant member="[User].[Operator].[BSNL]" access="all" />
+					<MemberGrant member="[User].[Operator].[MTNL]" access="all" />
+					<MemberGrant member="[User].[Operator].[TATA DOCOMO]" access="all" />
+					<MemberGrant member="[User].[Operator].[UNINOR]" access="all" />
+					<MemberGrant member="[User].[Operator].[RELIANCE]" access="all" />
+				</HierarchyGrant>
+				<HierarchyGrant hierarchy="[SIM Usage].[SimOwnership]" access="custom">
+					<MemberGrant member="[SIM Usage].[SimOwnership].[Single]" access="all" />
+					<MemberGrant member="[SIM Usage].[SimOwnership].[Multi]" access="all" />
+					<MemberGrant member="[SIM Usage].[SimOwnership].[Only WiFi]" access="all" />
+				</HierarchyGrant>
+				<HierarchyGrant hierarchy="[Age].[Age]" access="custom">
+					<MemberGrant member="[Age].[Age].[15-24]" access="all" />
+					<MemberGrant member="[Age].[Age].[25-35]" access="all" />
+					<MemberGrant member="[Age].[Age].[35+]" access="all" />
+				</HierarchyGrant>
+				<HierarchyGrant hierarchy="[Gender].[Gender]" access="custom">
+					<MemberGrant member="[Gender].[Gender].[Male]" access="all" />
+					<MemberGrant member="[Gender].[Gender].[Female]" access="all" />
+				</HierarchyGrant>
+				<HierarchyGrant hierarchy="[Panel].[Panel]" access="custom">
+					<MemberGrant member="[Panel].[Panel].[Syndicate]" access="all" />
+				</HierarchyGrant>
+				<HierarchyGrant hierarchy="[Towns].[Towns]" access="custom">
+					<MemberGrant member="[Towns].[Towns].[Metros]" access="all" />
+					<MemberGrant member="[Towns].[Towns].[Mini Metros]" access="all" />
+					<MemberGrant member="[Towns].[Towns].[Tier I]" access="all" />
+					<MemberGrant member="[Towns].[Towns].[Tier II]" access="all" />
+				</HierarchyGrant>
+				<HierarchyGrant hierarchy="[Period].[Period]" access="custom">
+					<MemberGrant member="[Period].[Period].[Apr_17]" access="all" />
+					<MemberGrant member="[Period].[Period].[MAY_17]" access="all" />
+				</HierarchyGrant>
+			</CubeGrant>
+        </SchemaGrant>
+    </Role>
+	<Role name="Operator_Test">
+	<SchemaGrant access="none">
+	</SchemaGrant>
+	</Role>
+		<Role name="FacebookSchema">
+	<SchemaGrant access="none">
+	</SchemaGrant>
+	</Role>
+		<Role name="LANDJ">
+	<SchemaGrant access="none">
+	</SchemaGrant>
+	</Role>
+		<Role name="ROLE_NIELSEN_IND_OLDER">
+	<SchemaGrant access="none">
+	</SchemaGrant>
+	</Role>
+</schema>

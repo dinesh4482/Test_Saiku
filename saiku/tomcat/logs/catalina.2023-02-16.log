@@ -1,0 +1,259 @@
+Feb 16, 2023 12:26:14 AM org.apache.tomcat.util.net.AbstractEndpoint adjustRelativePath
+WARNING: configured file:[D:\Analysis\Saiku Old\saiku\tomcat\/usr/local/saiku/tomcat/ssl/saiku.pfx] does not exist.
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Server version:        Apache Tomcat/7.0.62
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Server built:          May 7 2015 17:14:55 UTC
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Server number:         7.0.62.0
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: OS Name:               Windows 10
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: OS Version:            10.0
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Architecture:          amd64
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Java Home:             D:\ProgrammingSoftwares\Java
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: JVM Version:           1.8.0_181-b13
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: JVM Vendor:            Oracle Corporation
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: CATALINA_BASE:         D:\Analysis\Saiku Old\saiku\tomcat
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: CATALINA_HOME:         D:\Analysis\Saiku Old\saiku\tomcat
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Djava.util.logging.config.file=D:\Analysis\Saiku Old\saiku\tomcat\conf\logging.properties
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Xms512m
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Xmx768m
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -XX:MaxPermSize=256m
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Dfile.encoding=UTF-8
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Dorg.apache.tomcat.util.buf.UDecoder.ALLOW_ENCODED_SLASH=true
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Djava.awt.headless=true
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Djava.endorsed.dirs=D:\Analysis\Saiku Old\saiku\tomcat\endorsed
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Dcatalina.base=D:\Analysis\Saiku Old\saiku\tomcat
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Dcatalina.home=D:\Analysis\Saiku Old\saiku\tomcat
+Feb 16, 2023 12:26:14 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Djava.io.tmpdir=D:\Analysis\Saiku Old\saiku\tomcat\temp
+Feb 16, 2023 12:26:14 AM org.apache.catalina.core.AprLifecycleListener lifecycleEvent
+INFO: The APR based Apache Tomcat Native library which allows optimal performance in production environments was not found on the java.library.path: D:\ProgrammingSoftwares\Java\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;D:\ProgrammingSoftwares\Anaconda3\condabin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.7\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.7\libnvvp;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;D:\ProgrammingSoftwares\Anaconda3;D:\ProgrammingSoftwares\Anaconda3\Library\mingw-w64\bin;D:\ProgrammingSoftwares\Anaconda3\Library\usr\bin;D:\ProgrammingSoftwares\Anaconda3\Library\bin;D:\ProgrammingSoftwares\Anaconda3\Scripts;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;D:\ProgrammingSoftwares\Git\cmd;D:\ProgrammingSoftwares\Git\bin;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\SessionManagerPlugin\bin;D:\ProgrammingSoftwares\Spark\bin;D:\ProgrammingSoftwares\hadoop\bin;C:\ProgramData\chocolatey\bin;C:\Program Files\dotnet\;C:\Program Files\nodejs\;D:\ProgrammingSoftwares\go\bin;C:\Program Files\Docker\Docker\resources\bin;C:\ProgramData\DockerDesktop\version-bin;C:\Users\karti\AppData\Local\Android\Sdk\platform-tools;C:\tools\opencv\build\bin;D:\gstreamer\1.0\msvc_x86_64\bin;C:\ProgramData\chocolatey\lib\ffmpeg\tools\ffmpeg\bin;C:\Program Files\CMake\bin;C:\Program Files\NVIDIA Corporation\Nsight Compute 2022.2.1\;C:\Program Files\Amazon\AWSSAMCLI\bin\;%SystemRoot%\system32;%SystemRoot%;%SystemRoot%\System32\Wbem;%SYSTEMROOT%\System32\WindowsPowerShell\v1.0\;%SYSTEMROOT%\System32\OpenSSH\;C:\Users\karti\.cargo\bin;C:\Users\karti\AppData\Local\Microsoft\WindowsApps;;D:\ProgrammingSoftwares\JetBrains\PyCharm Community Edition 2021.2.2\bin;;D:\ProgrammingSoftwares\Microsoft VS Code\bin;C:\Users\karti\AppData\Roaming\npm;C:\Users\karti\go\bin;C:\ProgramData\chocolatey\lib\mingw\tools\install\mingw64\bin;.
+Feb 16, 2023 12:26:15 AM org.apache.coyote.AbstractProtocol init
+INFO: Initializing ProtocolHandler ["http-bio-80"]
+Feb 16, 2023 12:26:15 AM org.apache.coyote.AbstractProtocol init
+INFO: Initializing ProtocolHandler ["http-bio-443"]
+Feb 16, 2023 12:26:16 AM org.apache.tomcat.util.net.jsse.JSSESocketFactory getStore
+SEVERE: Failed to load keystore type PKCS12 with path D:\Analysis\Saiku Old\saiku\tomcat\/usr/local/saiku/tomcat/ssl/saiku.pfx due to D:\Analysis\Saiku Old\saiku\tomcat\usr\local\saiku\tomcat\ssl\saiku.pfx (The system cannot find the path specified)
+java.io.FileNotFoundException: D:\Analysis\Saiku Old\saiku\tomcat\usr\local\saiku\tomcat\ssl\saiku.pfx (The system cannot find the path specified)
+	at java.io.FileInputStream.open0(Native Method)
+	at java.io.FileInputStream.open(Unknown Source)
+	at java.io.FileInputStream.<init>(Unknown Source)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.getStore(JSSESocketFactory.java:422)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.getKeystore(JSSESocketFactory.java:328)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.getKeyManagers(JSSESocketFactory.java:586)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.getKeyManagers(JSSESocketFactory.java:526)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.init(JSSESocketFactory.java:471)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.createSocket(JSSESocketFactory.java:218)
+	at org.apache.tomcat.util.net.JIoEndpoint.bind(JIoEndpoint.java:400)
+	at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:649)
+	at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:434)
+	at org.apache.coyote.http11.AbstractHttp11JsseProtocol.init(AbstractHttp11JsseProtocol.java:119)
+	at org.apache.catalina.connector.Connector.initInternal(Connector.java:978)
+	at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:102)
+	at org.apache.catalina.core.StandardService.initInternal(StandardService.java:559)
+	at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:102)
+	at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:821)
+	at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:102)
+	at org.apache.catalina.startup.Catalina.load(Catalina.java:638)
+	at org.apache.catalina.startup.Catalina.load(Catalina.java:663)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)
+	at java.lang.reflect.Method.invoke(Unknown Source)
+	at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:280)
+	at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:454)
+
+Feb 16, 2023 12:26:16 AM org.apache.coyote.AbstractProtocol init
+SEVERE: Failed to initialize end point associated with ProtocolHandler ["http-bio-443"]
+java.io.FileNotFoundException: D:\Analysis\Saiku Old\saiku\tomcat\usr\local\saiku\tomcat\ssl\saiku.pfx (The system cannot find the path specified)
+	at java.io.FileInputStream.open0(Native Method)
+	at java.io.FileInputStream.open(Unknown Source)
+	at java.io.FileInputStream.<init>(Unknown Source)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.getStore(JSSESocketFactory.java:422)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.getKeystore(JSSESocketFactory.java:328)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.getKeyManagers(JSSESocketFactory.java:586)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.getKeyManagers(JSSESocketFactory.java:526)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.init(JSSESocketFactory.java:471)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.createSocket(JSSESocketFactory.java:218)
+	at org.apache.tomcat.util.net.JIoEndpoint.bind(JIoEndpoint.java:400)
+	at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:649)
+	at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:434)
+	at org.apache.coyote.http11.AbstractHttp11JsseProtocol.init(AbstractHttp11JsseProtocol.java:119)
+	at org.apache.catalina.connector.Connector.initInternal(Connector.java:978)
+	at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:102)
+	at org.apache.catalina.core.StandardService.initInternal(StandardService.java:559)
+	at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:102)
+	at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:821)
+	at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:102)
+	at org.apache.catalina.startup.Catalina.load(Catalina.java:638)
+	at org.apache.catalina.startup.Catalina.load(Catalina.java:663)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)
+	at java.lang.reflect.Method.invoke(Unknown Source)
+	at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:280)
+	at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:454)
+
+Feb 16, 2023 12:26:16 AM org.apache.catalina.core.StandardService initInternal
+SEVERE: Failed to initialize connector [Connector[HTTP/1.1-443]]
+org.apache.catalina.LifecycleException: Failed to initialize component [Connector[HTTP/1.1-443]]
+	at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:106)
+	at org.apache.catalina.core.StandardService.initInternal(StandardService.java:559)
+	at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:102)
+	at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:821)
+	at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:102)
+	at org.apache.catalina.startup.Catalina.load(Catalina.java:638)
+	at org.apache.catalina.startup.Catalina.load(Catalina.java:663)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)
+	at java.lang.reflect.Method.invoke(Unknown Source)
+	at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:280)
+	at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:454)
+Caused by: org.apache.catalina.LifecycleException: Protocol handler initialization failed
+	at org.apache.catalina.connector.Connector.initInternal(Connector.java:980)
+	at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:102)
+	... 12 more
+Caused by: java.io.FileNotFoundException: D:\Analysis\Saiku Old\saiku\tomcat\usr\local\saiku\tomcat\ssl\saiku.pfx (The system cannot find the path specified)
+	at java.io.FileInputStream.open0(Native Method)
+	at java.io.FileInputStream.open(Unknown Source)
+	at java.io.FileInputStream.<init>(Unknown Source)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.getStore(JSSESocketFactory.java:422)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.getKeystore(JSSESocketFactory.java:328)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.getKeyManagers(JSSESocketFactory.java:586)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.getKeyManagers(JSSESocketFactory.java:526)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.init(JSSESocketFactory.java:471)
+	at org.apache.tomcat.util.net.jsse.JSSESocketFactory.createSocket(JSSESocketFactory.java:218)
+	at org.apache.tomcat.util.net.JIoEndpoint.bind(JIoEndpoint.java:400)
+	at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:649)
+	at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:434)
+	at org.apache.coyote.http11.AbstractHttp11JsseProtocol.init(AbstractHttp11JsseProtocol.java:119)
+	at org.apache.catalina.connector.Connector.initInternal(Connector.java:978)
+	... 13 more
+
+Feb 16, 2023 12:26:16 AM org.apache.coyote.AbstractProtocol init
+INFO: Initializing ProtocolHandler ["ajp-bio-8009"]
+Feb 16, 2023 12:26:16 AM org.apache.catalina.startup.Catalina load
+INFO: Initialization processed in 1641 ms
+Feb 16, 2023 12:26:16 AM org.apache.catalina.core.StandardService startInternal
+INFO: Starting service Catalina
+Feb 16, 2023 12:26:16 AM org.apache.catalina.core.StandardEngine startInternal
+INFO: Starting Servlet Engine: Apache Tomcat/7.0.62
+Feb 16, 2023 12:26:16 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deploying web application directory D:\Analysis\Saiku Old\saiku\tomcat\webapps\ROOT
+Feb 16, 2023 12:26:16 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deployment of web application directory D:\Analysis\Saiku Old\saiku\tomcat\webapps\ROOT has finished in 395 ms
+Feb 16, 2023 12:26:16 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deploying web application directory D:\Analysis\Saiku Old\saiku\tomcat\webapps\saiku
+Feb 16, 2023 12:26:16 AM org.apache.catalina.startup.SetContextPropertiesRule begin
+WARNING: [SetContextPropertiesRule]{Context} Setting property 'docbase' to 'webapps/saiku/' did not find a matching property.
+Feb 16, 2023 12:26:16 AM org.apache.tomcat.util.digester.SetPropertiesRule begin
+WARNING: [SetPropertiesRule]{Context/Manager} Setting property 'debug' to '0' did not find a matching property.
+Feb 16, 2023 12:26:25 AM org.apache.catalina.loader.WebappClassLoader validateJarFile
+INFO: validateJarFile(D:\Analysis\Saiku Old\saiku\tomcat\webapps\saiku\WEB-INF\lib\javax.el-api-2.2.4.jar) - jar not loaded. See Servlet Spec 3.0, section 10.7.2. Offending class: javax/el/Expression.class
+Feb 16, 2023 12:26:25 AM org.apache.catalina.loader.WebappClassLoader validateJarFile
+INFO: validateJarFile(D:\Analysis\Saiku Old\saiku\tomcat\webapps\saiku\WEB-INF\lib\javax.servlet-api-3.1.0.jar) - jar not loaded. See Servlet Spec 3.0, section 10.7.2. Offending class: javax/servlet/Servlet.class
+Feb 16, 2023 12:26:25 AM org.apache.catalina.loader.WebappClassLoader validateJarFile
+INFO: validateJarFile(D:\Analysis\Saiku Old\saiku\tomcat\webapps\saiku\WEB-INF\lib\jsp-api-2.1.jar) - jar not loaded. See Servlet Spec 3.0, section 10.7.2. Offending class: javax/el/Expression.class
+Feb 16, 2023 12:26:25 AM org.apache.catalina.loader.WebappClassLoader validateJarFile
+INFO: validateJarFile(D:\Analysis\Saiku Old\saiku\tomcat\webapps\saiku\WEB-INF\lib\servlet-api-2.5-6.1.9.jar) - jar not loaded. See Servlet Spec 3.0, section 10.7.2. Offending class: javax/servlet/Servlet.class
+Feb 16, 2023 12:26:25 AM org.apache.catalina.loader.WebappClassLoader validateJarFile
+INFO: validateJarFile(D:\Analysis\Saiku Old\saiku\tomcat\webapps\saiku\WEB-INF\lib\servlet-api-2.5.jar) - jar not loaded. See Servlet Spec 3.0, section 10.7.2. Offending class: javax/servlet/Servlet.class
+Feb 16, 2023 12:26:36 AM org.apache.catalina.startup.TldConfig execute
+INFO: At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+Feb 16, 2023 12:26:42 AM com.sun.jersey.api.core.PackagesResourceConfig init
+INFO: Scanning for root resource and provider classes in the packages:
+  org.saiku.web
+  com.fasterxml.jackson.jaxrs.json
+Feb 16, 2023 12:26:42 AM com.sun.jersey.api.core.ScanningResourceConfig logClasses
+INFO: Root resource classes found:
+  class org.saiku.web.rest.resources.QueryResource
+  class org.saiku.web.rest.resources.StatisticsResource
+  class org.saiku.web.rest.resources.Query2Resource
+  class org.saiku.web.rest.resources.SessionResource
+  class org.saiku.web.rest.resources.OlapDiscoverResource
+  class org.saiku.web.rest.resources.AdminResource
+  class org.saiku.web.rest.resources.DataSourceResource
+  class org.saiku.web.rest.resources.License
+  class org.saiku.web.rest.resources.InfoResource
+  class org.saiku.web.rest.resources.ExporterResource
+  class org.saiku.web.rest.resources.BasicRepositoryResource2
+  class org.saiku.web.rest.resources.FilterRepositoryResource
+Feb 16, 2023 12:26:42 AM com.sun.jersey.api.core.ScanningResourceConfig logClasses
+INFO: Provider classes found:
+  class com.fasterxml.jackson.jaxrs.json.JacksonJaxbJsonProvider
+  class com.fasterxml.jackson.jaxrs.json.JsonParseExceptionMapper
+  class com.fasterxml.jackson.jaxrs.json.JacksonJsonProvider
+  class com.fasterxml.jackson.jaxrs.json.JsonMappingExceptionMapper
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.servlet.SpringServlet getContext
+INFO: Using default applicationContext
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, sessionResource, of type org.saiku.web.rest.resources.SessionResource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, license, of type org.saiku.web.rest.resources.License as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, infoResource, of type org.saiku.web.rest.resources.InfoResource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, dataSourceResource, of type org.saiku.web.rest.resources.DataSourceResource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, filterRepositoryResource, of type org.saiku.web.rest.resources.FilterRepositoryResource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, exporterResource, of type org.saiku.web.rest.resources.ExporterResource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, statisticsResource, of type org.saiku.web.rest.resources.StatisticsResource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, basicRepositoryResource2, of type org.saiku.web.rest.resources.BasicRepositoryResource2 as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, query2Resource, of type org.saiku.web.rest.resources.Query2Resource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, adminResource, of type org.saiku.web.rest.resources.AdminResource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, queryResource, of type org.saiku.web.rest.resources.QueryResource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, olapDiscoverResource, of type org.saiku.web.rest.resources.OlapDiscoverResource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, adminBean, of type org.saiku.web.rest.resources.AdminResource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, olapDiscoverBean, of type org.saiku.web.rest.resources.OlapDiscoverResource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, queryResource2, of type org.saiku.web.rest.resources.Query2Resource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, repository2bean, of type org.saiku.web.rest.resources.BasicRepositoryResource2 as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, filterRepositoryBean, of type org.saiku.web.rest.resources.FilterRepositoryResource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, exporterBean, of type org.saiku.web.rest.resources.ExporterResource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, licenseBean, of type org.saiku.web.rest.resources.License as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.spi.spring.container.SpringComponentProviderFactory registerSpringBeans
+INFO: Registering Spring bean, statsBean, of type org.saiku.web.rest.resources.StatisticsResource as a root resource class
+Feb 16, 2023 12:26:43 AM com.sun.jersey.server.impl.application.WebApplicationImpl _initiate
+INFO: Initiating Jersey application, version 'Jersey: 1.19 02/11/2015 03:25 AM'
+Feb 16, 2023 12:26:43 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deployment of web application directory D:\Analysis\Saiku Old\saiku\tomcat\webapps\saiku has finished in 26,920 ms
+Feb 16, 2023 12:26:43 AM org.apache.coyote.AbstractProtocol start
+INFO: Starting ProtocolHandler ["http-bio-80"]
+Feb 16, 2023 12:26:43 AM org.apache.coyote.AbstractProtocol start
+INFO: Starting ProtocolHandler ["ajp-bio-8009"]
+Feb 16, 2023 12:26:43 AM org.apache.catalina.startup.Catalina start
+INFO: Server startup in 27391 ms

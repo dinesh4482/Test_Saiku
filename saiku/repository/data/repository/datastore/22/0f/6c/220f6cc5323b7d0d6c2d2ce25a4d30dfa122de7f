@@ -1,0 +1,1151 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<schema metamodelVersion="4.0" name="Nielsen India">
+<PhysicalSchema>
+    	<Link source="app_usage_fact_aggr_INDIA" target="category_d_1">
+        	<ForeignKey>
+            	<column name="categoryId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="app_usage_fact_aggr_INDIA" target="location_d_1">
+        	<ForeignKey>
+            	<column name="locationId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="app_usage_fact_aggr_INDIA" target="device_d_1">
+        	<ForeignKey>
+            	<column name="deviceId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="app_usage_fact_aggr_INDIA" target="user_d_1">
+        	<ForeignKey>
+            	<column name="userId"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="app_usage_fact_aggr_INDIA" target="connection_d_1">
+        	<ForeignKey>
+            	<column name="connectionId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="app_usage_fact_aggr_INDIA" target="agegroup_d_1">
+        	<ForeignKey>
+                    <column name="agegroupId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="app_usage_fact_aggr_INDIA" target="panel_d_saiku1_1_India">
+        	<ForeignKey>
+            	<column name="panelId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="app_usage_fact_aggr_INDIA" target="networktype_d_1">
+        	<ForeignKey>
+            	<column name="networkTypeId"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="app_usage_fact_aggr_INDIA" target="usagelevel_d_1">
+        	<ForeignKey>
+            	<column name="usageLevelId"/>
+            </ForeignKey>
+            </Link>
+            <Link source="app_usage_fact_aggr_INDIA" target="category_d_1">
+        	<ForeignKey>
+            	<column name="categoryId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="app_usage_fact_aggr_INDIA" target="location_d_1">
+        	<ForeignKey>
+            	<column name="locationId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="app_usage_fact_aggr_INDIA" target="device_d_1">
+        	<ForeignKey>
+            	<column name="deviceId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="app_usage_fact_aggr_INDIA" target="user_d_1">
+        	<ForeignKey>
+            	<column name="userId"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="app_usage_fact_aggr_INDIA" target="connection_d_1">
+        	<ForeignKey>
+            	<column name="connectionId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="app_usage_fact_aggr_INDIA" target="agegroup_d_1">
+        	<ForeignKey>
+                    <column name="agegroupId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="app_usage_fact_aggr_INDIA" target="panel_d_saiku1_1_India">
+        	<ForeignKey>
+            	<column name="panelId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="app_usage_fact_aggr_INDIA" target="networktype_d_1">
+        	<ForeignKey>
+            	<column name="networkTypeId"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="app_usage_fact_aggr_INDIA" target="usagelevel_d_1">
+        	<ForeignKey>
+            	<column name="usageLevelId"/>
+            </ForeignKey>
+            </Link>
+						<Link source="app_panel_user_fact_1" target="location_d_1">
+        	<ForeignKey>
+            	<column name="locationId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="app_panel_user_fact_1" target="device_d_1">
+        	<ForeignKey>
+            	<column name="deviceId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="app_panel_user_fact_1" target="user_d_1">
+        	<ForeignKey>
+            	<column name="userId"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="app_panel_user_fact_1" target="connection_d_1">
+        	<ForeignKey>
+            	<column name="connectionId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="app_panel_user_fact_1" target="agegroup_d_1">
+        	<ForeignKey>
+                    <column name="agegroupId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="app_panel_user_fact_1" target="panel_d_saiku1_1_India">
+        	<ForeignKey>
+            	<column name="panelId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="app_panel_user_fact_1" target="networktype_d_1">
+        	<ForeignKey>
+            	<column name="networkTypeId"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="app_panel_user_fact_1" target="usagelevel_d_1">
+        	<ForeignKey>
+            	<column name="usageLevelId"/>
+            </ForeignKey>
+            </Link>
+																		<Link source="appInstalled_usage_fact_aggr_India" target="category_d_1">
+        	<ForeignKey>
+            	<column name="categoryId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="appInstalled_usage_fact_aggr_India" target="location_d_1">
+        	<ForeignKey>
+            	<column name="locationId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="appInstalled_usage_fact_aggr_India" target="device_d_1">
+        	<ForeignKey>
+            	<column name="deviceId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="appInstalled_usage_fact_aggr_India" target="user_d_1">
+        	<ForeignKey>
+            	<column name="userId"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="appInstalled_usage_fact_aggr_India" target="connection_d_1">
+        	<ForeignKey>
+            	<column name="connectionId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="appInstalled_usage_fact_aggr_India" target="agegroup_d_1">
+        	<ForeignKey>
+                    <column name="agegroupId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="appInstalled_usage_fact_aggr_India" target="panel_d_saiku1_1_India">
+        	<ForeignKey>
+            	<column name="panelId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="appInstalled_usage_fact_aggr_India" target="networktype_d_1">
+        	<ForeignKey>
+            	<column name="networkTypeId"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="appInstalled_usage_fact_aggr_India" target="usagelevel_d_1">
+        	<ForeignKey>
+            	<column name="usageLevelId"/>
+            </ForeignKey>
+            </Link>
+            <Link source="appInstalled_usage_fact_aggr_India" target="category_d_1">
+        	<ForeignKey>
+            	<column name="categoryId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="appInstalled_usage_fact_aggr_India" target="location_d_1">
+        	<ForeignKey>
+            	<column name="locationId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="appInstalled_usage_fact_aggr_India" target="device_d_1">
+        	<ForeignKey>
+            	<column name="deviceId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="appInstalled_usage_fact_aggr_India" target="user_d_1">
+        	<ForeignKey>
+            	<column name="userId"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="appInstalled_usage_fact_aggr_India" target="connection_d_1">
+        	<ForeignKey>
+            	<column name="connectionId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="appInstalled_usage_fact_aggr_India" target="agegroup_d_1">
+        	<ForeignKey>
+                    <column name="agegroupId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="appInstalled_usage_fact_aggr_India" target="panel_d_saiku1_1_India">
+        	<ForeignKey>
+            	<column name="panelId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="appInstalled_usage_fact_aggr_India" target="networktype_d_1">
+        	<ForeignKey>
+            	<column name="networkTypeId"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="appInstalled_usage_fact_aggr_India" target="usagelevel_d_1">
+        	<ForeignKey>
+            	<column name="usageLevelId"/>
+            </ForeignKey>
+            </Link>
+						<Link source="appInstalled_panel_user_fact_INDIA" target="location_d_1">
+        	<ForeignKey>
+            	<column name="locationId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="appInstalled_panel_user_fact_INDIA" target="device_d_1">
+        	<ForeignKey>
+            	<column name="deviceId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="appInstalled_panel_user_fact_INDIA" target="user_d_1">
+        	<ForeignKey>
+            	<column name="userId"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="appInstalled_panel_user_fact_INDIA" target="connection_d_1">
+        	<ForeignKey>
+            	<column name="connectionId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="appInstalled_panel_user_fact_INDIA" target="agegroup_d_1">
+        	<ForeignKey>
+                    <column name="agegroupId"/>
+            </ForeignKey>
+            </Link>
+			<Link source="appInstalled_panel_user_fact_INDIA" target="panel_d_saiku1_1_India">
+        	<ForeignKey>
+            	<column name="panelId"/>
+            </ForeignKey>
+            </Link>
+            	<Link source="appInstalled_panel_user_fact_INDIA" target="networktype_d_1">
+        	<ForeignKey>
+            	<column name="networkTypeId"/>
+            </ForeignKey>
+            </Link>
+           	<Link source="appInstalled_panel_user_fact_INDIA" target="usagelevel_d_1">
+        	<ForeignKey>
+            	<column name="usageLevelId"/>
+            </ForeignKey>
+            </Link>
+																																																												<Table schema="Saiku.older" name="agegroup_d_1">
+				<Key>
+					<Column name="agegroupId" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="app_panel_user_fact_1">
+				<Key>
+					<Column name="id" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="app_usage_fact_aggr_INDIA">
+				<Key>
+					<Column name="id" />
+				</Key>
+				 <ColumnDefs>
+                	<CalculatedColumnDef name='DWeight' type='Numeric'>
+                    	<ExpressionView>
+                        	<SQL dialect='generic'>
+                            DISTINCT(userWeight) </SQL>
+                        </ExpressionView>
+                    </CalculatedColumnDef>
+                </ColumnDefs>
+			</Table>
+			<Table schema="Saiku.older" name="appInstalled_panel_user_fact_INDIA">
+				<Key>
+					<Column name="id" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="appInstalled_usage_fact_aggr_India">
+				<Key>
+					<Column name="id" />
+				</Key>
+								 <ColumnDefs>
+                	<CalculatedColumnDef name='Application_Installed' type='Numeric'>
+                    	<ExpressionView>
+                        	<SQL dialect='generic'>
+                           <![CDATA[(CASE WHEN                       recordCount < 20 THEN userWeight                     END)]]>
+					 </SQL>
+					 </ExpressionView>
+					  </CalculatedColumnDef>
+                	<CalculatedColumnDef name='countUsersForReach' type='Numeric'>
+                    	<ExpressionView>
+                        	<SQL dialect='generic'>
+                            <![CDATA[(CASE WHEN                       recordCount < 20 then userId                     end)]]>
+					 </SQL>
+                        </ExpressionView>
+                    </CalculatedColumnDef>
+                	<CalculatedColumnDef name='Distinct_Base_Count' type='Numeric'>
+                    	<ExpressionView>
+                        	<SQL dialect='generic'>
+                           <![CDATA[distinct(case when                       recordCount < 20 then userId                     end)]]>
+					 </SQL>
+                        </ExpressionView>
+                    </CalculatedColumnDef>
+                	<CalculatedColumnDef name='Distinct_Weighted_Base_Count' type='Numeric'>
+                    	<ExpressionView>
+                        	<SQL dialect='generic'>
+                          <![CDATA[distinct(case when                      recordCount < 20 then userWeight                     end)]]>
+					 </SQL>
+                        </ExpressionView>
+                    </CalculatedColumnDef>
+															<CalculatedColumnDef name='sumUserWeightsForReach' type='Numeric'>
+                    	<ExpressionView>
+                        	<SQL dialect='generic'>
+                          <![CDATA[(case when                       recordCount < 20 then userWeight                     end)]]>
+					 </SQL>
+                        </ExpressionView>
+                    </CalculatedColumnDef>
+                </ColumnDefs>
+			</Table>
+									<Table schema="Saiku.older" name="web_usage_fact_aggr_z_INDIA">
+				<Key>
+					<Column name="id" />
+				</Key>
+				 <ColumnDefs>
+                	<CalculatedColumnDef name='DWeight' type='Numeric'>
+                    	<ExpressionView>
+                        	<SQL dialect='generic'>
+                            DISTINCT(userWeight) </SQL>
+                        </ExpressionView>
+                    </CalculatedColumnDef>
+                </ColumnDefs>
+			</Table>
+						<Table schema="Saiku.older" name="web_panel_user_fact_1_INDIA">
+				<Key>
+					<Column name="id" />
+				</Key>
+			</Table>
+									<Table schema="Saiku.older" name="data_usage_fact_aggr_INDIA">
+				<Key>
+					<Column name="id" />
+				</Key>
+				 <ColumnDefs>
+                	<CalculatedColumnDef name='DWeight' type='Numeric'>
+                    	<ExpressionView>
+                        	<SQL dialect='generic'>
+                            DISTINCT(userWeight) </SQL>
+                        </ExpressionView>
+                    </CalculatedColumnDef>
+                </ColumnDefs>
+			</Table>
+						<Table schema="Saiku.older" name="data_panel_user_fact_INDIA">
+				<Key>
+					<Column name="id" />
+				</Key>
+			</Table>
+												<Table schema="Saiku.older" name="category_d_1">
+				<Key>
+					<Column name="categoryId" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="connection_d_1">
+				<Key>
+					<Column name="connectionId" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="date_d_1">
+				<Key>
+					<Column name="dateId" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="device_d_1">
+				<Key>
+					<Column name="deviceId" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="location_d_1">
+				<Key>
+					<Column name="locationId" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="network_app_master_d_1">
+				<Key>
+					<Column name="app_master_id" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="network_master_d_1">
+				<Key>
+					<Column name="network_master_id" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="networktype_d_1">
+				<Key>
+					<Column name="networkTypeId" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="panel_d_saiku1_1_India">
+				<Key>
+					<Column name="panelId" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="time_d_1">
+				<Key>
+					<Column name="timeId" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="usagelevel_d_1">
+				<Key>
+					<Column name="usageLevelId" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="user_d_1">
+				<Key>
+					<Column name="userId" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="web_brand_1">
+				<Key>
+					<Column name="brand_id" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="web_domain_1">
+				<Key>
+					<Column name="domain_id" />
+				</Key>
+			</Table>
+			<Table schema="Saiku.older" name="zvelo_master_1">
+				<Key>
+					<Column name="id" />
+				</Key>
+			</Table>
+			    </PhysicalSchema>
+			<Dimension key="PanelID" name="Period" table="panel_d_saiku1_1_India" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="PanelID">
+				<Key>
+					<Column name="panelId" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="Period">
+				<Key>
+					<Column name="peiodName" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Period" name="Period">
+				<Level attribute="Period" name="Period" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+		<Dimension key="UserID" name="Age Group" table="user_d_1" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+				<Key>
+					<Column name="userId" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="AgeGroup">
+				<Key>
+					<Column name="ageGroupN" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Age Groups" name="Age Group">
+				<Level attribute="AgeGroup" name="Age Group - I" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+			<Dimension key="UserID" name="Gender" table="user_d_1" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+				<Key>
+					<Column name="userId" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="Gender">
+				<Key>
+					<Column name="gender" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Genders" name="Gender">
+				<Level attribute="Gender" name="Gender" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+		<Dimension key="UserID" name="Town Class" table="user_d_1" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+				<Key>
+					<Column name="userId" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="TownClass">
+				<Key>
+					<Column name="townClass" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Towns" name="TownClass">
+				<Level attribute="TownClass" name="Town Class" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+		<Dimension key="PanelID" name="Panel" table="panel_d_saiku1_1_India" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="PanelID">
+				<Key>
+					<Column name="panelId" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="PanelName">
+				<Key>
+					<Column name="panelName" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Panels" name="PanelName">
+				<Level attribute="PanelName" name="Panel" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+						<Dimension key="PanelID" name="Period" table="panel_d_saiku1_1_India" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="PanelID">
+				<Key>
+					<Column name="panelId" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="Period">
+				<Key>
+					<Column name="peiodName" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Period" name="Period">
+				<Level attribute="Period" name="Period" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+		<Dimension key="LocationID" name="DoTCircle" table="location_d_1" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="LocationID">
+				<Key>
+					<Column name="locationId" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="DOTCircle">
+				<Key>
+					<Column name="dotCircle" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Circles" name="DOTCircle">
+				<Level attribute="DOTCircle" name="DoT Circle" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+					<Dimension key="CategoryID" name="Category" table="category_d_1" visible="true">
+    	<Attributes>
+        	<Attribute hasHierarchy="false" levelType="Regular" name="CategoryID">
+            	<Key>
+                	<Column name="categoryId" />
+                </Key>
+            </Attribute>
+            <Attribute  hasHierarchy="false" levelType="Regular" name="Primary_Category">
+            	<Key>
+                <Column name="primaryCategory" />
+                </Key>
+            </Attribute>
+			<Attribute  hasHierarchy="false" levelType="Regular" name="Secondary_Category">
+            	<Key>
+                <Column name="secondaryCategory" />
+                </Key>
+            </Attribute>
+			<Attribute  hasHierarchy="false" levelType="Regular" name="tertiary_category">
+            	<Key>
+                <Column name="tertiaryCategory" />
+                </Key>
+            </Attribute>
+			<Attribute  hasHierarchy="false" levelType="Regular" name="Super_Category">
+            	<Key>
+                <Column name="superCategory" />
+                </Key>
+            </Attribute>
+			</Attributes>
+		<Hierarchies>
+        	<Hierarchy hasAll="true" allMemberName="All Category" name="Category" >
+			<Level attribute="Super_Category" name="Super Category" type="String" uniqueMembers="true" levelType="Regular" />
+			<Level attribute="tertiary_category" name="Vodafone Tertiary" type="String" uniqueMembers="true" levelType="Regular" />
+			<Level attribute="Secondary_Category" name="Secondary Category" type="String" uniqueMembers="true" levelType="Regular" />
+            <Level attribute="Primary_Category" name="Primary Category" type="String" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" />
+	        </Hierarchy>
+        </Hierarchies>
+    </Dimension>
+			<Dimension key="ID" name="Web Category" table="zvelo_master_1" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="ID">
+				<Key>
+					<Column name="id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="MasterCategory">
+				<Key>
+					<Column name="master_category" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="FinalCategory">
+				<Key>
+					<Column name="final_category" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Web category" name="Web Cateogry">
+				<Level attribute="MasterCategory" name="Master Category" />
+				<Level attribute="FinalCategory" name="Final Category" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+		<Dimension key="ID" name="Parent Company" table="zvelo_master_1" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="ID">
+				<Key>
+					<Column name="id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="ParentCompany">
+				<Key>
+					<Column name="final_domain_owner" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Parent Company" name="Parent Company">
+				<Level attribute="ParentCompany" name="parent Comapany" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+		<Dimension key="ID" name="Domain" table="zvelo_master_1" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="ID">
+				<Key>
+					<Column name="id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="FinalDomain">
+				<Key>
+					<Column name="final_domain" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Parent Company" name="Domain">
+				<Level attribute="FinalDomain" name="Domain" type="String" uniqueMembers="true" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+	<Dimension key="DomainID" name="DomainExt" table="web_domain_1" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="DomainID">
+				<Key>
+					<Column name="domain_id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="DomainEXT">
+				<Key>
+					<Column name="domain_ext" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All DomainExt" name="DomainExt">
+				<Level attribute="DomainEXT" name="DomainExt" type="String" uniqueMembers="true" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+			<Dimension key="BrandID" name="BrandZ" table="web_brand_1" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="BrandID">
+				<Key>
+					<Column name="brand_id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="BrandZ">
+				<Key>
+					<Column name="brand_name" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All BrandZ" name="BrandZ">
+				<Level attribute="BrandZ" name="Brand Zvelo" type="String" uniqueMembers="true" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+		<Dimension key="ID" name="Websites" table="zvelo_master_1" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="ID">
+				<Key>
+					<Column name="id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="FinalBrand">
+				<Key>
+					<Column name="final_brand" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Websites" name="Websites">
+				<Level attribute="FinalBrand" name="Websites Zvelo" type="String" uniqueMembers="true" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+				<Dimension key="NetworkTypeID" name="Network Topology" table="networktype_d_1" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="NetworkTypeID">
+				<Key>
+					<Column name="networkTypeId" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="NetworkTopology">
+				<Key>
+					<Column name="networkType" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Network Topology" name="Network Topology">
+				<Level attribute="NetworkTopology" name="Network Topology" type="String" uniqueMembers="true" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+		<Dimension key="NetworkMasterID" name="Network Type" table="network_master_d_1" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="NetworkMasterID">
+				<Key>
+					<Column name="network_master_id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="NetworkAlias">
+				<Key>
+					<Column name="network_alias" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="GPRSPostingType">
+				<Key>
+					<Column name="gprs_posting_type" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Network Type" name="Network Type">
+				<Level attribute="NetworkAlias" name="Network Type" type="String" uniqueMembers="true" />
+				<Level attribute="GPRSPostingType" name="Cell Network Type" type="String" uniqueMembers="true" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+			<Dimension key="NetworkMasterID" name="Cell Network Type" table="network_master_d_1" visible="true">
+		<Attributes>
+			<Attribute hasHierarchy="false" levelType="Regular" name="NetworkMasterID">
+				<Key>
+					<Column name="network_master_id" />
+				</Key>
+			</Attribute>
+			<Attribute hasHierarchy="false" levelType="Regular" name="GPRSPostingType">
+				<Key>
+					<Column name="gprs_posting_type" />
+				</Key>
+			</Attribute>
+		</Attributes>
+		<Hierarchies>
+			<Hierarchy hasAll="true" allMemberName="All Cell Network Type" name="Cell Network Type">
+				<Level attribute="GPRSPostingType" name="Cell Network Type" type="String" uniqueMembers="true" />
+			</Hierarchy>
+		</Hierarchies>
+	</Dimension>
+			<Cube name="Application Usage">
+    	<Dimensions>
+			<Dimension source="Category"/>
+			<Dimension source="Period"/>
+			<Dimension source="Age Group"/>
+			<Dimension source="Town Class"/>
+			<Dimension source="Panel"/>
+			<Dimension source="Gender"/>
+			<Dimension source="DoTCircle"/>
+        </Dimensions>
+        <MeasureGroups>
+        	<MeasureGroup name="Usage Temp Metrics" table="app_usage_fact_aggr_INDIA">
+            	<DimensionLinks>
+					<ForeignKeyLink dimension="Category" foreignKeyColumn="categoryId" />
+					<ForeignKeyLink dimension="Period" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="Age Group" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Gender" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Town Class" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Panel" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="DoTCircle" foreignKeyColumn="locationId" />
+				</DimensionLinks>
+                <Measures>
+				    <Measure name="Duration" column="usageDPD" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="Session" column="usageSPD" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="sumUserWeights" column="userWeight" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="userCount" column="userId" datatype="Integer" aggregator="count" visible="false" />
+					<Measure name="Distinct Base Count" column="userId" datatype="Integer" aggregator="distinct-count" visible="false" />
+					<Measure name="Distinct Weighted Base Count" datatype="Numeric" aggregator="sum" column="DWeight" visible="false" />
+                </Measures>
+            </MeasureGroup>
+						<MeasureGroup name="Base Metrics" table="app_panel_user_fact_1">
+            	<DimensionLinks>
+					<ForeignKeyLink dimension="Period" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="Age Group" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Gender" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Town Class" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Panel" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="DoTCircle" foreignKeyColumn="locationId" />
+					<NoLink dimension='Category'/>
+				</DimensionLinks>
+                <Measures>
+					<Measure name="Weighted Base Count" column="userWeight" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="Base Count" column="userWeight" datatype="Integer" aggregator="count" visible="false" />
+                </Measures>
+            </MeasureGroup>
+			        </MeasureGroups>
+        <CalculatedMembers>
+			<CalculatedMember name="Base (Weighted)" formatString="##0.00" dimension="Measures" visible="true">
+				<Formula>
+					<![CDATA[Aggregate([Category].[All Category], [Measures].[Weighted Base Count])]]>
+				</Formula>
+			</CalculatedMember>
+			<CalculatedMember name="Base" formatString="##0" dimension="Measures" visible="true">
+				<Formula>
+					<![CDATA[Aggregate([Category].[All Category], [Measures].[Base Count])]]>
+				</Formula>
+		</CalculatedMember>
+		<CalculatedMember name="Duration Per Day (min)" formatString="##0.00" dimension="Measures" visible="true">
+			<Formula>
+				<![CDATA[Sum({[Measures].[Duration]}) / [Measures].[Base (Weighted)]]]>
+			</Formula>
+      </CalculatedMember>
+      <CalculatedMember name="Sessions Per Day" formatString="##0.00" dimension="Measures" visible="true">
+			<Formula>
+				<![CDATA[[Measures].[Session] / [Measures].[Base (Weighted)]]]>
+			</Formula>
+      </CalculatedMember>
+      <CalculatedMember name="Duration Per Session (min)" formatString="##0.00" dimension="Measures" visible="true">
+        <Formula>
+			<![CDATA[[Measures].[Duration Per Day (min)] / [Measures].[Sessions Per Day]]]>
+		</Formula>
+      </CalculatedMember>
+      <CalculatedMember name="Reach (percent)" formatString="##0.00" dimension="Measures" visible="true">
+        <Formula>
+			<![CDATA[[Measures].[Distinct Weighted Base Count]/[Measures].[Base (Weighted)] * 100]]>
+		</Formula>
+      </CalculatedMember>
+      <CalculatedMember name="Duration Per Day among users (min)" formatString="##0.00" dimension="Measures" visible="true">
+        <Formula>
+			<![CDATA[[Measures].[Duration]/ [Measures].[Distinct Weighted Base Count]]]>
+		</Formula>
+      </CalculatedMember>
+      <CalculatedMember name="Sessions Per Day among users" formatString="##0.00" dimension="Measures" visible="true">
+        <Formula>
+			<![CDATA[[Measures].[Session]/ [Measures].[Distinct Weighted Base Count]]]>
+		</Formula>
+      </CalculatedMember>
+     </CalculatedMembers>
+    </Cube>
+						<Cube name="Application Installed">
+    	<Dimensions>
+			<Dimension source="Category"/>
+			<Dimension source="Period"/>
+			<Dimension source="Age Group"/>
+			<Dimension source="Town Class"/>
+			<Dimension source="Panel"/>
+			<Dimension source="Gender"/>
+			<Dimension source="DoTCircle"/>
+        </Dimensions>
+        <MeasureGroups>
+        	<MeasureGroup name="Usage Temp Metrics" table="appInstalled_usage_fact_aggr_India">
+            	<DimensionLinks>
+					<ForeignKeyLink dimension="Category" foreignKeyColumn="categoryId" />
+					<ForeignKeyLink dimension="Period" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="Age Group" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Gender" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Town Class" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Panel" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="DoTCircle" foreignKeyColumn="locationId" />
+				</DimensionLinks>
+                <Measures>
+				    <Measure name="Application Installed" column="Application_Installed" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="sumUserWeightsForReach" column="sumUserWeightsForReach" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="countUsersForReach" column="countUsersForReach" datatype="Integer" aggregator="count" visible="false" />
+					<Measure name="sumUserWeights" column="userWeight" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="userCount" column="userId" datatype="Integer" aggregator="count" visible="false" />
+					<Measure name="Distinct Base Count" datatype="Integer" aggregator="count" column="Distinct_Base_Count" visible="false" />
+					<Measure name="Distinct Weighted Base Count" datatype="Numeric" aggregator="sum" column="Distinct_Weighted_Base_Count" visible="false" />
+				</Measures>
+            </MeasureGroup>
+				<MeasureGroup name="Base Metrics" table="appInstalled_panel_user_fact_INDIA">
+            	<DimensionLinks>
+					<ForeignKeyLink dimension="Period" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="Age Group" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Gender" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Town Class" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Panel" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="DoTCircle" foreignKeyColumn="locationId" />
+					<NoLink dimension='Category'/>
+				</DimensionLinks>
+                <Measures>
+					<Measure name="Weighted Base Count" column="userWeight" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="Base Count" column="userWeight" datatype="Integer" aggregator="count" visible="false" />
+                </Measures>
+            </MeasureGroup>
+			        </MeasureGroups>
+        <CalculatedMembers>
+			<CalculatedMember name="Base (Weighted)" formatString="##0.00" dimension="Measures" visible="true">
+				<Formula>
+<![CDATA[Aggregate([Category].[All Category], [Measures].[Weighted Base Count])]]>
+</Formula>
+			</CalculatedMember>
+			<CalculatedMember name="Base" formatString="##0.00" dimension="Measures" visible="true">
+				<Formula>
+<![CDATA[Aggregate([Category].[All Category], [Measures].[Base Count])]]>
+</Formula>
+			</CalculatedMember>
+			<CalculatedMember name="Apps Installed Per Day" dimension="Measures" visible="true" formatString="##0.00">
+				<Formula>
+[Measures].[Application Installed] / [Measures].[Base (Weighted)]</Formula>
+			</CalculatedMember>
+			<CalculatedMember name="Apps Installed Per Month" dimension="Measures" visible="true" formatString="##0.00">
+				<Formula>
+[Measures].[Apps Installed Per Day] * 30</Formula>
+			</CalculatedMember>
+			<CalculatedMember name="New Installs (percent)" formatString="##0.00" dimension="Measures" visible="true">
+				<Formula>
+<![CDATA[[Measures].[Distinct Weighted Base Count]/[Measures].[Base (Weighted)] * 100]]>
+</Formula>
+			</CalculatedMember>
+        </CalculatedMembers>
+    </Cube>
+								<!--Cube name="Website Usage">
+    	<Dimensions>
+			<Dimension source="Web Category"/>
+			<Dimension source="Websites"/>
+			<Dimension source="Period"/>
+			<Dimension source="Age Group"/>
+			<Dimension source="Town Class"/>
+			<Dimension source="Panel"/>
+			<Dimension source="Gender"/>
+			<Dimension source="DoTCircle"/>
+        </Dimensions>
+        <MeasureGroups>
+        	<MeasureGroup name="Usage Temp Metrics" table="web_usage_fact_aggr_z_INDIA">
+            	<DimensionLinks>
+					<ForeignKeyLink dimension="Web Category" foreignKeyColumn="id" />
+					<ForeignKeyLink dimension="Websites" foreignKeyColumn="id" />
+					<ForeignKeyLink dimension="Period" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="Age Group" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Gender" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Town Class" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Panel" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="DoTCircle" foreignKeyColumn="locationId" />
+				</DimensionLinks>
+                <Measures>
+					<Measure name="SPD" column="usageSPD" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="userWeightShare" column="userWeight" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="sumUserWeights" column="userWeight" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="userCount" column="userId" datatype="Integer" aggregator="count" visible="false" />
+					<Measure name="Distinct Base Count" column="userId" datatype="Integer" aggregator="distinct-count" visible="false" />
+					<Measure name="Distinct Weighted Base Count" datatype="Numeric" aggregator="sum" column="DWeight" visible="false" />
+                </Measures>
+            </MeasureGroup>
+						<MeasureGroup name="Base Metrics" table="web_panel_user_fact_1_INDIA">
+            	<DimensionLinks>
+					<ForeignKeyLink dimension="Period" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="Age Group" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Gender" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Town Class" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Panel" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="DoTCircle" foreignKeyColumn="locationId" />
+					<NoLink dimension='Web Category'/>
+					<NoLink dimension='Websites'/>
+				</DimensionLinks>
+                <Measures>
+					<Measure name="Weighted Base Count" column="userWeight" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="Base Count" column="userWeight" datatype="Integer" aggregator="count" visible="false" />
+                </Measures>
+            </MeasureGroup>
+			        </MeasureGroups>
+        <CalculatedMembers>
+			<CalculatedMember name="Base (Weighted)" formatString="##0.00" dimension="Measures" visible="true">
+				<Formula>
+					<![CDATA[Aggregate(Crossjoin({[Websites].[All Websites]}, {[Web Category].[All Web category]}), [Measures].[Weighted Base Count])]]>
+				</Formula>
+			</CalculatedMember>
+			<CalculatedMember name="Base" formatString="##0" dimension="Measures" visible="true">
+				<Formula>
+					<![CDATA[Aggregate(Crossjoin({[Websites].[All Websites]}, {[Web Category].[All Web category]}), [Measures].[Base Count])]]>
+				</Formula>
+		</CalculatedMember>
+      <CalculatedMember name="Pageviews Per Day" formatString="##0.00" dimension="Measures" visible="true">
+			<Formula>
+				<![CDATA[[Measures].[SPD] / [Measures].[Base (Weighted)]]]>
+			</Formula>
+      </CalculatedMember>
+	   <CalculatedMember name="Pageviews Per Month" dimension="Measures" visible="true" formatString="##0.00">
+         <Formula>
+[Measures].[Pageviews Per Day] * 30</Formula>
+      </CalculatedMember>
+      <CalculatedMember name="Reach (percent) " formatString="##0.00" dimension="Measures" visible="true">
+         <Formula>
+<![CDATA[[Measures].[Distinct Weighted Base Count] / [Measures].[Base (Weighted)] * 100]]>
+</Formula>
+      </CalculatedMember>
+     <CalculatedMember name="Pageviews Per Day Within Users" formatString="##0.00" dimension="Measures" visible="true">
+         <Formula>
+<![CDATA[[Measures].[SPD] / [Measures].[Distinct Weighted Base Count]]]>
+</Formula>
+      </CalculatedMember>
+     </CalculatedMembers>
+    </Cube-->
+					<Cube name="Data Usage by Cell V/s WIFI">
+    	<Dimensions>
+			<Dimension source="Network Type"/>
+			<Dimension source="Period"/>
+			<Dimension source="Age Group"/>
+			<Dimension source="Town Class"/>
+			<Dimension source="Panel"/>
+			<Dimension source="Gender"/>
+			<Dimension source="DoTCircle"/>
+        </Dimensions>
+        <MeasureGroups>
+        	<MeasureGroup name="Usage Temp Metrics" table="data_usage_fact_aggr_INDIA">
+            	<DimensionLinks>
+					<ForeignKeyLink dimension="Network Type" foreignKeyColumn="network_master_id" />
+					<ForeignKeyLink dimension="Period" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="Age Group" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Gender" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Town Class" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Panel" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="DoTCircle" foreignKeyColumn="locationId" />
+				</DimensionLinks>
+                <Measures>
+				    <Measure name="SPD" column="usageSPD" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="ULPD" column="usageULPD" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="DLPD" column="usageDLPD" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="userWeightShare" column="userWeight" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="sumUserWeights" column="userWeight" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="userCount" column="userId" datatype="Integer" aggregator="count" visible="false" />
+					<Measure name="Distinct Base Count" column="userId" datatype="Integer" aggregator="distinct-count" visible="false" />
+					<Measure name="Distinct Weighted Base Count" column="DWeight" datatype="Numeric" aggregator="sum" visible="false" />
+				</Measures>
+            </MeasureGroup>
+				<MeasureGroup name="Base Metrics" table="data_panel_user_fact_INDIA">
+            	<DimensionLinks>
+					<ForeignKeyLink dimension="Period" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="Age Group" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Gender" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Town Class" foreignKeyColumn="userId" />
+					<ForeignKeyLink dimension="Panel" foreignKeyColumn="panelId" />
+					<ForeignKeyLink dimension="DoTCircle" foreignKeyColumn="locationId" />
+					<NoLink dimension='Network Type'/>
+				</DimensionLinks>
+                <Measures>
+					<Measure name="Weighted Base Count" column="userWeight" datatype="Numeric" aggregator="sum" visible="false" />
+					<Measure name="Base Count" column="userWeight" datatype="Integer" aggregator="count" visible="false" />
+                </Measures>
+            </MeasureGroup>
+			        </MeasureGroups>
+        <CalculatedMembers>
+		 <CalculatedMember name="Base (Weighted)" formatString="##0.00" dimension="Measures" visible="true">
+         <Formula>
+<![CDATA[Aggregate([Network Type].[All Network Type], [Measures].[Weighted Base Count])]]>
+</Formula>
+      </CalculatedMember>
+      <CalculatedMember name="Base" formatString="##0" dimension="Measures" visible="true">
+         <Formula>
+<![CDATA[Aggregate([Network Type].[All Network Type], [Measures].[Base Count])]]>
+</Formula>
+      </CalculatedMember>
+      <CalculatedMember name="Upload Per Day (MB)" formatString="##0.00" dimension="Measures" visible="true">
+         <Formula>
+<![CDATA[[Measures].[ULPD] / [Measures].[Base (Weighted)]]]>
+</Formula>
+      </CalculatedMember>
+      <CalculatedMember name="Download Per Day (MB)" formatString="##0.00" dimension="Measures" visible="true">
+         <Formula>
+<![CDATA[[Measures].[DLPD] / [Measures].[Base (Weighted)]]]>
+</Formula>
+      </CalculatedMember>
+      <CalculatedMember name="Total Data Per Day (MB)" formatString="###.00" dimension="Measures" visible="true">
+         <Formula>
+<![CDATA[[Measures].[Download Per Day (MB)] +  [Measures].[Upload Per Day (MB)]]]>
+</Formula>
+      </CalculatedMember>
+	  <CalculatedMember name="Total Data Per Month (MB)" formatString="##0.00" dimension="Measures" visible="true">
+          <Formula>
+[Measures].[Total Data Per Day (MB)] * 30</Formula>
+      </CalculatedMember>
+      <CalculatedMember name="Network Type Reach (Percent)" formatString="##0.00" dimension="Measures" visible="true">
+         <Formula>
+<![CDATA[[Measures].[Distinct Weighted Base Count] / [Measures].[Base (Weighted)] *100]]>
+</Formula>
+      </CalculatedMember>
+        </CalculatedMembers>
+    </Cube>
+
+		<Role name="ROLE_NIELSEN_IND_OLDER">
+    	<SchemaGrant access="none">
+        	<CubeGrant cube="Application Usage" access="all" />
+			<CubeGrant cube="Application Installed" access="all" />
+			<CubeGrant cube="Data Usage by Cell V/s WIFI" access="all" />
+        </SchemaGrant>
+    </Role>
+		<Role name="Telecom_Clients">
+		<SchemaGrant access="none">
+		</SchemaGrant>
+	</Role>
+		<Role name="FacebookSchema">
+	<SchemaGrant access="none">
+	</SchemaGrant>
+	</Role>
+		<Role name="LANDJ">
+	<SchemaGrant access="none">
+	</SchemaGrant>
+	</Role>
+		<Role name="Operator_Test">
+	<SchemaGrant access="none">
+	</SchemaGrant>
+	</Role>
+</schema>

@@ -1,0 +1,19 @@
+JarIndex-Version: 1.0
+
+drill-jdbc-1.10.0.jar
+META-INF
+META-INF/maven
+META-INF/maven/org.apache.drill.exec
+META-INF/maven/org.apache.drill.exec/drill-jdbc
+META-INF/services
+org
+org/apache
+org/apache/drill
+org/apache/drill/jdbc
+org/apache/drill/jdbc/impl
+org/apache/drill/jdbc/proxy
+apache-drill-jdbc.properties
+git.properties
+javac.sh
+org.codehaus.plexus.compiler.javac.JavacCompiler8121785136373086415arguments
+

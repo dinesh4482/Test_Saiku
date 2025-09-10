@@ -1,0 +1,43 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ .Chart.Name }}
+  namespace: {{ .Release.Namespace }}
+spec:
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: {{ .Chart.Name }}
+  replicas: {{ .Values.container.replicas }}
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 1 # Allow one pod to be unavailable (the old one)
+      maxSurge: 0 
+  template:
+    metadata:
+      annotations:
+        releaseTime: {{ dateInZone "2006-01-02 15:04:05Z" (now) "UTC"| quote }}
+      labels:
+        app.kubernetes.io/name: {{ .Chart.Name }}
+    spec:
+      serviceAccountName: {{ .Chart.Name }}-sa
+      containers:
+        - name: {{ .Chart.Name }}
+          image: {{ .Values.container.image }}:{{ .Values.container.tag }}
+          ports:
+            - containerPort: {{ .Values.container.port }}
+          resources:
+            requests:
+              memory: 10Gi
+              cpu: 5000m
+            limits:
+              memory: 12Gi
+              cpu: 6000m
+          volumeMounts:
+            - name: saiku-data-volume
+              mountPath: {{ .Values.storage.mountPath }} # This is the path INSIDE the container where data will be stored
+      volumes:
+        - name: saiku-data-volume
+          persistentVolumeClaim:
+            claimName: {{ .Chart.Name }}-pvc

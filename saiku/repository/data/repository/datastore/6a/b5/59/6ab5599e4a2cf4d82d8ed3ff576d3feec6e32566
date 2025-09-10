@@ -1,0 +1,845 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<schema metamodelVersion="4.0" name="Nielsen Demo">
+<PhysicalSchema>
+<Link source="app_usage_fact_aggr" target="user_d">
+<ForeignKey>
+<Column name="userId" />
+</ForeignKey>
+</Link>
+<Link source="app_usage_fact_user" target="user_d">
+<ForeignKey>
+<column name="userId"/>
+</ForeignKey>
+</Link>
+<Link source="app_usage_fact" target="user_d">
+<ForeignKey>
+<column name="userId"/>
+</ForeignKey>
+</Link>
+<Link source="duba_fact" target="user_d">
+<ForeignKey>
+<column name="userId"/>
+</ForeignKey>
+</Link>
+<Link source="duba_fact_aggr" target="user_d">
+<ForeignKey>
+<Column name="userId" />
+</ForeignKey>
+</Link>
+<Link source="duba_fact_user" target="user_d">
+<ForeignKey>
+<column name="userId"/>
+</ForeignKey>
+</Link>
+<Link source="app_usage_fact_aggr" target="panel_d">
+<ForeignKey>
+<column name="panelId"/>
+</ForeignKey>
+</Link>
+<Link source="app_usage_fact_user" target="panel_d">
+<ForeignKey>
+<column name="panelId"/>
+</ForeignKey>
+</Link>
+<Link source="app_usage_fact" target="panel_d">
+<ForeignKey>
+<column name="panelId"/>
+</ForeignKey>
+</Link>
+<Link source="duba_fact_aggr" target="panel_d">
+<ForeignKey>
+<column name="panelId"/>
+</ForeignKey>
+</Link>
+<Link source="duba_fact_user" target="panel_d">
+<ForeignKey>
+<column name="panelId"/>
+</ForeignKey>
+</Link>
+<Link source="duba_fact" target="panel_d">
+<ForeignKey>
+<column name="panelId"/>
+</ForeignKey>
+</Link>
+<Link source="app_usage_fact_aggr" target="category_d">
+<ForeignKey>  <column name="categoryId"/>
+</ForeignKey>
+</Link>
+<Link source="app_usage_fact" target="category_d">
+<ForeignKey>  <column name="categoryId"/>
+</ForeignKey>
+</Link>
+<Link source="app_usage_fact_aggr" target="category_d_vs">
+<ForeignKey>  <column name="categoryId"/>
+</ForeignKey>
+</Link>
+<Link source="app_usage_fact" target="category_d_vs">
+<ForeignKey>  <column name="categoryId"/>
+</ForeignKey>
+</Link>
+<Link source="app_usage_fact_aggr" target="category_d_ott">
+<ForeignKey>  <column name="categoryId"/>
+</ForeignKey>
+</Link>
+<Link source="app_usage_fact" target="category_d_ott">
+<ForeignKey>  <column name="categoryId"/>
+</ForeignKey>
+</Link>
+<Link source="duba_fact_aggr" target="category_d">
+<ForeignKey>  <column name="categoryId"/>
+</ForeignKey>
+</Link>
+<Link source="duba_fact" target="category_d">
+<ForeignKey>  <column name="categoryId"/>
+</ForeignKey>
+</Link>
+<Link source="app_usage_fact" target="date_d">
+<ForeignKey>  <column name="date_id"/>
+</ForeignKey>
+</Link>
+<Link source="duba_fact" target="date_d">
+<ForeignKey>  <column name="date_id"/>
+</ForeignKey>
+</Link>
+<!-- <Link source="app_usage_fact" target="hour_d_fb">
+<ForeignKey>  <column name="hour_id"/>
+</ForeignKey>
+</Link>
+<Link source="duba_fact" target="hour_d_fb">
+<ForeignKey>  <column name="hour_id"/>
+</ForeignKey>
+</Link> -->
+<Link source="call_usage_fact" target="call_d"> <ForeignKey> <column name="call_id"/> </ForeignKey> </Link>
+<!--<Link source="call_usage_fact" target="hour_d_fb"> <ForeignKey> <column name="hour_id"/> </ForeignKey> </Link> -->
+<Link source="call_usage_fact" target="date_d"> <ForeignKey> <column name="date_id"/> </ForeignKey> </Link>
+<Link source="call_usage_fact" target="panel_d"> <ForeignKey> <column name="panelId"/> </ForeignKey> </Link>
+<Link source="call_usage_fact" target="operator_d"> <ForeignKey> <column name="operator_id"/> </ForeignKey> </Link>
+<Link source="call_usage_fact_mi" target="call_d"> <ForeignKey> <column name="call_id"/> </ForeignKey> </Link>
+<!-- <Link source="call_usage_fact_mi" target="hour_d_fb"> <ForeignKey> <column name="hour_id"/> </ForeignKey> </Link> -->
+<Link source="call_usage_fact_mi" target="date_d"> <ForeignKey> <column name="date_id"/> </ForeignKey> </Link>
+<Link source="call_usage_fact_mi" target="panel_d"> <ForeignKey> <column name="panelId"/> </ForeignKey> </Link>
+<Link source="call_usage_fact_mi" target="operator_d"> <ForeignKey> <column name="operator_id"/> </ForeignKey> </Link>
+<Link source="call_usage_fact_aggr" target="call_d"> <ForeignKey> <column name="call_id"/> </ForeignKey> </Link>
+<Link source="call_usage_fact_aggr" target="panel_d"> <ForeignKey> <column name="panelId"/> </ForeignKey> </Link>
+<Link source="call_usage_fact_aggr" target="operator_d"> <ForeignKey> <column name="operator_id"/> </ForeignKey> </Link>
+<Link source="call_usage_fact_aggr_mi" target="call_d"> <ForeignKey> <column name="call_id"/> </ForeignKey> </Link>
+<Link source="call_usage_fact_aggr_mi" target="panel_d"> <ForeignKey> <column name="panelId"/> </ForeignKey> </Link>
+<Link source="call_usage_fact_aggr_mi" target="operator_d"> <ForeignKey> <column name="operator_id"/> </ForeignKey> </Link>
+<Link source="call_usage_fact_user" target="panel_d"> <ForeignKey> <column name="panelId"/> </ForeignKey> </Link>
+<Link source="data_usage_fact" target="call_d"> <ForeignKey> <column name="call_id"/> </ForeignKey> </Link>
+<!--<Link source="data_usage_fact" target="hour_d_fb"> <ForeignKey> <column name="hour_id"/> </ForeignKey> </Link>-->
+<Link source="data_usage_fact" target="date_d"> <ForeignKey> <column name="date_id"/> </ForeignKey> </Link>
+<Link source="data_usage_fact" target="panel_d"> <ForeignKey> <column name="panelId"/> </ForeignKey> </Link>
+<Link source="data_usage_fact" target="operator_d"> <ForeignKey> <column name="operator_id"/> </ForeignKey> </Link>
+<Link source="data_usage_fact_mi" target="call_d"> <ForeignKey> <column name="call_id"/> </ForeignKey> </Link>
+<!--<Link source="data_usage_fact_mi" target="hour_d_fb"> <ForeignKey> <column name="hour_id"/> </ForeignKey> </Link>-->
+<Link source="data_usage_fact_mi" target="date_d"> <ForeignKey> <column name="date_id"/> </ForeignKey> </Link>
+<Link source="data_usage_fact_mi" target="panel_d"> <ForeignKey> <column name="panelId"/> </ForeignKey> </Link>
+<Link source="data_usage_fact_mi" target="operator_d"> <ForeignKey> <column name="operator_id"/> </ForeignKey> </Link>
+<Link source="data_usage_fact_aggr" target="call_d"> <ForeignKey> <column name="call_id"/> </ForeignKey> </Link>
+<Link source="data_usage_fact_aggr" target="panel_d"> <ForeignKey> <column name="panelId"/> </ForeignKey> </Link>
+<Link source="data_usage_fact_aggr" target="operator_d"> <ForeignKey> <column name="operator_id"/> </ForeignKey> </Link>
+<Link source="data_usage_fact_aggr_mi" target="call_d"> <ForeignKey> <column name="call_id"/> </ForeignKey> </Link>
+<Link source="data_usage_fact_aggr_mi" target="panel_d"> <ForeignKey> <column name="panelId"/> </ForeignKey> </Link>
+<Link source="data_usage_fact_aggr_mi" target="operator_d"> <ForeignKey> <column name="operator_id"/> </ForeignKey> </Link>
+<Link source="data_usage_fact_user" target="panel_d"> <ForeignKey> <column name="panelId"/> </ForeignKey> </Link>
+<Link source="Operator_users_d" target="call_usage_fact_user"> <ForeignKey> <column name="userId"/> </ForeignKey> </Link>
+<Link source="Operator_users_d" target="call_usage_fact_aggr"> <ForeignKey> <column name="userId"/> </ForeignKey> </Link>
+<Table name="Operator_users_d">
+<Key>
+<Column name="userId" />
+</Key>
+</Table>
+<Table name="call_d">
+<Key>
+<Column name="call_id" />
+</Key>
+</Table>
+<Table name="operator_d">
+<Key>
+<Column name="operator_id" />
+</Key>
+</Table>
+<Table name="user_d">
+<Key>
+<Column name="userId" />
+</Key>
+</Table>
+<Table name="panel_d">
+<Key>
+<Column name="panelId" />
+</Key>
+</Table>
+<Table name="date_d">
+<Key>
+<Column name="date_id" />
+</Key>
+</Table>
+<!--<Table name="hour_d_fb">
+<Key>
+<Column name="hour_id" />
+</Key>
+</Table> -->
+<Table name="category_d">
+<Key>
+<Column name="categoryId" />
+</Key>
+</Table>
+<Table name="category_d_vs">
+<Key>
+<Column name="categoryId" />
+</Key>
+</Table>
+<Table name="category_d_ott">
+<Key>
+<Column name="categoryId" />
+</Key>
+</Table>
+<Table name="app_usage_fact_aggr">
+<Key>
+<Column name="userId" />
+</Key>
+<ColumnDefs>
+<CalculatedColumnDef name='dw' type='Numeric'>
+<ExpressionView>  <SQL dialect='generic'>  DISTINCT(weight1)  </SQL>  </ExpressionView>  </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="app_usage_fact_user">
+<Key>
+<Column name="userId" />
+</Key>
+<ColumnDefs>
+<CalculatedColumnDef name='dw' type='Numeric'>
+<ExpressionView>  <SQL dialect='generic'>  DISTINCT(weight)  </SQL>  </ExpressionView>  </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="duba_fact_aggr">
+<Key>
+<Column name="userId" />
+</Key>
+<ColumnDefs>
+<CalculatedColumnDef name='dw' type='Numeric'>
+<ExpressionView>  <SQL dialect='generic'>  DISTINCT(weight)  </SQL>  </ExpressionView>  </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="duba_fact_user">
+<Key>
+<Column name="userId" />
+</Key>
+<ColumnDefs>
+<CalculatedColumnDef name='dw' type='Numeric'>
+<ExpressionView>  <SQL dialect='generic'>  DISTINCT(weight)  </SQL>  </ExpressionView>  </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="app_usage_fact">
+<Key>
+<Column name="userId" />
+</Key>
+<ColumnDefs>
+<CalculatedColumnDef name='dw' type='Numeric'>
+<ExpressionView>  <SQL dialect='generic'>  DISTINCT(weight1)  </SQL>  </ExpressionView>  </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="duba_fact">
+<Key>
+<Column name="userId" />
+</Key>
+<ColumnDefs>
+<CalculatedColumnDef name='dw' type='Numeric'>
+<ExpressionView>  <SQL dialect='generic'>  DISTINCT(weight)  </SQL>  </ExpressionView>  </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="data_usage_fact">
+<Key> <Column name="userId" /> </Key>
+<ColumnDefs>
+<CalculatedColumnDef name='dw' type='Numeric'> <ExpressionView> <SQL dialect='generic'> DISTINCT(weight1) </SQL> </ExpressionView> </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="data_usage_fact_mi">
+<Key> <Column name="userId" /> </Key>
+<ColumnDefs> <CalculatedColumnDef name='dw' type='Numeric'> <ExpressionView> <SQL dialect='generic'> DISTINCT(weight1) </SQL> </ExpressionView> </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="data_usage_fact_aggr">
+<Key> <Column name="userId" /> </Key>
+<ColumnDefs>
+<CalculatedColumnDef name='dw' type='Numeric'> <ExpressionView> <SQL dialect='generic'> DISTINCT(weight1) </SQL> </ExpressionView> </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="data_usage_fact_aggr_mi">
+<Key> <Column name="userId" /> </Key>
+<ColumnDefs> <CalculatedColumnDef name='dw' type='Numeric'> <ExpressionView> <SQL dialect='generic'> DISTINCT(weight1) </SQL> </ExpressionView> </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="data_usage_fact_user">
+<Key> <Column name="userId" /> </Key>
+<ColumnDefs>
+<CalculatedColumnDef name='dw' type='Numeric'> <ExpressionView> <SQL dialect='generic'> DISTINCT(weight) </SQL> </ExpressionView> </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="call_usage_fact">
+<Key> <Column name="userId" /> </Key>
+<ColumnDefs>
+<CalculatedColumnDef name='dw' type='Numeric'> <ExpressionView> <SQL dialect='generic'> DISTINCT(weight1) </SQL> </ExpressionView> </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="call_usage_fact_mi">
+<Key> <Column name="userId" /> </Key>
+<ColumnDefs> <CalculatedColumnDef name='dw' type='Numeric'> <ExpressionView> <SQL dialect='generic'> DISTINCT(weight1) </SQL> </ExpressionView> </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="call_usage_fact_aggr">
+<Key> <Column name="userId" /> </Key>
+<ColumnDefs>
+<CalculatedColumnDef name='dw' type='Numeric'> <ExpressionView> <SQL dialect='generic'> DISTINCT(weight1) </SQL> </ExpressionView> </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="call_usage_fact_aggr_mi">
+<Key> <Column name="userId" /> </Key>
+<ColumnDefs> <CalculatedColumnDef name='dw' type='Numeric'> <ExpressionView> <SQL dialect='generic'> DISTINCT(weight1) </SQL> </ExpressionView> </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+<Table name="call_usage_fact_user">
+<Key> <Column name="userId" /> </Key>
+<ColumnDefs>
+<CalculatedColumnDef name='dw' type='Numeric'> <ExpressionView> <SQL dialect='generic'> DISTINCT(weight) </SQL> </ExpressionView> </CalculatedColumnDef>
+</ColumnDefs>
+</Table>
+</PhysicalSchema>
+<Dimension key="UserID" name="Gender" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+<Key>
+<Column name="userId" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Gender">
+<Key>
+<Column name="gender" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" name="Gender">
+<Level attribute="Gender" name="Gender" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="UserID" name="Age Group 2" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+<Key>
+<Column name="userId" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Age Group 2">
+<Key>
+<Column name="age_group" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" name="Age Group 2">
+<Level attribute="Age Group 2" name="Age Group 2" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="UserID" name="Age Group" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+<Key>
+<Column name="userId" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Age Group">
+<Key>
+<Column name="age_group_custom" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" name="Age Group">
+<Level attribute="Age Group" name="Age Group" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="UserID" name="Town Class" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+<Key>
+<Column name="userId" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Town Class">
+<Key>
+<Column name="town_class" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" name="Town Class">
+<Level attribute="Town Class" name="Town Class" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="UserID" name="NCCS" table="user_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="UserID">
+<Key>
+<Column name="userId" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="NCCS">
+<Key>
+<Column name="nccs" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" name="NCCS">
+<Level attribute="NCCS" name="NCCS" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="panelID" name="Panel Name" table="panel_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="panelID">
+<Key>
+<Column name="panelId" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Panel Name">
+<Key>
+<Column name="panel_name" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" name="Panel Name">
+<Level attribute="Panel Name" name="Panel Name" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="panelID" name="Period Name" table="panel_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="panelID">
+<Key>
+<Column name="panelId" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Period Name">
+<Key>
+<Column name="period_name" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" name="Period Name">
+<Level attribute="Period Name" name="Period Name" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="panelID" name="Country" table="panel_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="panelID">
+<Key>
+<Column name="panelId" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Country">
+<Key>
+<Column name="country_name" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" name="Country">
+<Level attribute="Country" name="Country" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="dateID" name="Dates" table="date_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="dateID">
+<Key>
+<Column name="date_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Date">
+<Key>
+<Column name="date" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Date" name="Date">
+<Level attribute="Date" name="Date" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<!--<Dimension key="hourID" name="Hours" table="hour_d_fb" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="hourID">
+<Key>
+<Column name="hour_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Hour">
+<Key>
+<Column name="hour" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="dayPart">
+<Key>
+<Column name="dayPart" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Hour" name="Hour">
+<Level attribute="dayPart" name="Day Part" />
+<Level attribute="Hour" name="Hour" />
+</Hierarchy>
+</Hierarchies>
+</Dimension> -->
+<Dimension key="CategoryID" name="Categories" table="category_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="CategoryID">
+<Key>
+<Column name="categoryId" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Primary_Category">
+<Key>
+<Column name="primary_category" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Secondary_Category">
+<Key>
+<Column name="secondary_category" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Teritiary_Category">
+<Key>
+<Column name="teritiary_category" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Super_Category">
+<Key>
+<Column name="super_category" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Package_Name">
+<Key>
+<Column name="package_name" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Categories" name="Category" >
+<Level attribute="Super_Category" name="Super Category" type="String" uniqueMembers="true" levelType="Regular" />
+<Level attribute="Teritiary_Category" name="Teritiary Category" type="String" uniqueMembers="true" levelType="Regular" />
+<Level attribute="Secondary_Category" name="Secondary Category" type="String" uniqueMembers="true" levelType="Regular" />
+<Level attribute="Primary_Category" name="Primary Category" type="String" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="CategoryID" name="Video Streaming Categories" table="category_d_vs" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="CategoryID">
+<Key>
+<Column name="categoryId" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Primary_Category">
+<Key>
+<Column name="primary_category" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Secondary_Category">
+<Key>
+<Column name="secondary_category" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Teritiary_Category">
+<Key>
+<Column name="teritiary_category" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Super_Category">
+<Key>
+<Column name="super_category" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Video Streaming Categories" name="Video Streaming Category" >
+<Level attribute="Super_Category" name="Super Category" type="String" uniqueMembers="true" levelType="Regular" />
+<Level attribute="Teritiary_Category" name="Teritiary Category" type="String" uniqueMembers="true" levelType="Regular" />
+<Level attribute="Secondary_Category" name="Secondary Category" type="String" uniqueMembers="true" levelType="Regular" />
+<Level attribute="Primary_Category" name="Primary Category" type="String" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+
+<Dimension key="CategoryID" name="OTT Categories" table="category_d_ott" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="CategoryID">
+<Key>
+<Column name="categoryId" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Primary_Category">
+<Key>
+<Column name="primary_category" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Secondary_Category">
+<Key>
+<Column name="secondary_category" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Teritiary_Category">
+<Key>
+<Column name="teritiary_category" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="Super_Category">
+<Key>
+<Column name="super_category" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All OTT Categories" name="OTT Category" >
+<Level attribute="Super_Category" name="Super Category" type="String" uniqueMembers="true" levelType="Regular" />
+<Level attribute="Teritiary_Category" name="Teritiary Category" type="String" uniqueMembers="true" levelType="Regular" />
+<Level attribute="Secondary_Category" name="Secondary Category" type="String" uniqueMembers="true" levelType="Regular" />
+<Level attribute="Primary_Category" name="Primary Category" type="String" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+
+
+<Dimension key="callID" name="Call" table="call_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="callID">
+<Key>
+<Column name="call_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="call">
+<Key>
+<Column name="subType" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Call Type" name="Call">
+<Level attribute="call" name="Call" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="operatorID" name="Data Usage by Network" table="operator_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="operatorID">
+<Key>
+<Column name="operator_id" />
+</Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="network_type">
+<Key>
+<Column name="network_type" />
+</Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Operators" name="Operator">
+<Level attribute="network_type" name="Network Type" />
+</Hierarchy>
+</Hierarchies>
+</Dimension>
+<Dimension key="OperatorIDU" name="Operator User" table="Operator_users_d" visible="true">
+<Attributes>
+<Attribute hasHierarchy="false" levelType="Regular" name="OperatorIDU">
+<Key> <Column name="userId" /> </Key>
+</Attribute>
+<Attribute hasHierarchy="false" levelType="Regular" name="operator_name">
+<Key>
+<Column name="operator_name" />  </Key>
+</Attribute>
+</Attributes>
+<Hierarchies>
+<Hierarchy hasAll="true" allMemberName="All Operators" name="Operator">
+<Level attribute="operator_name" name="Operator User Name" />  </Hierarchy>
+</Hierarchies>
+</Dimension>
+<Cube name="Application Usage">
+<Dimensions>
+<Dimension source="Gender" />
+<Dimension source="Age Group" />
+<Dimension source="Town Class" />
+<Dimension source="NCCS" />
+<Dimension source="Panel Name" />
+<Dimension source="Period Name" />
+<Dimension source="Country" />
+<Dimension source="Categories" />
+<Dimension source="Video Streaming Categories" />
+<Dimension source="OTT Categories" />
+</Dimensions>
+<MeasureGroups>
+<MeasureGroup name="Usage Metrics" table="app_usage_fact_aggr">
+<DimensionLinks>
+<ForeignKeyLink dimension="Gender" foreignKeyColumn="userId" />
+<ForeignKeyLink dimension="Age Group" foreignKeyColumn="userId" />
+<ForeignKeyLink dimension="Town Class" foreignKeyColumn="userId" />
+<ForeignKeyLink dimension="NCCS" foreignKeyColumn="userId" />
+<ForeignKeyLink dimension="Panel Name" foreignKeyColumn="panelId" />
+<ForeignKeyLink dimension="Period Name" foreignKeyColumn="panelId" />
+<ForeignKeyLink dimension="Country" foreignKeyColumn="panelId" />
+<ForeignKeyLink dimension="Categories" foreignKeyColumn="categoryId" />
+<ForeignKeyLink dimension="Video Streaming Categories" foreignKeyColumn="categoryId" />
+<ForeignKeyLink dimension="OTT Categories" foreignKeyColumn="categoryId" />
+</DimensionLinks>
+<Measures>
+<Measure aggregator="sum" column="DPDWeighted" name="usageDurationMin" visible="false" />
+<Measure aggregator="sum" column="SPDWeighted" name="usageSession" visible="false" /> <Measure aggregator="distinct-count" column="userId" name="distinctCountofUsers" visible="false" /> <Measure aggregator="sum" column="dw" name="sumofweights" visible="false" />
+</Measures>
+</MeasureGroup>
+<MeasureGroup name="User Metrics" table="app_usage_fact_user">
+<DimensionLinks>
+<ForeignKeyLink dimension="Gender" foreignKeyColumn="userId" />
+<ForeignKeyLink dimension="Age Group" foreignKeyColumn="userId" />
+<ForeignKeyLink dimension="Town Class" foreignKeyColumn="userId" />
+<ForeignKeyLink dimension="NCCS" foreignKeyColumn="userId" />
+<ForeignKeyLink dimension="Panel Name" foreignKeyColumn="panelId" />
+<ForeignKeyLink dimension="Period Name" foreignKeyColumn="panelId" />
+<ForeignKeyLink dimension="Country" foreignKeyColumn="panelId" />
+<NoLink dimension="Categories"/>
+<NoLink dimension="Video Streaming Categories"/>
+<NoLink dimension="OTT Categories"/>
+</DimensionLinks>
+<Measures> <Measure aggregator="sum" column="weight" name="sumofweightsactuals" visible="false" />
+</Measures>
+</MeasureGroup>
+</MeasureGroups>
+<CalculatedMembers>
+<CalculatedMember name="Base" formatString="##0.00" dimension="Measures" visible="true">
+<Formula>
+<![CDATA[Aggregate({[Categories].[Category].[All Categories] * [Video Streaming Categories].[Video Streaming Category].[All Video Streaming Categories] * 
+[OTT Categories].[OTT Category].[All OTT Categories]}, [Measures].[sumofweightsactuals])]]>
+</Formula>
+</CalculatedMember>
+<CalculatedMember name="Reach(%)" dimension="Measures" visible="true" formatString="0%">
+<Formula>[Measures].[sumofweights]/[Measures].[Base]</Formula>
+</CalculatedMember>
+<CalculatedMember name="Duration Per Day" formatString="##0.00" dimension="Measures" visible="true">
+<Formula>[Measures].[usageDurationMin]/[Measures].[Base]</Formula>
+</CalculatedMember>
+<CalculatedMember name="Sessions Per Day" formatString="##0.00" dimension="Measures" visible="true">
+<Formula>[Measures].[usageSession]/[Measures].[Base]</Formula>
+</CalculatedMember>
+<CalculatedMember name="Duration Per Day AU" formatString="##0.00" dimension="Measures" visible="true">
+<Formula>[Measures].[Duration Per Day]/[Measures].[Reach(%)]</Formula>
+</CalculatedMember>
+<CalculatedMember name="Sessions Per Day AU" formatString="##0.00" dimension="Measures" visible="true">
+<Formula>[Measures].[Sessions Per Day]/[Measures].[Reach(%)]</Formula>
+</CalculatedMember>
+</CalculatedMembers>	
+</Cube>
+
+<Role name="ROLE_Nielsen_Demo">
+<SchemaGrant access="none">
+<CubeGrant access="all" cube="Application Usage">
+<HierarchyGrant hierarchy="[Panel Name].[Panel Name]" topLevel="[Panel Name].[Panel Name].[Panel Name]" access="custom" >
+<MemberGrant member="[Panel Name].[Panel Name].[Panel Name].[Confluence_Syndicated(WT)]" access="all" />
+</HierarchyGrant>
+<HierarchyGrant hierarchy="[Categories].[Category]" topLevel="[Categories].[Category].[Super Category]" bottomLevel="[Categories].[Category].[Primary Category]" access="custom" >
+<MemberGrant member="[Categories].[Category].[Communication]" access="all" />
+<MemberGrant member="[Categories].[Category].[Entertainment]" access="all" />
+<MemberGrant member="[Categories].[Category].[Applications]" access="all" />
+<MemberGrant member="[Categories].[Category].[Device Management]" access="all" />
+<MemberGrant member="[Categories].[Category].[Browsing]" access="all" />
+<MemberGrant member="[Categories].[Category].[IDLE]" access="none" />
+<MemberGrant member="[Categories].[Category].[Entertainment].[Multimedia].[Video Streaming]" access="none" />
+</HierarchyGrant>
+<!--<HierarchyGrant hierarchy="[Video Streaming Categories].[Video Streaming Category]" access="custom" topLevel="[Video Streaming Categories].[Video Streaming Category].[Super Category]" bottomLevel="[Video Streaming Categories].[Video Streaming Category].[Primary Category]" >
+<MemberGrant member="[Video Streaming Categories].[Video Streaming Category].[Communication]" access="none" />
+<MemberGrant member="[Video Streaming Categories].[Video Streaming Category].[Entertainment]" access="all" />
+<MemberGrant member="[Video Streaming Categories].[Video Streaming Category].[Applications]" access="none" /> 
+<MemberGrant member="[Video Streaming Categories].[Video Streaming Category].[Entertainment].[Multimedia].[Video Streaming]" access="all" />
+</HierarchyGrant>-->
+<!--<HierarchyGrant hierarchy="[OTT Categories].[OTT Category]"  access="custom" rollupPolicy="full" topLevel="[OTT Categories].[OTT Category].[Secondary Category]" bottomLevel="[OTT Categories].[OTT Category].[Primary Category]">
+<MemberGrant member="[OTT Categories].[OTT Category].[Secondary Category].[OTT]" access="all" />
+</HierarchyGrant>-->
+<HierarchyGrant hierarchy="[Period Name].[Period Name]" topLevel="[Period Name].[Period Name].[Period Name]" access="custom" >
+<MemberGrant member="[Period Name].[Period Name].[Period Name].[Week08-2020]" access="all" />
+<MemberGrant member="[Period Name].[Period Name].[Period Name].[Week09-2020]" access="all" />
+</HierarchyGrant>
+</CubeGrant> </SchemaGrant>
+</Role>
+<Role name="Confluence">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="ConfluenceMonthly">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="Operator_Test">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="FacebookSchema">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="Amazon Track Client User FINAL">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="Amazon Track Client User FINAL AP">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="LANDJ">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="Telecom_Clients">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="ROLE_NIELSEN_IND_OLDER">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="Amazon Track">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="Amazon Track Client User">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="HK_test">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="UC_INAPP_TEST">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="Paisa">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="ROLE_FB">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+<Role name="ROLE_INFORMATE_NEW">
+<SchemaGrant access="none">
+</SchemaGrant>
+</Role>
+</schema>

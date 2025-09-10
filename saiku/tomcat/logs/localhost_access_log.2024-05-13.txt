@@ -1,0 +1,14 @@
+0:0:0:0:0:0:0:1 - - [13/May/2024:07:31:07 +0530] "GET /js/ace/ace.js HTTP/1.1" 200 320904
+0:0:0:0:0:0:0:1 - - [13/May/2024:07:31:07 +0530] "GET /js/saiku/plugins/CCC_Chart/protovis.js HTTP/1.1" 200 330775
+0:0:0:0:0:0:0:1 - - [13/May/2024:07:31:07 +0530] "GET /js/jquery/jquery-ui.min.js HTTP/1.1" 200 238315
+0:0:0:0:0:0:0:1 - - [13/May/2024:07:31:07 +0530] "GET /js/saiku/plugins/CCC_Chart/pvc.js HTTP/1.1" 200 399168
+0:0:0:0:0:0:0:1 - - [13/May/2024:07:31:07 +0530] "GET /js/saiku/plugins/CCC_Chart/cdo.js HTTP/1.1" 404 1017
+0:0:0:0:0:0:0:1 - - [13/May/2024:07:31:07 +0530] "GET /saiku/rest/saiku/info?_=1715565667410 HTTP/1.1" 200 605
+0:0:0:0:0:0:0:1 - - [13/May/2024:07:31:07 +0530] "GET /saiku/rest/saiku/info/ui-settings?_=1715565667411 HTTP/1.1" 404 -
+0:0:0:0:0:0:0:1 - - [13/May/2024:07:31:07 +0530] "GET /js/saiku/plugins/Statistics/plugin.js?_=1715565667412 HTTP/1.1" 200 11676
+0:0:0:0:0:0:0:1 - - [13/May/2024:07:31:07 +0530] "GET /js/saiku/plugins/BIServer/plugin.js?_=1715565667413 HTTP/1.1" 200 6654
+0:0:0:0:0:0:0:1 - - [13/May/2024:07:31:07 +0530] "GET /js/saiku/plugins/ChangeLocale/plugin.js?_=1715565667414 HTTP/1.1" 200 8263
+0:0:0:0:0:0:0:1 - - [13/May/2024:07:31:07 +0530] "GET /js/saiku/plugins/AdminConsole/plugin.js?_=1715565667415 HTTP/1.1" 200 51713
+0:0:0:0:0:0:0:1 - - [13/May/2024:07:31:07 +0530] "GET /js/saiku/plugins/Fullscreen/plugin.js?_=1715565667416 HTTP/1.1" 200 4348
+0:0:0:0:0:0:0:1 - - [13/May/2024:07:31:07 +0530] "GET /js/saiku/plugins/CCC_Chart/plugin.js?_=1715565667417 HTTP/1.1" 200 5227
+0:0:0:0:0:0:0:1 - - [13/May/2024:07:31:08 +0530] "GET /saiku/rest/saiku/session?_=1715565667418 HTTP/1.1" 200 43

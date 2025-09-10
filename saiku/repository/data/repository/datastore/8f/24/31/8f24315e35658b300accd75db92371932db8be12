@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<dataSource>
+    <advanced>false</advanced>
+    <driver>mondrian.olap4j.MondrianOlap4jDriver</driver>
+    <id>d3fb8808-013f-47bb-9edc-745dd965cd06</id>
+    <location>jdbc:mondrian:Jdbc=jdbc:mysql://172.24.135.206:5029/smartmeter_pbi_dot11;Catalog=mondrian:///datasources/informate_new.xml;JdbcDrivers=com.mysql.jdbc.Driver</location>
+    <name>informate_new</name>
+    <password>82BwUdFR</password>
+    <schema>/datasources/informate_new.xml</schema>
+    <securityenabled>true</securityenabled>
+    <securitytype>one2one</securitytype>
+    <type>OLAP</type>
+    <username>root</username>
+</dataSource>

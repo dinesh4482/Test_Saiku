@@ -1,0 +1,20 @@
+---
+container:
+  image: "202865019485.dkr.ecr.us-east-1.amazonaws.com/saiku-mdl"
+  tag: "latest"
+  port: 80
+  replicas: 1
+iam_role: "arn:aws:iam::202865019485:role/imi-in-confluence-regiweb-prod-role"
+cron_enabled: true
+ingress:
+  lbGroup: dashboard
+  host: mdl-saiku.nlsn.in
+  path: /
+  serviceName: mdl-saiku
+  servicePort: 80
+storage:
+  enabled: true 
+  createStorageClass: true 
+  storageClassName: ebs-sc 
+  size: 10Gi 
+  mountPath: /usr/local/saiku/repository/data/workspaces/default/db/log 

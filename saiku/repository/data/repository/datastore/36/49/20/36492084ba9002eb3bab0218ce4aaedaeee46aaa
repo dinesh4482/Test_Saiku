@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<dataSource>
+    <advanced>false</advanced>
+    <driver>mondrian.olap4j.MondrianOlap4jDriver</driver>
+    <id>25df24ad-db0d-455a-bd63-d074ba323f31</id>
+    <location>jdbc:mondrian:Jdbc=jdbc:mysql://209.126.220.11:5029/paisa;Catalog=mondrian:///datasources/paisa.xml;JdbcDrivers=com.mysql.jdbc.Driver</location>
+    <name>paisa</name>
+    <password>SaikuUser123!@#</password>
+    <schema>/datasources/paisa.xml</schema>
+    <securityenabled>true</securityenabled>
+    <securitytype>one2one</securitytype>
+    <type>OLAP</type>
+    <username>saikuapp</username>
+</dataSource>

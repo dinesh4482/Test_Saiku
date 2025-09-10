@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<dataSource>
+    <advanced>false</advanced>
+    <driver>mondrian.olap4j.MondrianOlap4jDriver</driver>
+    <id>2cdb7e98-1fe6-4a06-89c6-6b359048a41d</id>
+    <location>jdbc:mondrian:Jdbc=jdbc:mysql://172.24.135.206:5029/confluence_odm_monthly_dashboard;Catalog=mondrian:///datasources/confluence_monthly.xml;JdbcDrivers=com.mysql.jdbc.Driver</location>
+    <name>confluence_monthly</name>
+    <password>82BwUdFR</password>
+    <schema>/datasources/confluence_monthly.xml</schema>
+    <securityenabled>true</securityenabled>
+    <securitytype>one2one</securitytype>
+    <type>OLAP</type>
+    <username>root</username>
+</dataSource>

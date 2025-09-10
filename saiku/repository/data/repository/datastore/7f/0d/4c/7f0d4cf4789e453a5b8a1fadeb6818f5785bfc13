@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<dataSource>
+    <advanced>false</advanced>
+    <driver>mondrian.olap4j.MondrianOlap4jDriver</driver>
+    <id>942afbd4-cd49-4b2d-bdf9-df4b5b634f18</id>
+    <location>jdbc:mondrian:Jdbc=jdbc:mysql://209.126.220.11:5029/mobileConnect_Aggr;Catalog=mondrian:///datasources/HKanalytics.xml;JdbcDrivers=com.mysql.jdbc.Driver</location>
+    <name>HKanalytics</name>
+    <password>SaikuUser123!@#</password>
+    <schema>/datasources/HKanalytics.xml</schema>
+    <securityenabled>true</securityenabled>
+    <securitytype>one2one</securitytype>
+    <type>OLAP</type>
+    <username>saikuapp</username>
+</dataSource>

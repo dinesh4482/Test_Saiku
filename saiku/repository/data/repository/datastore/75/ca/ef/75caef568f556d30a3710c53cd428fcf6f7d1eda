@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<dataSource>
+    <advanced>false</advanced>
+    <driver>mondrian.olap4j.MondrianOlap4jDriver</driver>
+    <id>4959b87f-0445-4a5e-9be6-43426f20c575</id>
+    <location>jdbc:mondrian:Jdbc=jdbc:mysql://209.126.220.11:5029/sm_data_diary_client;Catalog=mondrian:///datasources/Telecom_Clients.xml;JdbcDrivers=com.mysql.jdbc.Driver</location>
+    <name>Telecom_Clients</name>
+    <password>SaikuUser123!@#</password>
+    <schema>/datasources/Telecom_Clients.xml</schema>
+    <securityenabled>true</securityenabled>
+    <securitytype>one2one</securitytype>
+    <type>OLAP</type>
+    <username>saikuapp</username>
+</dataSource>

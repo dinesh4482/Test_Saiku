@@ -1,0 +1,52 @@
+before_script:
+  - mkdir -p ~/.aws
+  - echo "${MY_OIDC_TOKEN}" > /tmp/web_identity_token
+  - echo -e "[profile oidc]\nrole_arn=${ROLE_ARN}\nweb_identity_token_file=/tmp/web_identity_token" > ~/.aws/config
+  - apk add aws-cli --update
+  - aws sts get-caller-identity
+
+stages:
+  - build
+  - deploy_helm
+
+Build and Push:
+  stage: build
+  tags: ["informate_prod"]
+  image:
+    name: gcr.io/kaniko-project/executor:v1.23.2-debug
+    entrypoint: [""]
+  id_tokens:
+    MY_OIDC_TOKEN:
+      aud: https://gitlab.com
+  variables:
+    AWS_DEFAULT_REGION: "us-east-1"
+    CI_REGISTRY_IMAGE: $ECR_REPO
+    AWS_WEB_IDENTITY_TOKEN_FILE: /kaniko/gitlab-oidc-token
+  before_script: []
+  script:
+    - mkdir -p /kaniko/.docker
+    - mkdir -p ~/.aws
+    - echo "${MY_OIDC_TOKEN}" > $AWS_WEB_IDENTITY_TOKEN_FILE
+    - echo -e "[profile oidc]\nrole_arn=${ROLE_ARN}\nweb_identity_token_file=/kaniko/gitlab-oidc-token" > ~/.aws/config
+    - echo "{\"credsStore\":\"ecr-login\"}" > /kaniko/.docker/config.json
+    - /kaniko/executor --context "${CI_PROJECT_DIR}" --custom-platform=linux/amd64 --dockerfile "${CI_PROJECT_DIR}/Dockerfile" --destination "${ECR_REPO}:${CI_COMMIT_SHORT_SHA}" --destination "${ECR_REPO}:latest"
+  rules:
+    - if: '$CI_COMMIT_BRANCH =~ /^(main)$/'
+      changes:
+        - Dockerfile
+        - saiku/* 
+
+deploy_helm:
+  image: alpine:3.18
+  stage: deploy_helm
+  tags: ["informate_prod"]
+  environment: prod
+  only: 
+    - main
+  script:
+    - apk update && apk add bash curl git 
+    - aws eks update-kubeconfig --name ${EKS_CLUSTER} --region ${AWS_DEFAULT_REGION}  
+    - curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/master/scripts/get-helm-3 && chmod +x get_helm.sh && VERIFY_CHECKSUM=false ./get_helm.sh
+    - helm upgrade --install imi-mdl-saiku --namespace imi-mdl-saiku --create-namespace -f helm/Values-prod.yaml helm/
+
+

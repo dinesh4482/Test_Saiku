@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<dataSource>
+    <advanced>false</advanced>
+    <driver>mondrian.olap4j.MondrianOlap4jDriver</driver>
+    <id>6ab019f9-47fe-4bcc-91d2-78b1ab0da116</id>
+    <location>jdbc:mondrian:Jdbc=jdbc:mysql://209.126.220.11:5029/confluence_odm_monthly_dashboard;Catalog=mondrian:///datasources/Facebook.xml;JdbcDrivers=com.mysql.jdbc.Driver</location>
+    <name>Facebook</name>
+    <password> SaikuUser123!@#</password>
+    <schema>/datasources/Facebook.xml</schema>
+    <securityenabled>true</securityenabled>
+    <securitytype>one2one</securitytype>
+    <type>OLAP</type>
+    <username>saikuapp</username>
+</dataSource>

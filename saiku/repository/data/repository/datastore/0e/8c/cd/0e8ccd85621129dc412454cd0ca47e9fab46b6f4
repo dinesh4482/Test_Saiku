@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<dataSource>
+    <advanced>false</advanced>
+    <driver>mondrian.olap4j.MondrianOlap4jDriver</driver>
+    <id>84547cd1-d354-4fb7-8a86-ccfe365b29ba</id>
+    <location>jdbc:mondrian:Jdbc=jdbc:mysql://209.126.220.11:5029/Amazon_ART_ODM;Catalog=mondrian:///datasources/amazon_odm.xml;JdbcDrivers=com.mysql.jdbc.Driver</location>
+    <name>amazon_odm</name>
+    <password>ssdngSan11</password>
+    <schema>/datasources/amazon_odm.xml</schema>
+    <securityenabled>true</securityenabled>
+    <securitytype>one2one</securitytype>
+    <type>OLAP</type>
+    <username>root</username>
+</dataSource>
